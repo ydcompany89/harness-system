@@ -31,10 +31,11 @@ t(s, M, 5.15, 6, 1.0, "당신의 서 있는 하루를 응원합니다.\n매장·
 s = p.addSlide(); bg(s, C.paper);
 eyebrow(s, M, 0.6, "BRAND STORY", C.gray);
 t(s, M, 0.95, 6.6, 1.2, "\"깔창이 자꾸 딸려 나와요.\"", { fontSize: 30, bold: true, color: C.ink });
-t(s, M, 1.75, 6.6, 2.9, "육전국밥 노량진점을 하는 친구,\n의정부 아파트 단지에서 토마토김밥을 하는 후배.\n하루 종일 서서 일하는 두 사람이 똑같이 한 말이었습니다.\n\n그래서 바닥에 닿는 곳부터 다시 만들었습니다.\n걸을 때 발이 닿는 순서를 따라 그립 패드 4곳을 놓고,\n그 위치 하나하나를 정형외과 전문의의 설계 자문을 받아 다듬었습니다.", { fontSize: 13, color: C.mute, lineSpacingMultiple: 1.35 });
+t(s, M, 1.7, 6.6, 3.0, "육전국밥 노량진점을 하는 친구,\n의정부 아파트 단지에서 토마토김밥을 하는 후배.\n하루 종일 서서 일하는 두 사람이 똑같이 한 말이었습니다.\n\n그래서 바닥에 닿는 곳부터 다시 만들었습니다.\n걸을 때 발이 닿는 순서를 따라 그립 패드 4곳을 놓고,\n그 위치 하나하나를 정형외과 전문의의 설계 자문을 받아 다듬었습니다.\n지금은 대전 성채숯불구이 신탄진본점 주방에서도 신고 일합니다.", { fontSize: 13, color: C.mute, lineSpacingMultiple: 1.35 });
 s.addImage({ path: D + "src/yukjeon_owner.jpg", x: M, y: 4.7, w: 3.2, h: 1.8 });
-s.addImage({ path: D + "src/yukjeon_feet.jpg", x: M + 3.35, y: 4.7, w: 3.2, h: 1.8 });
-t(s, M, 6.52, 6.6, 0.22, "육전국밥 노량진점 · 라라슈 워킹화를 신고 일하는 모습", { fontSize: 9, color: C.gray });
+s.addImage({ path: D + "src/seongchae_feet.jpg", x: M + 3.35, y: 4.7, w: 3.2, h: 1.8 });
+t(s, M, 6.52, 3.2, 0.22, "육전국밥 노량진점", { fontSize: 9, color: C.gray });
+t(s, M + 3.35, 6.52, 3.2, 0.22, "성채숯불구이 신탄진본점", { fontSize: 9, color: C.gray });
 s.addShape(p.ShapeType.roundRect, { x: 7.6, y: 0.95, w: 5.03, h: 5.6, rectRadius: 0.3, fill: { color: C.forest }, line: { width: 0, color: C.forest } });
 s.addImage({ path: CARD + "doctor.png", x: 8.0, y: 1.35, w: 1.5, h: 1.5 });
 t(s, 9.75, 1.6, 2.8, 0.45, "이문홍 원장", { fontSize: 22, bold: true });
