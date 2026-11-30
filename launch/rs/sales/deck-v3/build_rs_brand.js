@@ -27,19 +27,17 @@ t(s, M, 2.9, 7, 1.0, "Made for", { fontSize: 60, bold: true }); t(s, M, 3.85, 7,
 t(s, M, 5.15, 6, 1.0, "당신의 서 있는 하루를 응원합니다.\n매장·병원·카페에서 오래 서는 분들을 위한 신발과 인솔", { fontSize: 14, color: C.sub, lineSpacingMultiple: 1.3 });
 
 
-// 02 정형외과 전문의 설계 자문 (브랜드 이유)
+// 02 브랜드 스토리 + 정형외과 전문의 설계 자문 (실제 사연: 노량진 국밥집 친구 · 의정부 아파트 단지 김밥집 후배)
 s = p.addSlide(); bg(s, C.paper);
-eyebrow(s, M, 0.6, "WHY RHARA SHOE · DESIGN ADVISORY", C.gray);
-t(s, M, 0.95, 8, 1.6, "정형외과 전문의가\n설계 자문에 참여한 신발과 인솔", { fontSize: 34, bold: true, color: C.ink });
-s.addShape(p.ShapeType.roundRect, { x: M, y: 2.85, w: 5.4, h: 3.7, rectRadius: 0.3, fill: { color: C.forest }, line: { width: 0, color: C.forest } });
-s.addImage({ path: CARD + "doctor.png", x: M + 0.45, y: 3.25, w: 1.6, h: 1.6 });
-t(s, M + 2.3, 3.45, 3.0, 0.4, "이문홍 원장", { fontSize: 22, bold: true });
-t(s, M + 2.3, 3.95, 3.0, 0.4, "정형외과 전문의 · 설계 자문", { fontSize: 13, color: C.lime, bold: true });
-t(s, M + 0.45, 5.15, 4.6, 1.2, "걸을 때 발바닥 압력이 지나는 길을 함께 살피고, 그립 패드 4곳의 위치를 검토했습니다.", { fontSize: 14, color: C.white, lineSpacingMultiple: 1.35 });
-const adv = [["01", "보행 경로 검토", "뒤꿈치 → 바깥쪽 → 앞꿈치 → 엄지 볼, 발이 닿는 순서"], ["02", "패드 위치 조정", "닿는 순서를 따라 4곳 배치, 고치고 또 고쳐 완성"], ["03", "인솔 형태 검토", "아치 아래 빈 곳을 채우는 반굽 형태"]];
-adv.forEach((q, i) => { const x = 6.5, y = 2.85 + i * 1.25;
-  s.addShape(p.ShapeType.roundRect, { x, y, w: 6.13, h: 1.1, rectRadius: 0.2, fill: { color: C.white }, line: { color: "DADFD9", width: 0.75 } });
-  t(s, x + 0.3, y + 0.3, 0.6, 0.5, q[0], { fontSize: 18, bold: true, color: C.forest }); t(s, x + 1.0, y + 0.2, 5, 0.4, q[1], { fontSize: 15, bold: true, color: C.ink }); t(s, x + 1.0, y + 0.6, 5, 0.35, q[2], { fontSize: 11.5, color: C.gray }); });
+eyebrow(s, M, 0.6, "BRAND STORY", C.gray);
+t(s, M, 0.95, 6.6, 1.6, "\"깔창이 자꾸\n딸려 나와요.\"", { fontSize: 38, bold: true, color: C.ink });
+t(s, M, 2.75, 6.3, 3.6, "노량진에서 국밥집을 하는 친구,\n의정부 아파트 단지에서 김밥집을 하는 후배.\n하루 종일 서서 일하는 두 사람이 똑같이 한 말이었습니다.\n\n그래서 바닥에 닿는 곳부터 다시 만들었습니다.\n걸을 때 발이 닿는 순서를 따라 그립 패드 4곳을 놓고,\n그 위치 하나하나를 정형외과 전문의의 설계 자문을 받아 다듬었습니다.", { fontSize: 14, color: C.mute, lineSpacingMultiple: 1.4 });
+s.addShape(p.ShapeType.roundRect, { x: 7.6, y: 0.95, w: 5.03, h: 5.6, rectRadius: 0.3, fill: { color: C.forest }, line: { width: 0, color: C.forest } });
+s.addImage({ path: CARD + "doctor.png", x: 8.0, y: 1.35, w: 1.5, h: 1.5 });
+t(s, 9.75, 1.6, 2.8, 0.45, "이문홍 원장", { fontSize: 22, bold: true });
+t(s, 9.75, 2.12, 2.8, 0.4, "정형외과 전문의 · 설계 자문", { fontSize: 12.5, bold: true, color: C.lime });
+[["01", "보행 경로 검토", "발이 바닥에 닿는 순서 살피기"], ["02", "패드 위치 조정", "닿는 순서를 따라 4곳 배치"], ["03", "인솔 형태 검토", "아치 아래 빈 곳을 채우는 반굽"]].forEach((q, i) => { const y = 3.25 + i * 0.95;
+  t(s, 8.0, y, 0.6, 0.4, q[0], { fontSize: 16, bold: true, color: C.lime }); t(s, 8.6, y - 0.02, 3.8, 0.4, q[1], { fontSize: 14, bold: true }); t(s, 8.6, y + 0.38, 3.8, 0.35, q[2], { fontSize: 11, color: C.sub }); });
 t(s, M, 6.75, 12, 0.25, "※ 이문홍 원장은 제품 설계 자문에 참여하고 자문료를 받았습니다.", { fontSize: 9.5, color: C.gray });
 foot(s, 2);
 
