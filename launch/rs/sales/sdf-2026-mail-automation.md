@@ -32,3 +32,45 @@
 
 신동규 드림 · 알앤디메이커스 주식회사 대표이사 · 0507-1317-2516
 첨부: 인솔·워킹화 상품소개서 (Drive 「라라슈_보도자료·상품소개서_2026-11」/1_상품소개서)
+
+## S02 · 쿠팡 (임원급, 대표 메모)
+| 항목 | 내용 |
+|---|---|
+| 받은 날 | 2026-11 SDF 기간 (코엑스 부스 방문) |
+| 담당 | Bozhong (이름 표기 그대로 · 직함 [대표 확인]) |
+| 연락처 | Bozhong@coupang.com |
+| 회사 | 쿠팡 (직무·부서 [대표 확인]) |
+| 관심 제품 | [대표 확인] |
+| 상태 | 미발송 · 11/30 초안 |
+
+### 메일 초안 (한국어 + 영어 병기: 이름이 중국어 표기라 한국어가 편하지 않을 수 있음)
+**제목:** [RHARA SHOE] Thank you for visiting our booth at Seoul Design Festival / 서울디자인페스티벌 라라슈 부스 방문 감사드립니다
+
+Bozhong님, 안녕하세요.
+서울디자인페스티벌 라라슈 부스에서 인사드린 알앤디메이커스 대표 신동규입니다.
+
+바쁘신 중에 부스에 들러 직접 보아 주셔서 감사합니다. 말씀 나눈 제품의 소개서를 보내 드립니다.
+
+- 쿼드그립 종일편한 워킹화: 걸을 때 바닥에 닿는 4곳에만 그립 패드를 넣은 워킹화, 한쪽 257g
+- 쿼드그립 아치가득 인솔: 쓰던 깔창 밑에 까는 반굽 인솔, 와디즈 펀딩 진행 중 (킨텍스 메가쇼 4일간 현장 판매 63켤레)
+
+쿠팡에서 함께할 수 있는 방법이 있다면 편하신 때에 15분 정도 이야기 나눌 기회를 주시면 감사하겠습니다.
+
+감사합니다.
+신동규 드림 · 알앤디메이커스 주식회사 대표이사 · 0507-1317-2516
+
+---
+Dear Bozhong,
+
+Thank you for stopping by the RHARA SHOE booth at Seoul Design Festival. I'm Dongkyu Shin, CEO of R&D Makers.
+
+Attached are introductions to the two products we showed you:
+- Quad Grip All-day Walking Shoe: grip pads only at the 4 points that touch the ground when walking, 257g per shoe
+- Quad Grip Arch-full Insole: a half insole that goes under the existing footbed (63 pairs sold on-site in 4 days at KINTEX Megashow)
+
+If there is a way we could work together on Coupang, I would appreciate a 15-minute call at your convenience.
+
+Best regards,
+Dongkyu Shin · CEO, R&D Makers Co., Ltd. · +82-507-1317-2516
+
+첨부: 인솔·워킹화 상품소개서 (Drive 「라라슈_보도자료·상품소개서_2026-11」/1_상품소개서)
