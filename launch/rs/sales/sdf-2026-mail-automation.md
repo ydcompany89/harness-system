@@ -74,3 +74,103 @@ Best regards,
 Dongkyu Shin · CEO, R&D Makers Co., Ltd. · +82-507-1317-2516
 
 첨부: 인솔·워킹화 상품소개서 (Drive 「라라슈_보도자료·상품소개서_2026-11」/1_상품소개서)
+
+---
+## S03 · 레버그로우? (고은세 FOUNDER) — 아마존 일본 판로
+| 항목 | 내용 |
+|---|---|
+| 하는 일 | 아마존 기반 일본 판로 개척·수출·판매 · 일본 시장 데이터 기반 상품 공동개발 (명함 문구) |
+| 연락처 | 010-5422-7623 · levergrow2026@gmail.com |
+| 맞는 제품 | re.feeel 욕실화·양치컵·칫솔형 치실 (캔두와 같은 일본 시장) · 인솔·워킹화는 해외 출원 뒤 |
+| 상태 | 미발송 |
+
+**제목:** [알앤디메이커스] 서울디자인페스티벌에서 인사드린 라라슈·re.feeel입니다 (아마존 일본 판로 문의)
+
+고은세 대표님, 안녕하세요.
+서울디자인페스티벌 라라슈 부스에서 인사드린 알앤디메이커스 대표 신동규입니다.
+
+명함에 적힌 아마존 일본 판로 개척과 상품 공동개발에 관심이 많아 연락드립니다. 저희는 신발 브랜드 RHARA SHOE와 생활용품 브랜드 re.feeel을 운영하고 있고, 일본 100엔숍 벤더와도 욕실화·양치컵을 협의하고 있습니다.
+
+아마존 일본에 먼저 맞춰 볼 만한 제품은 아래와 같습니다.
+- 욕실화·실내화 6종 (연그레이·아이보리·그린·차콜, 국내 대형 생활용품 매장 납품 중)
+- 물때제로 거꾸로 양치컵
+- 어금니까지 쏙쏙 칫솔형 치실
+
+대표님이 일하시는 방식(매입·위탁·수수료)과 일본 쪽에서 반응이 좋은 가격대를 알려 주시면, 그에 맞춰 견적과 자료를 준비하겠습니다. 편하신 때 20분 정도 통화 가능할까요?
+
+감사합니다.
+신동규 드림 · 알앤디메이커스 주식회사 대표이사 · 0507-1317-2516
+
+---
+## S04 · ㈜더진엠씨 THE GENE (이학현 대리)
+| 항목 | 내용 |
+|---|---|
+| 연락처 | T 02-6217-8753 · M 010-8664-9857 · hhlee@thegene.co.kr · www.thegene.co.kr |
+| 주소 | 서울 서초구 남부순환로347길 42-3, 3층 |
+| 하는 일 | [대표 확인] 슬로건 "We do it all for you" · 명함 아래 FIRSTEP 제품이 함께 찍힘 |
+| 상태 | 미발송 · 관심 분야 확인 후 확정 |
+
+**제목:** [라라슈] 서울디자인페스티벌에서 인사드린 알앤디메이커스입니다
+
+이학현 대리님, 안녕하세요.
+서울디자인페스티벌 라라슈 부스에서 인사드린 알앤디메이커스 대표 신동규입니다.
+
+부스에 들러 주셔서 감사합니다. 말씀 나눈 쿼드그립 워킹화와 아치가득 인솔의 소개서를 보내 드립니다.
+- 쿼드그립 종일편한 워킹화: 걸을 때 바닥에 닿는 4곳에만 그립 패드를 넣은 워킹화, 한쪽 257g
+- 쿼드그립 아치가득 인솔: 쓰던 깔창 밑에 까는 반굽 인솔 (킨텍스 메가쇼 4일 동안 현장 판매 63켤레)
+
+[대표 확인: 현장에서 나눈 이야기 한 줄 — 예) 유통 대행 / 공동 마케팅 / OEM]에 대해 더 이야기 나누고 싶습니다. 필요한 자료를 알려 주시면 맞춰 준비하겠습니다.
+
+감사합니다.
+신동규 드림 · 알앤디메이커스 주식회사 대표이사 · 0507-1317-2516
+
+---
+## S05 · Korean Neighborhood Mart, LA (Ryan Keam CEO) — 미국 판로
+| 항목 | 내용 |
+|---|---|
+| 하는 일 | LA 한인 편의점 (Korean Convenience Store) |
+| 연락처 | ryan@kneighbormart.com · C 213-268-0715 · P 424-433-3388 · www.kneighbormart.com |
+| 주소 | 3504 W. 8th St., Suite 3504 A&B, Los Angeles, CA 90005 |
+| 맞는 제품 | re.feeel 양치컵·칫솔형 치실(편의점 생활 코너) · 인솔(소용량·진열 쉬움, 미국 출원 전이라 표기 주의) |
+| 상태 | 미발송 · 영문 |
+
+**Subject:** Thank you for visiting RHARA SHOE at Seoul Design Festival
+
+Dear Ryan,
+
+Thank you for stopping by our booth at Seoul Design Festival. I'm Dongkyu Shin, CEO of R&D Makers, the company behind RHARA SHOE and re.feeel.
+
+For a Korean convenience store in LA, these items could fit well:
+- Upside-down Quick-dry Cup: a toothbrush cup that dries upside down
+- Toothbrush-type Floss Holder (with 20 refills): reaches the back teeth easily
+- Quad Grip Arch-full Insole: a half insole that goes under the existing footbed, small and easy to display
+
+I've attached our product introductions. If you let me know your usual order size and price range, I'll prepare a quote (FOB Korea) to match.
+
+Best regards,
+Dongkyu Shin · CEO, R&D Makers Co., Ltd. · +82-507-1317-2516
+
+---
+## S06 · 지구인샵 JIGOOINSHOP (이영민 팀장) — 제로웨이스트 편집숍
+| 항목 | 내용 |
+|---|---|
+| 연락처 | 010-6624-1405 · youngmin1405@gmail.com · jigooinshop.com (네이버 '지구인샵') |
+| 주소 | 서울 동대문구 천호대로 381 삼지빌딩 801호 |
+| 맞는 제품 | **re.feeel CXP 칫솔·양치컵·칫솔형 치실** (남은 소재 일부 배합 → 편집숍 성격과 맞음) |
+| 상태 | 미발송 |
+| 주의 | "친환경" 단정 금지. "간벌재 CXP를 일부 배합"처럼 사실만 (rs-compliance 환경성 표시 기준) |
+
+**제목:** [re.feeel] 서울디자인페스티벌에서 인사드린 알앤디메이커스입니다
+
+이영민 팀장님, 안녕하세요.
+서울디자인페스티벌에서 인사드린 알앤디메이커스 대표 신동규입니다.
+
+지구인샵 고객분들께 맞을 만한 re.feeel 생활용품을 소개드리고 싶어 연락드립니다.
+- CXP 손잡이 칫솔: 숲을 가꾸며 솎아 낸 나무(간벌재)로 만든 CXP 소재를 손잡이에 일부 배합
+- 물때제로 거꾸로 양치컵: 거꾸로 세워 말리는 구조
+- 어금니까지 쏙쏙 칫솔형 치실: 리필 20개입
+
+입점 조건과 필요한 자료(소재 성분표·시험성적서 등)를 알려 주시면 맞춰 준비하겠습니다.
+
+감사합니다.
+신동규 드림 · 알앤디메이커스 주식회사 대표이사 · 0507-1317-2516
