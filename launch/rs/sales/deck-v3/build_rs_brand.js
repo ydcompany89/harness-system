@@ -27,15 +27,20 @@ t(s, M, 2.9, 7, 1.0, "Made for", { fontSize: 60, bold: true }); t(s, M, 3.85, 7,
 t(s, M, 5.15, 6, 1.0, "당신의 서 있는 하루를 응원합니다.\n매장·병원·카페에서 오래 서는 분들을 위한 신발과 인솔", { fontSize: 14, color: C.sub, lineSpacingMultiple: 1.3 });
 
 
-// 02 브랜드 스토리
+// 02 정형외과 전문의 설계 자문 (브랜드 이유)
 s = p.addSlide(); bg(s, C.paper);
-eyebrow(s, M, 0.6, "BRAND STORY", C.gray);
-t(s, M, 0.95, 7, 1.6, "\"깔창이 자꾸\n딸려 나와요.\"", { fontSize: 40, bold: true, color: C.ink });
-t(s, M, 2.85, 6.2, 2.4, "서서 일하는 친구가 지나가듯 한 말이었습니다.\n하루 종일 서 있는 사람에게 신발은 도구입니다.\n\n그래서 바닥에 닿는 곳부터 다시 만들었습니다.\n깔창이 빠지지 않는 일체형 신발, 그리고 신던 신발에 한 장 까는 인솔.", { fontSize: 15, color: C.mute, lineSpacingMultiple: 1.35 });
-s.addShape(p.ShapeType.roundRect, { x: 7.6, y: 0.95, w: 5.03, h: 5.6, rectRadius: 0.3, fill: { color: C.forest }, line: { width: 0, color: C.forest } });
-s.addImage({ path: LOGO.rs, x: 8.0, y: 1.35, w: 0.72, h: 0.6 });
-t(s, 8.0, 2.4, 4.3, 1.6, "Made for\nStanding.", { fontSize: 40, bold: true, color: C.lime });
-t(s, 8.0, 4.3, 4.3, 1.6, "매장 · 병원 · 카페 · 미용실\n서 있는 하루의 반려도구,\n라라슈", { fontSize: 15, color: C.white, lineSpacingMultiple: 1.35 });
+eyebrow(s, M, 0.6, "WHY RHARA SHOE · DESIGN ADVISORY", C.gray);
+t(s, M, 0.95, 8, 1.6, "정형외과 전문의가\n설계 자문에 참여한 신발과 인솔", { fontSize: 34, bold: true, color: C.ink });
+s.addShape(p.ShapeType.roundRect, { x: M, y: 2.85, w: 5.4, h: 3.7, rectRadius: 0.3, fill: { color: C.forest }, line: { width: 0, color: C.forest } });
+s.addImage({ path: CARD + "doctor.png", x: M + 0.45, y: 3.25, w: 1.6, h: 1.6 });
+t(s, M + 2.3, 3.45, 3.0, 0.4, "이문홍 원장", { fontSize: 22, bold: true });
+t(s, M + 2.3, 3.95, 3.0, 0.4, "정형외과 전문의 · 설계 자문", { fontSize: 13, color: C.lime, bold: true });
+t(s, M + 0.45, 5.15, 4.6, 1.2, "걸을 때 발바닥 압력이 지나는 길을 함께 살피고, 그립 패드 4곳의 위치를 검토했습니다.", { fontSize: 14, color: C.white, lineSpacingMultiple: 1.35 });
+const adv = [["01", "보행 경로 검토", "뒤꿈치 → 바깥쪽 → 앞꿈치 → 엄지 볼, 발이 닿는 순서"], ["02", "패드 위치 조정", "닿는 순서를 따라 4곳 배치, 고치고 또 고쳐 완성"], ["03", "인솔 형태 검토", "아치 아래 빈 곳을 채우는 반굽 형태"]];
+adv.forEach((q, i) => { const x = 6.5, y = 2.85 + i * 1.25;
+  s.addShape(p.ShapeType.roundRect, { x, y, w: 6.13, h: 1.1, rectRadius: 0.2, fill: { color: C.white }, line: { color: "DADFD9", width: 0.75 } });
+  t(s, x + 0.3, y + 0.3, 0.6, 0.5, q[0], { fontSize: 18, bold: true, color: C.forest }); t(s, x + 1.0, y + 0.2, 5, 0.4, q[1], { fontSize: 15, bold: true, color: C.ink }); t(s, x + 1.0, y + 0.6, 5, 0.35, q[2], { fontSize: 11.5, color: C.gray }); });
+t(s, M, 6.75, 12, 0.25, "※ 이문홍 원장은 제품 설계 자문에 참여하고 자문료를 받았습니다.", { fontSize: 9.5, color: C.gray });
 foot(s, 2);
 
 // 03 숫자
@@ -74,20 +79,14 @@ q4.forEach((q, i) => { const x = 7.0 + (i % 2) * 2.95, y = 3.05 + Math.floor(i /
 t(s, 7.0, 5.65, 5.8, 0.8, "패드 = 폐타이어 재생고무 + 공장 자투리 실크벽지 PVC 배합\n특허 출원 · 디자인 등록", { fontSize: 12.5, color: C.sub, lineSpacingMultiple: 1.3 });
 foot(s, 5, true);
 
-// 06 정형외과 전문의 설계 자문
+// 06 시험·검증
 s = p.addSlide(); bg(s, C.paper);
-eyebrow(s, M, 0.6, "DESIGN ADVISORY", C.gray);
-t(s, M, 0.95, 8, 1.6, "패드 위치 하나까지,\n정형외과 전문의와 함께 봤습니다.", { fontSize: 34, bold: true, color: C.ink });
-s.addShape(p.ShapeType.roundRect, { x: M, y: 2.85, w: 5.4, h: 3.7, rectRadius: 0.3, fill: { color: C.forest }, line: { width: 0, color: C.forest } });
-s.addImage({ path: CARD + "doctor.png", x: M + 0.45, y: 3.25, w: 1.6, h: 1.6 });
-t(s, M + 2.3, 3.45, 3.0, 0.4, "이문홍 원장", { fontSize: 22, bold: true });
-t(s, M + 2.3, 3.95, 3.0, 0.4, "정형외과 전문의 · 설계 자문", { fontSize: 13, color: C.lime, bold: true });
-t(s, M + 0.45, 5.15, 4.6, 1.2, "걸을 때 발바닥 압력이 지나는 길을 함께 살피고, 그립 패드 4곳의 위치를 검토했습니다.", { fontSize: 14, color: C.white, lineSpacingMultiple: 1.35 });
-const adv = [["01", "보행 경로 검토", "뒤꿈치 → 바깥쪽 → 앞꿈치 → 엄지 볼, 발이 닿는 순서"], ["02", "패드 위치 조정", "닿는 순서를 따라 4곳 배치, 고치고 또 고쳐 완성"], ["03", "인솔 형태 검토", "아치 아래 빈 곳을 채우는 반굽 형태"]];
-adv.forEach((q, i) => { const x = 6.5, y = 2.85 + i * 1.25;
-  s.addShape(p.ShapeType.roundRect, { x, y, w: 6.13, h: 1.1, rectRadius: 0.2, fill: { color: C.white }, line: { color: "DADFD9", width: 0.75 } });
-  t(s, x + 0.3, y + 0.3, 0.6, 0.5, q[0], { fontSize: 18, bold: true, color: C.forest }); t(s, x + 1.0, y + 0.2, 5, 0.4, q[1], { fontSize: 15, bold: true, color: C.ink }); t(s, x + 1.0, y + 0.6, 5, 0.35, q[2], { fontSize: 11.5, color: C.gray }); });
-t(s, M, 6.75, 12, 0.25, "※ 이문홍 원장은 제품 설계 자문에 참여하고 자문료를 받았습니다.", { fontSize: 9.5, color: C.gray });
+eyebrow(s, M, 0.6, "TESTED", C.gray);
+t(s, M, 0.95, 12, 0.8, "시험기관에서 3가지를 확인했습니다", { fontSize: 30, bold: true, color: C.ink });
+[["미끄럼 저항", "KS M ISO 13287", "세제·글리세린 바닥에서 측정"], ["유해물질", "프탈레이트 3종 · 납 · 카드뮴 · PAHs", "모두 불검출"], ["소재 물성", "반발 탄성 · 압축 영구 줄음률", "KS M 6518 · KS M ISO 8307"]].forEach((q, i) => { const x = M + i * 4.05;
+  s.addShape(p.ShapeType.roundRect, { x, y: 2.2, w: 3.85, h: 3.2, rectRadius: 0.3, fill: { color: C.white }, line: { color: "DADFD9", width: 0.75 } });
+  t(s, x + 0.4, y = 2.6, 3.1, 0.5, q[0], { fontSize: 20, bold: true, color: C.forest }); t(s, x + 0.4, 3.35, 3.1, 0.9, q[1], { fontSize: 13, color: C.ink, lineSpacingMultiple: 1.3 }); t(s, x + 0.4, 4.45, 3.1, 0.6, q[2], { fontSize: 12, bold: true, color: C.gray }); });
+t(s, M, 5.85, 12, 0.6, "시험기관 한국소재융합연구원 · 시험성적서 3건 (시료 기준 결과) · 성적서는 요청 시 제공", { fontSize: 11, color: C.gray });
 foot(s, 6);
 
 // 07 백화점 행사 운영 제안
