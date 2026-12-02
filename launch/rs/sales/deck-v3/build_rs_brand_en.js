@@ -91,19 +91,35 @@ t(s, M, 0.95, 12, 0.8, "RHARA SHOE in numbers", { fontSize: 32, bold: true });
   t(s, x + 0.35, y + 0.3, 3.3, 0.8, n[0], { fontSize: 36, bold: true, color: C.lime }); t(s, x + 0.35, y + 1.2, 3.3, 0.4, n[1], { fontSize: 14, bold: true }); t(s, x + 0.35, y + 1.6, 3.3, 0.35, n[2], { fontSize: 11, color: C.sub }); });
 foot(s, 6, true);
 
-// 07 백화점 행사 운영 제안
+// 07 쿠팡 온라인 판매 — 반품 정책 수용 (사이즈 상품)
 s = p.addSlide(); bg(s, C.forest);
-eyebrow(s, M, 0.6, "HOW WE SELL", C.lime);
-t(s, M, 0.95, 7.2, 1.5, "We sell by letting people\ntry it on and walk.", { fontSize: 32, bold: true });
-s.addImage({ path: D + "src/sdf_zone.jpg", x: 7.75, y: 0.6, w: 2.55, h: 3.4, sizing: { type: "cover", w: 2.55, h: 3.4 } });
-s.addImage({ path: D + "src/sdf_booth.jpg", x: 10.4, y: 0.6, w: 2.55, h: 3.4, sizing: { type: "cover", w: 2.55, h: 3.4 } });
-t(s, 7.75, 4.1, 5.2, 0.3, "RHARA SHOE booth, Seoul Design Festival 2026 (COEX, Nov 26~29)", { fontSize: 9.5, color: C.sub });
-const zone = [["01", "Footprint path", "Walk along footprints marked with the 4 grip points"], ["02", "Try-on space", "Stool, mirror, sizing help, insole into your own sneakers"], ["03", "Engagement", "Instagram follow gift · photo-post roulette"]];
-zone.forEach((q, i) => { const y = 2.6 + i * 1.05;
+eyebrow(s, M, 0.6, "SELLING ON COUPANG", C.lime);
+t(s, M, 0.95, 7.0, 1.3, "Sized products sell online\nwhen returns are easy.", { fontSize: 30, bold: true });
+t(s, M, 2.25, 6.8, 0.6, "\"What if it doesn't fit?\" stops many people from buying shoes online.\nWe want Coupang's return policy to answer that worry for them.", { fontSize: 11.5, color: C.sub });
+const cp = [["01", "We accept Coupang's return policy", "Returns and size exchanges follow Coupang's policy. No extra conditions from us."],
+ ["02", "A clear size guide on every page", "Sizes in mm, fit notes, and which insole size matches which shoe size."],
+ ["03", "Returns become better data", "We track return reasons by size and update the size guide and stock mix."]];
+cp.forEach((q, i) => { const y = 3.1 + i * 1.05;
   s.addShape(p.ShapeType.roundRect, { x: M, y, w: 6.6, h: 0.9, rectRadius: 0.2, fill: { color: C.card }, line: { color: C.line, width: 0.75 } });
   t(s, M + 0.3, y + 0.25, 0.6, 0.4, q[0], { fontSize: 16, bold: true, color: C.lime }); t(s, M + 0.95, y + 0.14, 5.5, 0.35, q[1], { fontSize: 14, bold: true }); t(s, M + 0.95, y + 0.5, 5.5, 0.3, q[2], { fontSize: 10.5, color: C.sub }); });
-const terms = [["Products", "Walking shoe 3 colors · Insole 2 colors · Custom sets available"], ["Supply", "Made in Korea · Ships from Korea"], ["Terms", "Open to discuss for Coupang"]];
-terms.forEach((r, i) => { const y = 5.05 + i * 0.45; t(s, 7.75, y, 1.4, 0.4, r[0], { fontSize: 12, bold: true, color: C.lime }); t(s, 9.15, y, 3.9, 0.45, r[1], { fontSize: 11 }); });
+// 오른쪽: 사이즈 가이드
+const gx = 7.75, gw = 4.9;
+s.addShape(p.ShapeType.roundRect, { x: gx, y: 0.6, w: gw, h: 3.75, rectRadius: 0.2, fill: { color: C.card }, line: { color: C.line, width: 0.75 } });
+eyebrow(s, gx + 0.3, 0.85, "SIZE GUIDE", C.lime);
+t(s, gx + 0.3, 1.2, 4.3, 0.35, "Quad Grip All-day Walking Shoe", { fontSize: 13, bold: true });
+const sz = ["230", "240", "250", "260", "270", "280"]; const cw = (gw - 0.6 - 0.25) / 6;
+sz.forEach((v, i) => { const x = gx + 0.3 + i * (cw + 0.05);
+  s.addShape(p.ShapeType.roundRect, { x, y: 1.62, w: cw, h: 0.45, rectRadius: 0.08, fill: { color: C.forest }, line: { color: C.line, width: 0.75 } });
+  t(s, x, 1.62, cw, 0.45, v, { fontSize: 12, bold: true, color: C.white, align: "center", valign: "middle" }); });
+t(s, gx + 0.3, 2.1, 4.3, 0.3, "mm · 10mm steps · 3 colors", { fontSize: 9.5, color: C.sub });
+t(s, gx + 0.3, 2.5, 4.3, 0.35, "Quad Grip Arch-full Insole", { fontSize: 13, bold: true });
+[["M", "15cm", "for shoes 220~255mm"], ["L", "17cm", "for shoes 260~290mm"]].forEach((r, i) => { const y = 2.92 + i * 0.6;
+  s.addShape(p.ShapeType.roundRect, { x: gx + 0.3, y, w: 0.55, h: 0.45, rectRadius: 0.08, fill: { color: C.lime }, line: { color: C.lime, width: 0.75 } });
+  t(s, gx + 0.3, y, 0.55, 0.45, r[0], { fontSize: 14, bold: true, color: C.ink, align: "center", valign: "middle" });
+  t(s, gx + 1.0, y, 0.9, 0.45, r[1], { fontSize: 12, bold: true, valign: "middle" });
+  t(s, gx + 1.85, y, 2.8, 0.45, r[2], { fontSize: 11, color: C.sub, valign: "middle" }); });
+const terms = [["Products", "Walking shoe 3 colors · Insole 2 colors · Sets"], ["Supply", "Made in Korea · Ships from Korea"], ["Returns", "Coupang's return & exchange policy accepted"], ["Terms", "Open to discuss with Coupang"]];
+terms.forEach((r, i) => { const y = 4.6 + i * 0.45; t(s, gx, y, 1.3, 0.4, r[0], { fontSize: 12, bold: true, color: C.lime }); t(s, gx + 1.35, y, 3.6, 0.45, r[1], { fontSize: 11 }); });
 t(s, M, 6.72, 12, 0.3, "RHARA SHOE Co., Ltd. · Dongkyu Shin, Director · sales@rharashoe.com · www.rharashoe.com", { fontSize: 12, bold: true, color: C.lime });
 foot(s, 7, true);
 
