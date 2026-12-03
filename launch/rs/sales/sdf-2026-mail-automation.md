@@ -149,7 +149,7 @@ Dongkyu Shin · CEO, R&D Makers Co., Ltd. · +82-507-1317-2516
 | 연락처 | ryan@kneighbormart.com · C 213-268-0715 · P 424-433-3388 · www.kneighbormart.com |
 | 주소 | 3504 W. 8th St., Suite 3504 A&B, Los Angeles, CA 90005 |
 | 맞는 제품 | re.feeel 양치컵·칫솔형 치실(편의점 생활 코너) · 인솔(소용량·진열 쉬움, 미국 출원 전이라 표기 주의) |
-| 상태 | 미발송 · 영문 |
+| 상태 | 미발송 · 영문 · 첨부: 알앤디메이커스_회사상품소개서_v3.pptx(국문, 대표 지정 12/3) · Gmail 임시보관함 |
 
 **Subject:** Thank you for visiting RHARA SHOE at Seoul Design Festival
 
@@ -162,7 +162,7 @@ For a Korean convenience store in LA, these items could fit well:
 - Toothbrush-type Floss Holder (with 20 refills): reaches the back teeth easily
 - Quad Grip Arch-full Insole: a half insole that goes under the existing footbed, small and easy to display
 
-I've attached our product introductions. If you let me know your usual order size and price range, I'll prepare a quote (FOB Korea) to match.
+I've attached our company & product introduction (in Korean). If you let me know your usual order size and price range, I'll prepare a quote (FOB Korea) to match.
 
 Best regards,
 Dongkyu Shin · CEO, R&D Makers Co., Ltd. · +82-507-1317-2516
