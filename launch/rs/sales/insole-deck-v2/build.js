@@ -19,7 +19,7 @@ img(s, "cover.jpg", 6.6, 0.55, 6.1, 6.43);
 eb(s, M, 2.35, "QUAD GRIP FULL ARCH SUPPORT INSOLES", C.lime);
 t(s, M, 2.8, 6, 1.9, "신던 신발 그대로,\n바닥만 바꿉니다.", { fontSize: 42, bold: true, color: C.white, lineSpacingMultiple: 1.12 });
 t(s, M, 4.75, 5.6, 0.5, "쓰던 깔창 밑에 한 장 까는 반굽 인솔", { fontSize: 16, color: C.sub });
-t(s, M, 5.55, 5.6, 0.3, "정형외과 전문의 설계 자문  ·  디자인 등록  ·  MADE IN KOREA", { fontSize: 11, bold: true, color: C.lime });
+t(s, M, 5.55, 5.6, 0.3, "정형외과 전문의 설계 자문  ·  MADE IN KOREA", { fontSize: 11, bold: true, color: C.lime });
 
 // 02 문제
 s = page(C.deep, true);
@@ -34,7 +34,7 @@ s = page(C.paper);
 eb(s, M, 0.7, "PRODUCT");
 t(s, M, 1.05, 6, 1.4, "작은 한 장에\n네 가지를 담았습니다.", { fontSize: 32, bold: true, lineSpacingMultiple: 1.12 });
 img(s, "float.jpg", M + 0.2, 2.75, 3.45, 4.15);
-[["01", "아치 쿠션", "아치 라인을 따라 빈 곳을 채움"], ["02", "논슬립 패턴", "윗면·아랫면 모두 적용"], ["03", "통기 구멍", "뒤꿈치를 뚫은 구조"], ["04", "뒤꿈치 링 컵", "가운데를 비운 링이 뒤꿈치를 감쌈"]].forEach((r, i) => {
+[["01", "아치가득 구조", "아치 라인을 따라 빈 곳을 채움"], ["02", "결 패턴", "윗면·아랫면에 가로 결"], ["03", "통기 구멍", "뒤꿈치를 뚫은 구조"], ["04", "뒤꿈치 링 컵", "가운데를 비운 링이 뒤꿈치를 감쌈"]].forEach((r, i) => {
   const x = 5.6 + (i % 2) * 3.55, y = 2.0 + Math.floor(i / 2) * 2.45;
   s.addShape(p.ShapeType.roundRect, { x, y, w: 3.35, h: 2.2, rectRadius: 0.18, fill: { color: C.white }, line: { color: C.line, width: 0.75 } });
   t(s, x + 0.35, y + 0.35, 1, 0.4, r[0], { fontSize: 14, bold: true, color: "7BA30F" });
@@ -95,7 +95,7 @@ s = page(C.deep, true);
 img(s, "pack.jpg", 7.05, 0.6, 5.55, 4.16);
 eb(s, M, 0.7, "SPEC · SUPPLY", C.lime);
 t(s, M, 1.05, 6, 0.8, "제품 사양", { fontSize: 32, bold: true, color: C.white });
-[["권장 소비자가", "23,900원 (부가세 포함 · 1켤레)"], ["사이즈", "M 15cm (신발 220~255mm) · L 17cm (260~290mm)"], ["컬러", "그레이 · 모카무스"], ["재질", "합성수지(E-실리폴리렌), 목분(우드칩)"], ["지식재산", "디자인 등록 30-1349157 · 특허 출원 10-2026087"], ["제조", "대한민국 · ㈜알앤디메이커스"], ["공급 조건", "공급가 · 최소 주문 · 납기는 채널별 협의"]].forEach((r, i) => {
+[["권장 소비자가", "23,900원 (부가세 포함 · 1켤레)"], ["사이즈", "M 15cm (신발 220~255mm) · L 17cm (260~290mm)"], ["컬러", "그레이 · 모카무스"], ["재질", "합성수지(E-실리폴리렌), 목분(우드칩)"], ["두께", "뒤꿈치 3mm · 아치 최고 15mm"], ["제조", "대한민국 · ㈜알앤디메이커스"], ["공급 조건", "공급가 · 최소 주문 · 납기는 채널별 협의"]].forEach((r, i) => {
   const y = 2.05 + i * 0.6; t(s, M, y, 1.7, 0.4, r[0], { fontSize: 12, bold: true, color: C.lime }); t(s, M + 1.75, y, 5.0, 0.5, r[1], { fontSize: 11.5, color: C.white });
   s.addShape(p.ShapeType.line, { x: M, y: y + 0.47, w: 6.0, h: 0, line: { color: "3A4E40", width: 0.5 } }); });
 s.addShape(p.ShapeType.roundRect, { x: 7.05, y: 5.15, w: 5.55, h: 1.3, rectRadius: 0.18, fill: { color: C.forest }, line: { color: C.forest, width: 0 } });
