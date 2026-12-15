@@ -1,44 +1,98 @@
 <!doctype html>
 <html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>라라슈는 이렇게 만듭니다</title>
+<title>라라슈 스토리</title>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 </head><body style="margin:0;background:#F3F1EC">
-<!-- ▼ 자사몰 맨 아래(사업자 정보 footer 바로 위)에 이 <section>과 <style>만 붙여 넣으세요. 이미지는 img/ 폴더째 올리고 경로만 맞추면 됩니다. -->
+<!-- ▼ 자사몰 맨 아래(사업자 정보 footer 바로 위)에 <style>과 <section class="rs-story">만 붙여 넣으세요. img/ 폴더째 올리고 경로만 맞추면 됩니다. -->
 <style>
-.rs-makers{--paper:#F3F1EC;--ink:#0D1B14;--card:#14281D;--lime:#C6F432;--gray:#6B746E;--line:#D9D5CC;
-  background:var(--ink);color:#fff;font-family:Pretendard,-apple-system,sans-serif;word-break:keep-all;padding:72px 24px}
-.rs-makers *{box-sizing:border-box}
-.rs-makers .in{max-width:1200px;margin:0 auto}
-.rs-makers .eb{font-size:12px;font-weight:700;letter-spacing:.2em;color:var(--lime);margin:0 0 14px}
-.rs-makers h2{font-size:clamp(28px,5vw,44px);font-weight:700;line-height:1.25;margin:0 0 12px;text-wrap:balance}
-.rs-makers .lead{font-size:16px;color:#A9B8AC;margin:0 0 40px;text-wrap:pretty}
-.rs-makers ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:20px 12px}
-.rs-makers li{margin:0}
-.rs-makers figure{margin:0}
-.rs-makers img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:24px;background:var(--card)}
-.rs-makers .no{display:block;font-size:12px;font-weight:700;color:#A9B8AC;margin:12px 0 4px}
-.rs-makers h3{font-size:17px;font-weight:700;margin:0 0 4px}
-.rs-makers p.d{font-size:13px;line-height:1.55;color:#A9B8AC;margin:0;text-wrap:pretty}
-.rs-makers .end{display:flex;flex-direction:column;justify-content:center;border:1px solid #2A3D31;border-radius:24px;padding:24px;aspect-ratio:4/5}
-.rs-makers .end strong{font-size:22px;line-height:1.35;font-weight:700}
-.rs-makers .end span{font-size:13px;color:#A9B8AC;margin-top:10px}
-@media (min-width:820px){.rs-makers{padding:120px 24px}.rs-makers ol{grid-template-columns:repeat(4,1fr);gap:40px 24px}.rs-makers h3{font-size:19px}}
-@media (prefers-reduced-motion:no-preference){.rs-makers img{transition:transform .7s cubic-bezier(.22,1,.36,1)}.rs-makers li:hover img{transform:translateY(-2px)}}
+.rs-story{--paper:#F3F1EC;--paper2:#EAE7E0;--ink:#0D1B14;--card:#14281D;--lime:#C6F432;--gray:#6B746E;--line:#D9D5CC;
+  font-family:Pretendard,-apple-system,sans-serif;color:var(--ink);word-break:keep-all;background:var(--paper)}
+.rs-story *{box-sizing:border-box}
+.rs-story img{display:block;width:100%;height:100%;object-fit:cover}
+.rs-story .in{max-width:1200px;margin:0 auto;padding:0 24px}
+.rs-story .blk{padding:96px 0;text-align:center}
+.rs-story .blk.alt{background:var(--paper2)}
+.rs-story h2{font-size:clamp(24px,4.2vw,36px);font-weight:600;line-height:1.4;margin:0 0 48px;text-wrap:balance}
+.rs-story .row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.rs-story .row figure{margin:0;aspect-ratio:3/4;overflow:hidden;background:var(--card)}
+.rs-story .bar{height:2px;background:var(--line);margin:28px 0 36px;position:relative}
+.rs-story .bar:after{content:"";position:absolute;left:0;top:0;height:2px;width:45%;background:var(--ink)}
+.rs-story .pill{display:inline-flex;gap:10px;align-items:center;border:1px solid var(--ink);border-radius:999px;padding:10px 22px;font-size:14px;font-weight:500;color:var(--ink);text-decoration:none}
+.rs-story .pill:after{content:"→"}
+/* 히어로 */
+.rs-story .hero{position:relative;height:min(78vh,720px);color:#fff;text-align:center;overflow:hidden;background:var(--ink)}
+.rs-story .hero img{position:absolute;inset:0;opacity:.48}
+.rs-story .hero .tx{position:relative;height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:0 24px}
+.rs-story .hero h2{color:#fff;margin:0 0 18px;font-size:clamp(28px,5vw,46px)}
+.rs-story .hero p{margin:0 0 32px;font-size:16px;line-height:1.7;color:#E6E9E4}
+.rs-story .hero .pill{border-color:#fff;color:#fff}
+/* 흐르는 글자 */
+.rs-story .mq{overflow:hidden;white-space:nowrap;padding:40px 0;color:#CFCBC1;font-size:clamp(36px,6vw,64px);font-weight:600;letter-spacing:-.01em}
+.rs-story .mq span{display:inline-block;padding-right:.6em}
+@media (prefers-reduced-motion:no-preference){.rs-story .mq div{display:inline-block;animation:rsmq 40s linear infinite}@keyframes rsmq{to{transform:translateX(-50%)}}}
+/* 사람 카드 */
+.rs-story .ppl{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;text-align:left}
+.rs-story .ppl figure{margin:0;aspect-ratio:4/5;overflow:hidden;background:var(--card)}
+.rs-story .ppl .c{background:#fff;padding:22px 20px 26px;min-height:190px}
+.rs-story .ppl q{display:inline-block;font-size:12px;color:var(--gray);border:1px solid var(--line);border-radius:999px;padding:6px 12px;margin-bottom:14px;quotes:"“" "”"}
+.rs-story .ppl b{display:block;font-size:17px;font-weight:600;margin-bottom:8px}
+.rs-story .ppl p{font-size:13px;line-height:1.6;color:var(--gray);margin:0;text-wrap:pretty}
+/* 숫자 */
+.rs-story .num{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.rs-story .num div{background:#fff;padding:36px 12px}
+.rs-story .num strong{display:block;font-family:Poppins,Pretendard,sans-serif;font-size:clamp(30px,4vw,44px);font-weight:600;letter-spacing:-.02em}
+.rs-story .num span{font-size:13px;color:var(--gray)}
+.rs-story .num .hl strong{color:#7FA30F}
+.rs-story .end{padding:64px 0 0;font-size:15px;line-height:1.9;color:var(--gray)}
+.rs-story .end b{display:block;color:var(--ink);font-size:clamp(22px,3.6vw,30px);font-weight:600;line-height:1.45;margin-bottom:12px}
+@media (max-width:819px){
+  .rs-story .blk{padding:64px 0}.rs-story h2{margin-bottom:32px}
+  .rs-story .row{grid-template-columns:repeat(3,72%);overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -24px;padding:0 24px}
+  .rs-story .row figure{scroll-snap-align:start}
+  .rs-story .ppl{grid-template-columns:repeat(4,78%);overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -24px;padding:0 24px}
+  .rs-story .ppl>div{scroll-snap-align:start}
+  .rs-story .num{grid-template-columns:repeat(2,1fr);gap:8px}
+}
 </style>
-<section class="rs-makers" aria-labelledby="rs-makers-t"><div class="in">
-  <p class="eb">MADE for STANDING</p>
-  <h2 id="rs-makers-t">라라슈는 이렇게 만듭니다</h2>
-  <p class="lead">그리는 손부터 검사하는 손까지, 한 켤레가 나오기까지 일곱 단계를 거칩니다.</p>
-  <ol>
-    <li><figure><img src="img/sketch.jpg" width="800" height="1000" alt="시제품 슬리퍼 위에 연필로 선을 긋는 손" loading="lazy"></figure><span class="no">01</span><h3>디자인</h3><p class="d">시제품 위에 직접 선을 긋고 높이를 다시 잡습니다.</p></li>
-    <li><figure><img src="img/lasts.jpg" width="800" height="1000" alt="사이즈별로 줄지어 놓인 신골" loading="lazy"></figure><span class="no">02</span><h3>신골</h3><p class="d">사이즈마다 발 모양 틀을 따로 둡니다.</p></li>
-    <li><figure><img src="img/mold-edit.jpg" width="800" height="1000" alt="금형 표면을 공구로 다듬는 모습" loading="lazy"></figure><span class="no">03</span><h3>금형</h3><p class="d">밑창의 결까지 새기고, 맞지 않는 곳은 직접 깎습니다.</p></li>
-    <li><figure><img src="img/press.jpg" width="800" height="1000" alt="프레스 기계 안의 밑창 금형" loading="lazy"></figure><span class="no">04</span><h3>사출</h3><p class="d">프레스에서 밑창을 찍어 냅니다.</p></li>
-    <li><figure><img src="img/grip-pad.jpg" width="800" height="1000" alt="밑창에 초록색 그립 패드를 끼우는 손" loading="lazy"></figure><span class="no">05</span><h3>쿼드그립 패드</h3><p class="d">밑창 네 곳에 패드를 하나씩 눌러 끼웁니다.</p></li>
-    <li><figure><img src="img/insole-fit.jpg" width="800" height="1000" alt="워킹화에 RS 안창을 넣는 손" loading="lazy"></figure><span class="no">06</span><h3>안창</h3><p class="d">안창을 넣고 뒤꿈치까지 맞는지 확인합니다.</p></li>
-    <li><figure><img src="img/size-check.jpg" width="800" height="1000" alt="치수 측정기에 신발을 올려 길이를 재는 모습" loading="lazy"></figure><span class="no">07</span><h3>검사</h3><p class="d">그날 만든 신발은 그날 치수를 재고 검사합니다.</p></li>
-    <li><div class="end"><strong>비교하고, 고치고,<br>다시 만듭니다.</strong><span>서서 일하는 하루를 위한 신발, 라라슈</span></div></li>
-  </ol>
-</div></section>
+<section class="rs-story" aria-label="라라슈 스토리">
+  <div class="hero"><img src="img/press.jpg" width="1024" height="768" alt="밑창 금형이 놓인 프레스 기계" loading="lazy">
+    <div class="tx"><h2>서서 일하는 발을 위해<br>바닥부터 다시 만듭니다</h2>
+      <p>그리고, 깎고, 찍어 내고, 손으로 맞춥니다.<br>라라슈는 공장의 바닥에서 시작합니다.</p>
+      <a class="pill" href="#rs-people">라라슈를 만드는 사람들</a></div></div>
+
+  <div class="mq" aria-hidden="true"><div><span>RHARA SHOE · MADE for STANDING ·</span><span>RHARA SHOE · MADE for STANDING ·</span><span>RHARA SHOE · MADE for STANDING ·</span><span>RHARA SHOE · MADE for STANDING ·</span></div></div>
+
+  <div class="blk" id="rs-people"><div class="in">
+    <h2>라라슈가 당신에게<br>소개하고 싶은 사람들이 있습니다</h2>
+    <div class="ppl">
+      <div><figure><img src="img/last-hold.jpg" width="1024" height="768" alt="신발과 신골을 양손에 든 기획자" loading="lazy"></figure><div class="c"><q>편하지 않으면 내놓지 않습니다</q><b>○○○ · 기획</b><p>서서 일하는 하루를 떠올리며 신골부터 다시 고릅니다.</p></div></div>
+      <div><figure><img src="img/sketch.jpg" width="1024" height="768" alt="시제품 위에 연필로 선을 긋는 손" loading="lazy"></figure><div class="c"><q>발등이 닿는 높이부터 그립니다</q><b>디자인</b><p>시제품 위에 직접 선을 긋고, 맞을 때까지 다시 그립니다.</p></div></div>
+      <div><figure><img src="img/mold-edit.jpg" width="1152" height="864" alt="금형 표면을 공구로 다듬는 손" loading="lazy"></figure><div class="c"><q>결 하나까지 금형에 새깁니다</q><b>금형</b><p>밑창의 결과 그립 자리를 금형에 새기고, 손으로 다듬습니다.</p></div></div>
+      <div><figure><img src="img/size-check.jpg" width="864" height="648" alt="측정기에 워킹화를 올려 치수를 재는 손" loading="lazy"></figure><div class="c"><q>그날 만든 신발은 그날 잽니다</q><b>품질</b><p>치수를 재고, 불량은 종류별로 적어 다음 생산에 반영합니다.</p></div></div>
+    </div>
+    <div class="bar"></div>
+  </div></div>
+
+  <div class="blk alt"><div class="in">
+    <h2>편안함이 당신의 두 발에 닿기까지,<br>라라슈의 일곱 번의 손길</h2>
+    <div class="row">
+      <figure><img src="img/mold.jpg" width="768" height="1024" alt="네 개의 그립 자리가 새겨진 밑창 금형" loading="lazy"></figure>
+      <figure><img src="img/grip-pad.jpg" width="864" height="648" alt="밑창에 그립 패드를 끼우는 손" loading="lazy"></figure>
+      <figure><img src="img/lasts.jpg" width="864" height="1152" alt="줄지어 놓인 신골" loading="lazy"></figure>
+    </div>
+    <div class="bar"></div>
+  </div></div>
+
+  <div class="blk"><div class="in">
+    <h2>숫자로 보는 라라슈</h2>
+    <div class="num">
+      <div class="hl"><strong>160%</strong><span>첫 와디즈 펀딩 달성률</span></div>
+      <div><strong>63</strong><span>박람회 현장에서 신어 보고 산 켤레</span></div>
+      <div><strong>4</strong><span>밑창 쿼드그립 패드</span></div>
+      <div><strong>97%</strong><span>어느 하루의 검사 합격률</span></div>
+    </div>
+    <div class="end"><b>서서 일하는 하루에 진심.</b>오래 서 있는 사람의 발이 퇴근길까지 편하도록,<br>라라슈는 오늘도 바닥부터 다시 만듭니다.</div>
+  </div></div>
+</section>
 <!-- ▲ 여기까지 -->
 </body></html>
