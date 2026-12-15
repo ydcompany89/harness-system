@@ -1,0 +1,20 @@
+# 그래피파이 지도에서 뺄 것: 이미지·영상·문서 바이너리(토큰만 들고 정보는 적음)
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.svg
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.pdf
+*.pptx
+*.docx
+*.xlsx
+*.zip
+*.otf
+*.ttf
+node_modules/
+graphify-out/
