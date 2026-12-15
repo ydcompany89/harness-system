@@ -1,0 +1,1 @@
+{"nodes": [{"id": "claude_skills_fix_layout_shift_catalog", "label": "Layout Shift Catalog", "file_type": "document", "source_file": ".claude/skills/fix-layout-shift/CATALOG.md", "rationale": "A comprehensive guide to identifying and fixing layout shifts caused by fonts, images, and async data to improve Core Web Vitals.", "_origin": "semantic"}], "edges": [], "hyperedges": []}

@@ -1,0 +1,2467 @@
+{
+  "communities": {
+    "0": [
+      "launch_rs_design_fair_print_build",
+      "launch_rs_design_fair_print_build_bag_v5",
+      "launch_rs_design_fair_print_build_banners",
+      "launch_rs_design_fair_print_build_banners6",
+      "launch_rs_design_fair_print_build_banners6_p",
+      "launch_rs_design_fair_print_build_banners6_photo",
+      "launch_rs_design_fair_print_build_banners6_pt",
+      "launch_rs_design_fair_print_build_banners_p",
+      "launch_rs_design_fair_print_build_banners_v4",
+      "launch_rs_design_fair_print_build_banners_v4_d2n_card",
+      "launch_rs_design_fair_print_build_banners_v4_pg",
+      "launch_rs_design_fair_print_build_card_v5",
+      "launch_rs_design_fair_print_build_cards",
+      "launch_rs_design_fair_print_build_col",
+      "launch_rs_design_fair_print_build_counter_signs",
+      "launch_rs_design_fair_print_build_counter_signs_rf_front",
+      "launch_rs_design_fair_print_build_counter_signs_rs_front",
+      "launch_rs_design_fair_print_build_dots",
+      "launch_rs_design_fair_print_build_ev_box",
+      "launch_rs_design_fair_print_build_ev_box4",
+      "launch_rs_design_fair_print_build_foot_map",
+      "launch_rs_design_fair_print_build_leaflet",
+      "launch_rs_design_fair_print_build_leaflet_lines",
+      "launch_rs_design_fair_print_build_leaflet_ml",
+      "launch_rs_design_fair_print_build_leaflet_ml_lines",
+      "launch_rs_design_fair_print_build_leaflet_ml_panel",
+      "launch_rs_design_fair_print_build_leaflet_v4",
+      "launch_rs_design_fair_print_build_leaflet_v4_box",
+      "launch_rs_design_fair_print_build_leaflet_v4_lines",
+      "launch_rs_design_fair_print_build_lockup",
+      "launch_rs_design_fair_print_build_logo",
+      "launch_rs_design_fair_print_build_nametags_v5",
+      "launch_rs_design_fair_print_build_page",
+      "launch_rs_design_fair_print_build_paper_cards",
+      "launch_rs_design_fair_print_build_pops",
+      "launch_rs_design_fair_print_build_pops_price_pop",
+      "launch_rs_design_fair_print_build_pops_v4",
+      "launch_rs_design_fair_print_build_pops_v4_price",
+      "launch_rs_design_fair_print_build_price_labels",
+      "launch_rs_design_fair_print_build_price_labels_lab",
+      "launch_rs_design_fair_print_build_qr",
+      "launch_rs_design_fair_print_build_quadgrip_mark",
+      "launch_rs_design_fair_print_build_rationale_1",
+      "launch_rs_design_fair_print_build_rationale_1017",
+      "launch_rs_design_fair_print_build_rationale_1026",
+      "launch_rs_design_fair_print_build_rationale_376",
+      "launch_rs_design_fair_print_build_rationale_459",
+      "launch_rs_design_fair_print_build_rationale_50",
+      "launch_rs_design_fair_print_build_rationale_595",
+      "launch_rs_design_fair_print_build_rationale_67",
+      "launch_rs_design_fair_print_build_rationale_961",
+      "launch_rs_design_fair_print_build_shopping_bag",
+      "launch_rs_design_fair_print_build_shot",
+      "launch_rs_design_fair_print_build_shot_list",
+      "launch_rs_design_fair_print_build_sign",
+      "launch_rs_design_fair_print_build_signs_foamex",
+      "launch_rs_design_fair_print_build_signs_foamex_panel",
+      "launch_rs_design_fair_print_build_slot_lines",
+      "launch_rs_design_fair_print_build_table_sign",
+      "launch_rs_design_fair_print_build_table_sign_3face",
+      "launch_rs_design_fair_print_build_table_sign_3face_face",
+      "launch_rs_design_fair_print_build_trim_rect",
+      "launch_rs_design_fair_print_build_write",
+      "launch_rs_design_fair_print_build_xbanner_doctor",
+      "launch_rs_design_fair_print_build_xbanners",
+      "launch_rs_design_fair_print_build_xbanners3",
+      "launch_rs_design_fair_print_build_xbanners3_prod",
+      "launch_rs_design_fair_print_build_xbanners_v4",
+      "launch_rs_design_fair_print_build_xbanners_v4_prod"
+    ],
+    "1": [
+      "launch_rs_design_video_remotion_package",
+      "launch_rs_design_video_remotion_package_dependencies",
+      "launch_rs_design_video_remotion_package_dependencies_react",
+      "launch_rs_design_video_remotion_package_dependencies_react_dom",
+      "launch_rs_design_video_remotion_package_dependencies_remotion",
+      "launch_rs_design_video_remotion_package_dependencies_remotion_cli",
+      "launch_rs_design_video_remotion_package_dependencies_typescript",
+      "launch_rs_design_video_remotion_package_name",
+      "launch_rs_design_video_remotion_package_private",
+      "launch_rs_design_video_remotion_package_scripts",
+      "launch_rs_design_video_remotion_package_scripts_render_feed",
+      "launch_rs_design_video_remotion_package_scripts_render_reel",
+      "launch_rs_design_video_remotion_remotion_config",
+      "launch_rs_design_video_remotion_src_index",
+      "launch_rs_design_video_remotion_src_insoletv",
+      "launch_rs_design_video_remotion_src_insoletv_c",
+      "launch_rs_design_video_remotion_src_insoletv_cl",
+      "launch_rs_design_video_remotion_src_insoletv_clock",
+      "launch_rs_design_video_remotion_src_insoletv_dots",
+      "launch_rs_design_video_remotion_src_insoletv_ease",
+      "launch_rs_design_video_remotion_src_insoletv_howto",
+      "launch_rs_design_video_remotion_src_insoletv_in",
+      "launch_rs_design_video_remotion_src_insoletv_insoletv",
+      "launch_rs_design_video_remotion_src_insoletv_ken",
+      "launch_rs_design_video_remotion_src_insoletv_label",
+      "launch_rs_design_video_remotion_src_insoletv_rise",
+      "launch_rs_design_video_remotion_src_insoletv_scene",
+      "launch_rs_design_video_remotion_src_insoletv_sec",
+      "launch_rs_design_video_remotion_src_insoletv_uselocal",
+      "launch_rs_design_video_remotion_src_ringsreveal",
+      "launch_rs_design_video_remotion_src_ringsreveal_c",
+      "launch_rs_design_video_remotion_src_ringsreveal_ease",
+      "launch_rs_design_video_remotion_src_ringsreveal_fade",
+      "launch_rs_design_video_remotion_src_ringsreveal_quad",
+      "launch_rs_design_video_remotion_src_ringsreveal_ringsreveal",
+      "launch_rs_design_video_remotion_src_ringsreveal_rise",
+      "launch_rs_design_video_remotion_src_ringsreveal_sec",
+      "launch_rs_design_video_remotion_src_root",
+      "launch_rs_design_video_remotion_src_root_root",
+      "launch_rs_design_video_remotion_src_tv",
+      "launch_rs_design_video_remotion_src_tv_c",
+      "launch_rs_design_video_remotion_src_tv_clamp",
+      "launch_rs_design_video_remotion_src_tv_ease",
+      "launch_rs_design_video_remotion_src_tv_fade",
+      "launch_rs_design_video_remotion_src_tv_quad",
+      "launch_rs_design_video_remotion_src_tv_rise",
+      "launch_rs_design_video_remotion_src_tv_s2f",
+      "launch_rs_design_video_remotion_src_tv_tv",
+      "ref_react",
+      "ref_react_dom",
+      "ref_remotion",
+      "ref_remotion_cli",
+      "ref_typescript"
+    ],
+    "2": [
+      "claude_product_marketing_context_md",
+      "claude_skills_ad_creative_scripts_ad_copy_validator",
+      "claude_skills_ad_creative_scripts_ad_copy_validator_check_all_caps",
+      "claude_skills_ad_creative_scripts_ad_copy_validator_check_excessive_punctuation",
+      "claude_skills_ad_creative_scripts_ad_copy_validator_check_prohibited_phrases",
+      "claude_skills_ad_creative_scripts_ad_copy_validator_check_suspicious_claims",
+      "claude_skills_ad_creative_scripts_ad_copy_validator_check_trademark_mentions",
+      "claude_skills_ad_creative_scripts_ad_copy_validator_count_chars",
+      "claude_skills_ad_creative_scripts_ad_copy_validator_format_report",
+      "claude_skills_ad_creative_scripts_ad_copy_validator_main",
+      "claude_skills_ad_creative_scripts_ad_copy_validator_rationale_106",
+      "claude_skills_ad_creative_scripts_ad_copy_validator_rationale_117",
+      "claude_skills_ad_creative_scripts_ad_copy_validator_rationale_140",
+      "claude_skills_ad_creative_scripts_ad_copy_validator_rationale_2",
+      "claude_skills_ad_creative_scripts_ad_copy_validator_score_ad",
+      "claude_skills_ad_creative_scripts_ad_copy_validator_validate_ad",
+      "claude_skills_ad_creative_scripts_ad_copy_validator_validate_generic",
+      "claude_skills_ad_creative_scripts_ad_copy_validator_validate_google_rsa",
+      "claude_skills_ad_creative_scripts_ad_copy_validator_validate_linkedin",
+      "claude_skills_ad_creative_scripts_ad_copy_validator_validate_meta_feed",
+      "claude_skills_referral_program_references_measurement_framework",
+      "claude_skills_referral_program_references_program_mechanics",
+      "claude_skills_referral_program_scripts_referral_roi_calculator",
+      "claude_skills_referral_program_scripts_referral_roi_calculator_build_monthly_projection",
+      "claude_skills_referral_program_scripts_referral_roi_calculator_calculate_break_even_referral_rate",
+      "claude_skills_referral_program_scripts_referral_roi_calculator_calculate_cac_via_referral",
+      "claude_skills_referral_program_scripts_referral_roi_calculator_calculate_monthly_program_cost",
+      "claude_skills_referral_program_scripts_referral_roi_calculator_calculate_monthly_revenue",
+      "claude_skills_referral_program_scripts_referral_roi_calculator_calculate_optimal_reward",
+      "claude_skills_referral_program_scripts_referral_roi_calculator_calculate_referrals_per_month",
+      "claude_skills_referral_program_scripts_referral_roi_calculator_calculate_roi",
+      "claude_skills_referral_program_scripts_referral_roi_calculator_find_break_even_month",
+      "claude_skills_referral_program_scripts_referral_roi_calculator_format_currency",
+      "claude_skills_referral_program_scripts_referral_roi_calculator_format_pct",
+      "claude_skills_referral_program_scripts_referral_roi_calculator_main",
+      "claude_skills_referral_program_scripts_referral_roi_calculator_print_report",
+      "claude_skills_referral_program_scripts_referral_roi_calculator_rationale_117",
+      "claude_skills_referral_program_scripts_referral_roi_calculator_rationale_142",
+      "claude_skills_referral_program_scripts_referral_roi_calculator_rationale_165",
+      "claude_skills_referral_program_scripts_referral_roi_calculator_rationale_2",
+      "claude_skills_referral_program_scripts_referral_roi_calculator_rationale_40",
+      "claude_skills_referral_program_scripts_referral_roi_calculator_rationale_58",
+      "claude_skills_referral_program_scripts_referral_roi_calculator_rationale_71",
+      "claude_skills_referral_program_scripts_referral_roi_calculator_rationale_87",
+      "claude_skills_referral_program_scripts_referral_roi_calculator_run",
+      "claude_skills_referral_program_skill",
+      "claude_skills_social_content_references_platforms",
+      "claude_skills_social_content_skill",
+      "collections",
+      "re"
+    ],
+    "3": [
+      "docx",
+      "docx_enum_table",
+      "docx_enum_text",
+      "docx_oxml",
+      "docx_oxml_ns",
+      "docx_shared",
+      "launch_rs_company_partnership_build",
+      "launch_rs_company_partnership_build_doc",
+      "launch_rs_company_partnership_build_p",
+      "launch_rs_company_partnership_build_put",
+      "launch_rs_company_partnership_build_tb",
+      "launch_rs_content_press_fill_press_request",
+      "launch_rs_content_press_fill_press_request_add_lines",
+      "launch_rs_content_press_fill_press_request_set_cell",
+      "launch_rs_content_press_fill_press_request_style",
+      "launch_rs_design_booth_megashow_build_rental_docx",
+      "launch_rs_design_booth_megashow_build_rental_docx_cell",
+      "launch_rs_design_booth_megashow_build_rental_docx_para",
+      "launch_rs_design_booth_megashow_build_rental_docx_rationale_1",
+      "launch_rs_design_booth_megashow_build_rental_docx_run",
+      "launch_rs_design_booth_megashow_build_rental_docx_shade",
+      "launch_rs_design_booth_megashow_build_rental_docx_widths",
+      "launch_rs_expert_build_agreement_docx",
+      "launch_rs_expert_build_agreement_docx_rationale_1",
+      "launch_rs_expert_build_agreement_docx_runs",
+      "launch_rs_expert_build_agreement_v2",
+      "launch_rs_expert_build_agreement_v2_article",
+      "launch_rs_expert_build_agreement_v2_para",
+      "launch_rs_expert_build_agreement_v2_rationale_1",
+      "launch_rs_expert_build_agreement_v2_shade",
+      "launch_rs_expert_build_agreement_v2_table",
+      "launch_rs_gov_build_change2_request",
+      "launch_rs_gov_build_change2_request_para",
+      "launch_rs_gov_build_change2_request_put",
+      "launch_rs_gov_build_change2_request_rationale_1",
+      "launch_rs_gov_build_change2_request_shade",
+      "launch_rs_gov_build_change2_request_widths",
+      "launch_rs_gov_build_mold_custody",
+      "launch_rs_gov_build_mold_custody_para",
+      "launch_rs_gov_build_mold_custody_put",
+      "launch_rs_gov_build_mold_custody_shade",
+      "launch_rs_gov_build_mold_custody_table"
+    ],
+    "4": [
+      "dr_barc",
+      "launch_rs_assets_studio202611_catalog",
+      "launch_rs_content_detail_walking_redpen_2026_11_19",
+      "launch_rs_content_detail_walking_replan_30s_2026_11_20",
+      "launch_rs_content_doctor_shorts_30s",
+      "launch_rs_content_french_marketing_90d_2026_11_16",
+      "launch_rs_content_instagram_post_2026_11_05_restaurant_empathy_post",
+      "launch_rs_design_booth_megashow_boothplan_booth_plan",
+      "launch_rs_design_booth_megashow_boothplan_refeeel",
+      "launch_rs_design_booth_megashow_boothplan_rndmakers",
+      "launch_rs_design_brand_copysystem_arch_insole",
+      "launch_rs_design_brand_copysystem_copy_system",
+      "launch_rs_design_brand_copysystem_quadgrip_walking_shoe",
+      "launch_rs_design_brand_limeoptions_lime_options",
+      "launch_rs_design_brand_limeoptions_neon_lime",
+      "launch_rs_design_brand_slogan_slogan_system",
+      "launch_rs_design_brandstory_story_brand_story",
+      "launch_rs_design_brandstory_story_leemoonhong",
+      "launch_rs_design_character_reo_characterbible_reo_bible",
+      "launch_rs_design_character_reo_characterbible_reo_character",
+      "launch_rs_design_film_walkingfilm_treatment_walking_film_treatment",
+      "launch_rs_design_sticker_doctor_sticker",
+      "launch_rs_expert_doctor_consent_sms_2026_10_16",
+      "launch_rs_expert_doctor_talk_script",
+      "launch_rs_fair_buyer_intro_ko_en_quad_grip_insole",
+      "launch_rs_fair_buyer_intro_ko_en_quad_grip_walking_shoe",
+      "launch_rs_fair_buyer_intro_ko_en_rd_makers",
+      "launch_rs_fair_megashow_d5_checklist_megashow",
+      "launch_rs_fair_sdf2026_prep_sdf",
+      "launch_rs_fair_sdf2026_prep_wadiz",
+      "launch_rs_gov_final_eval_2026_11_upcycling_project",
+      "launch_rs_gov_landing_compliance_review_2026_10_30_lee_moon_hong",
+      "launch_rs_gov_plan_change2_fees_ip_gait_patent",
+      "launch_rs_gov_plan_change2_fees_ip_kcl",
+      "launch_rs_gov_plan_change2_fees_ip_retirene",
+      "launch_rs_gov_test_plan_kimco_2026_10_27_kimco",
+      "launch_rs_gov_test_plan_kimco_2026_10_27_rapha",
+      "launch_rs_sales_candu_japan_reply_2026_11_23_candu_korea",
+      "launch_rs_sales_hyundai_dept_popup_2026_11_30_hyundai_dept_store",
+      "launch_rs_sales_megashow_followup_mails_2026_11_23_korail_retail",
+      "launch_rs_sales_megashow_followup_mails_2026_11_23_re_feeel",
+      "rharashoe_brand"
+    ],
+    "5": [
+      "launch_rs_design_detail_handoff_build",
+      "launch_rs_design_detail_handoff_build_applytheme",
+      "launch_rs_design_detail_handoff_build_backmatter",
+      "launch_rs_design_detail_handoff_build_cols",
+      "launch_rs_design_detail_handoff_build_columns",
+      "launch_rs_design_detail_handoff_build_confirmed",
+      "launch_rs_design_detail_handoff_build_copycol",
+      "launch_rs_design_detail_handoff_build_cover",
+      "launch_rs_design_detail_handoff_build_cut",
+      "launch_rs_design_detail_handoff_build_cut_i",
+      "launch_rs_design_detail_handoff_build_cuts",
+      "launch_rs_design_detail_handoff_build_cuts_i",
+      "launch_rs_design_detail_handoff_build_flowmap",
+      "launch_rs_design_detail_handoff_build_h",
+      "launch_rs_design_detail_handoff_build_handoffmatter",
+      "launch_rs_design_detail_handoff_build_header",
+      "launch_rs_design_detail_handoff_build_hero_i",
+      "launch_rs_design_detail_handoff_build_i",
+      "launch_rs_design_detail_handoff_build_img",
+      "launch_rs_design_detail_handoff_build_insolechanges",
+      "launch_rs_design_detail_handoff_build_insolecover",
+      "launch_rs_design_detail_handoff_build_insolehooks",
+      "launch_rs_design_detail_handoff_build_insoleintro",
+      "launch_rs_design_detail_handoff_build_insoleshots",
+      "launch_rs_design_detail_handoff_build_laycol",
+      "launch_rs_design_detail_handoff_build_out",
+      "launch_rs_design_detail_handoff_build_p",
+      "launch_rs_design_detail_handoff_build_path",
+      "launch_rs_design_detail_handoff_build_positioning",
+      "launch_rs_design_detail_handoff_build_pptxgen",
+      "launch_rs_design_detail_handoff_build_pres",
+      "launch_rs_design_detail_handoff_build_r",
+      "launch_rs_design_detail_handoff_build_ref",
+      "launch_rs_design_detail_handoff_build_refcol",
+      "launch_rs_design_detail_handoff_build_refsoverview",
+      "launch_rs_design_detail_handoff_build_side_i",
+      "launch_rs_design_detail_handoff_build_summary",
+      "launch_rs_design_detail_handoff_build_t",
+      "launch_rs_design_detail_handoff_build_tags",
+      "launch_rs_design_detail_handoff_build_theme",
+      "launch_rs_design_detail_handoff_build_toneguide"
+    ],
+    "6": [
+      "copy",
+      "launch_rs_company_partnership_build_supply_calc",
+      "launch_rs_company_partnership_build_supply_calc_head",
+      "launch_rs_company_partnership_build_supply_calc_put",
+      "launch_rs_content_storyboard_ink_recolor",
+      "launch_rs_content_storyboard_ink_recolor_kind",
+      "launch_rs_design_booth_megashow_fill_kdrs_form",
+      "launch_rs_design_booth_megashow_fill_kdrs_form_rationale_1",
+      "launch_rs_design_sns_insole_hook_c_2026_12_10_mk",
+      "launch_rs_design_sns_insole_hook_c_2026_12_10_mk_f",
+      "launch_rs_design_sns_insole_hook_c_2026_12_10_mk_headline",
+      "launch_rs_design_sns_insole_hook_c_2026_12_10_mk_logo",
+      "launch_rs_design_sns_insole_hook_c_2026_12_10_mk_pill",
+      "launch_rs_expert_build_proposal_v2",
+      "launch_rs_expert_build_proposal_v2_clone",
+      "launch_rs_expert_build_proposal_v2_find",
+      "launch_rs_expert_build_proposal_v2_header",
+      "launch_rs_expert_build_proposal_v2_new_slide",
+      "launch_rs_expert_build_proposal_v2_rationale_1",
+      "launch_rs_expert_build_proposal_v2_rationale_43",
+      "launch_rs_expert_build_proposal_v2_set_text",
+      "launch_rs_expert_build_proposal_v2_textbox",
+      "launch_rs_fair_build_checklist",
+      "launch_rs_fair_build_checklist_head",
+      "launch_rs_fair_build_checklist_rationale_1",
+      "launch_rs_sales_candu_quote_build_candu_quote",
+      "launch_rs_sales_candu_quote_build_candu_quote_put",
+      "launch_rs_sales_export_quote_build_export_quote",
+      "launch_rs_sales_export_quote_build_export_quote_head",
+      "launch_rs_sales_export_quote_build_export_quote_put",
+      "lxml",
+      "openpyxl",
+      "openpyxl_drawing_image",
+      "openpyxl_formatting_rule",
+      "openpyxl_styles",
+      "openpyxl_worksheet_cell_range",
+      "openpyxl_worksheet_datavalidation",
+      "pptx",
+      "pptx_dml_color",
+      "pptx_util"
+    ],
+    "7": [
+      "arch_full_insole",
+      "capcut",
+      "company_partnershipcontractchecklist20261117",
+      "content_detail_walking_plan",
+      "content_wadiznews01kintex20261117",
+      "google_fonts_jetbrainsmono",
+      "google_fonts_notosanskr",
+      "img_brandfilmposter_jpg",
+      "img_rslogo_png",
+      "launch_rs_company_coomemo20261026",
+      "launch_rs_company_coomemo20261026_coo",
+      "launch_rs_content_threads_brand_pack_shindonggyu",
+      "launch_rs_content_video_insole_cmsong_review_2026_11_08",
+      "launch_rs_content_video_insole_shorts_storyboard_2026_11_09",
+      "launch_rs_content_video_insole_shorts_storyboard_2026_11_09__ref__content_insole_mz_strategy",
+      "launch_rs_design_hangtag_hangtag_walking_quad_grip_working_shoe",
+      "launch_rs_design_hangtag_hangtag_walking_recycled_pvc",
+      "launch_rs_design_hangtag_hangtag_walking_waste_tire_rubber",
+      "launch_rs_expert_endorsement",
+      "launch_rs_ip_status",
+      "launch_rs_landing_indexv120261004_index",
+      "launch_rs_landing_indexv120261004_quadgrip_walking_shoe",
+      "launch_rs_log",
+      "launch_rs_log__ref__expert_doctor_collab_plan",
+      "launch_rs_log_arch_gadeuk_insole",
+      "launch_rs_log_choi_jaeho",
+      "launch_rs_log_e_silipolyrene",
+      "launch_rs_log_lapa",
+      "launch_rs_log_lee_moon_hong",
+      "launch_rs_log_quad_grip",
+      "launch_rs_log_rharashoe",
+      "launch_rs_log_v12_video",
+      "launch_rs_log_wadiz",
+      "launch_rs_log_walking_shoe",
+      "lee_mun_hong",
+      "qc_2026_09_24_시사출_품평",
+      "research_voc_field",
+      "rndmakers_corp",
+      "wadiz"
+    ],
+    "8": [
+      "launch_rs_design_booth_megashow_render_booth_photo",
+      "launch_rs_design_booth_megashow_render_booth_photo_blend",
+      "launch_rs_design_booth_megashow_render_booth_photo_blend_getattr",
+      "launch_rs_design_booth_megashow_render_booth_photo_blend_getattr_call",
+      "launch_rs_design_booth_megashow_render_booth_photo_box",
+      "launch_rs_design_booth_megashow_render_booth_photo_boxes_row",
+      "launch_rs_design_booth_megashow_render_booth_photo_boxes_row_fn",
+      "launch_rs_design_booth_megashow_render_booth_photo_counter",
+      "launch_rs_design_booth_megashow_render_booth_photo_counter_art",
+      "launch_rs_design_booth_megashow_render_booth_photo_cut",
+      "launch_rs_design_booth_megashow_render_booth_photo_on_floor",
+      "launch_rs_design_booth_megashow_render_booth_photo_p",
+      "launch_rs_design_booth_megashow_render_booth_photo_photo",
+      "launch_rs_design_booth_megashow_render_booth_photo_poly",
+      "launch_rs_design_booth_megashow_render_booth_photo_put",
+      "launch_rs_design_booth_megashow_render_booth_photo_quad_paste",
+      "launch_rs_design_booth_megashow_render_booth_photo_rationale_1",
+      "launch_rs_design_booth_megashow_render_booth_photo_rationale_173",
+      "launch_rs_design_booth_megashow_render_booth_photo_rationale_19",
+      "launch_rs_design_booth_megashow_render_booth_photo_rationale_30",
+      "launch_rs_design_booth_megashow_render_booth_photo_rationale_78",
+      "launch_rs_design_booth_megashow_render_booth_photo_rationale_94",
+      "launch_rs_design_booth_megashow_render_booth_photo_sc",
+      "launch_rs_design_booth_megashow_render_booth_photo_shadow",
+      "launch_rs_design_booth_megashow_render_booth_photo_shoes_row",
+      "launch_rs_design_booth_megashow_render_booth_photo_shoes_row_fn",
+      "launch_rs_design_booth_megashow_render_booth_photo_showcase",
+      "launch_rs_design_booth_megashow_render_booth_photo_slipper",
+      "launch_rs_design_booth_megashow_render_booth_photo_wall_quad",
+      "launch_rs_design_booth_megashow_render_booth_photo_wall_shelf",
+      "launch_rs_design_booth_megashow_render_booth_photo_xban",
+      "launch_rs_design_booth_megashow_render_booth_photo_z"
+    ],
+    "9": [
+      "launch_rs_design_deck_product_build_l",
+      "launch_rs_sales_build_company_deck_v2",
+      "launch_rs_sales_build_company_deck_v2_build",
+      "launch_rs_sales_build_company_deck_v2_build_items",
+      "launch_rs_sales_build_company_deck_v2_build_panel",
+      "launch_rs_sales_build_company_deck_v2_build_slide",
+      "launch_rs_sales_build_company_deck_v2_build_table",
+      "launch_rs_sales_build_company_deck_v2_c",
+      "launch_rs_sales_build_company_deck_v2_col",
+      "launch_rs_sales_build_company_deck_v2_img",
+      "launch_rs_sales_build_company_deck_v2_pptxgen",
+      "launch_rs_sales_build_company_deck_v2_span",
+      "launch_rs_sales_build_company_deck_v2_t",
+      "launch_rs_sales_fair_reports_2026_11_build_fair_reports",
+      "launch_rs_sales_fair_reports_2026_11_build_fair_reports_bd",
+      "launch_rs_sales_fair_reports_2026_11_build_fair_reports_borders",
+      "launch_rs_sales_fair_reports_2026_11_build_fair_reports_bullets",
+      "launch_rs_sales_fair_reports_2026_11_build_fair_reports_c",
+      "launch_rs_sales_fair_reports_2026_11_build_fair_reports_document_packer_paragraph_textrun_table_tablerow_tablecell_widthtype_alignmenttype_borderstyle_shadingtype_imagerun_verticalalign",
+      "launch_rs_sales_fair_reports_2026_11_build_fair_reports_fs",
+      "launch_rs_sales_fair_reports_2026_11_build_fair_reports_h",
+      "launch_rs_sales_fair_reports_2026_11_build_fair_reports_img",
+      "launch_rs_sales_fair_reports_2026_11_build_fair_reports_mega",
+      "launch_rs_sales_fair_reports_2026_11_build_fair_reports_mk",
+      "launch_rs_sales_fair_reports_2026_11_build_fair_reports_p",
+      "launch_rs_sales_fair_reports_2026_11_build_fair_reports_path",
+      "launch_rs_sales_fair_reports_2026_11_build_fair_reports_r",
+      "launch_rs_sales_fair_reports_2026_11_build_fair_reports_report",
+      "launch_rs_sales_fair_reports_2026_11_build_fair_reports_row",
+      "launch_rs_sales_fair_reports_2026_11_build_fair_reports_sdf",
+      "launch_rs_sales_fair_reports_2026_11_build_fair_reports_todo",
+      "ref_docx"
+    ],
+    "10": [
+      "launch_rs_content_leadmagnet_render",
+      "launch_rs_content_leadmagnet_render_chromium",
+      "launch_rs_content_leadmagnet_render_require",
+      "launch_rs_design_brand_render",
+      "launch_rs_design_brand_render_chromium",
+      "launch_rs_design_brand_render_outro",
+      "launch_rs_design_brand_render_outro_chromium",
+      "launch_rs_design_brand_render_outro_require",
+      "launch_rs_design_brand_render_outro_v",
+      "launch_rs_design_brand_render_p",
+      "launch_rs_design_brand_render_require",
+      "launch_rs_design_cardnews_render",
+      "launch_rs_design_cardnews_render_chromium",
+      "launch_rs_design_cardnews_render_p",
+      "launch_rs_design_cardnews_render_require",
+      "launch_rs_design_character_build_sheet",
+      "launch_rs_design_character_build_sheet_chromium",
+      "launch_rs_design_character_build_sheet_keys",
+      "launch_rs_design_character_build_sheet_require",
+      "launch_rs_design_character_build_sheet_review",
+      "launch_rs_design_character_build_sheet_tag",
+      "launch_rs_design_fair_print_render",
+      "launch_rs_design_fair_print_render_chromium",
+      "launch_rs_design_fair_print_render_man",
+      "launch_rs_design_fair_print_render_require",
+      "launch_rs_design_hangtag_render",
+      "launch_rs_design_hangtag_render_chromium",
+      "launch_rs_design_hangtag_render_require",
+      "ref_fs",
+      "ref_module",
+      "ref_playwright"
+    ],
+    "11": [
+      "fonttools_pens_basepen",
+      "fonttools_pens_svgpathpen",
+      "fonttools_pens_transformpen",
+      "fonttools_ttlib",
+      "launch_rs_design_brand_make_lockup_stack",
+      "launch_rs_design_brand_make_lockup_stack_abspen",
+      "launch_rs_design_brand_make_lockup_stack_abspen_closepath",
+      "launch_rs_design_brand_make_lockup_stack_abspen_curvetoone",
+      "launch_rs_design_brand_make_lockup_stack_abspen_init",
+      "launch_rs_design_brand_make_lockup_stack_abspen_lineto",
+      "launch_rs_design_brand_make_lockup_stack_abspen_moveto",
+      "launch_rs_design_brand_make_lockup_stack_abspen_qcurvetoone",
+      "launch_rs_design_brand_make_lockup_stack_curve_d",
+      "launch_rs_design_brand_make_lockup_stack_py_basepen",
+      "launch_rs_design_brand_make_lockup_stack_rationale_1",
+      "launch_rs_design_brand_make_lockup_stack_rationale_36",
+      "launch_rs_design_brand_make_lockup_stack_text_d",
+      "launch_rs_design_brand_make_logo_svg",
+      "launch_rs_design_brand_make_logo_svg_abspen",
+      "launch_rs_design_brand_make_logo_svg_abspen_closepath",
+      "launch_rs_design_brand_make_logo_svg_abspen_curvetoone",
+      "launch_rs_design_brand_make_logo_svg_abspen_init",
+      "launch_rs_design_brand_make_logo_svg_abspen_lineto",
+      "launch_rs_design_brand_make_logo_svg_abspen_moveto",
+      "launch_rs_design_brand_make_logo_svg_abspen_qcurvetoone",
+      "launch_rs_design_brand_make_logo_svg_curve_d",
+      "launch_rs_design_brand_make_logo_svg_py_basepen",
+      "launch_rs_design_brand_make_logo_svg_rationale_1",
+      "launch_rs_design_brand_make_logo_svg_text_d",
+      "potrace"
+    ],
+    "12": [
+      "launch_rs_design_fair_print_build_contour_from_png",
+      "launch_rs_design_fair_print_build_standee",
+      "launch_rs_design_film_brand_film_flow_music",
+      "launch_rs_design_film_brand_film_flow_music_hit",
+      "launch_rs_design_film_brand_film_flow_music_pad",
+      "launch_rs_design_film_brand_film_flow_music_pluck",
+      "launch_rs_design_film_brand_film_flow_music_rationale_1",
+      "launch_rs_design_film_reo_ep01_mix",
+      "launch_rs_design_film_reo_ep01_mix_glide",
+      "launch_rs_design_film_reo_ep01_mix_hat",
+      "launch_rs_design_film_reo_ep01_mix_keys",
+      "launch_rs_design_film_reo_ep01_mix_kick",
+      "launch_rs_design_film_reo_ep01_mix_mtof",
+      "launch_rs_design_film_reo_ep01_mix_rationale_1",
+      "launch_rs_design_film_reo_ep01_mix_snare",
+      "launch_rs_design_film_walking_film_mix",
+      "launch_rs_design_film_walking_film_mix_bass",
+      "launch_rs_design_film_walking_film_mix_glock",
+      "launch_rs_design_film_walking_film_mix_hat",
+      "launch_rs_design_film_walking_film_mix_kick",
+      "launch_rs_design_film_walking_film_mix_mtof",
+      "launch_rs_design_film_walking_film_mix_rationale_1",
+      "launch_rs_design_video_hero_rings_video",
+      "launch_rs_design_video_hero_rings_video_env",
+      "launch_rs_design_video_hero_rings_video_rot",
+      "launch_rs_design_video_hero_rings_video_scene",
+      "launch_rs_design_video_hero_rings_video_sdf_ring",
+      "numpy",
+      "sfx",
+      "soundfile"
+    ],
+    "13": [
+      "launch_rs_design_detail_walking_build",
+      "launch_rs_design_detail_walking_build_applytheme",
+      "launch_rs_design_detail_walking_build_backmatter",
+      "launch_rs_design_detail_walking_build_cols",
+      "launch_rs_design_detail_walking_build_columns",
+      "launch_rs_design_detail_walking_build_copycol",
+      "launch_rs_design_detail_walking_build_cover",
+      "launch_rs_design_detail_walking_build_cut",
+      "launch_rs_design_detail_walking_build_cuts",
+      "launch_rs_design_detail_walking_build_flowmap",
+      "launch_rs_design_detail_walking_build_h",
+      "launch_rs_design_detail_walking_build_header",
+      "launch_rs_design_detail_walking_build_img",
+      "launch_rs_design_detail_walking_build_laycol",
+      "launch_rs_design_detail_walking_build_out",
+      "launch_rs_design_detail_walking_build_p",
+      "launch_rs_design_detail_walking_build_path",
+      "launch_rs_design_detail_walking_build_positioning",
+      "launch_rs_design_detail_walking_build_pptxgen",
+      "launch_rs_design_detail_walking_build_pres",
+      "launch_rs_design_detail_walking_build_r",
+      "launch_rs_design_detail_walking_build_ref",
+      "launch_rs_design_detail_walking_build_refcol",
+      "launch_rs_design_detail_walking_build_refsoverview",
+      "launch_rs_design_detail_walking_build_summary",
+      "launch_rs_design_detail_walking_build_t",
+      "launch_rs_design_detail_walking_build_tags",
+      "launch_rs_design_detail_walking_build_theme",
+      "launch_rs_design_detail_walking_build_toneguide"
+    ],
+    "14": [
+      "claude_skills_campaign_analytics_scripts_attribution_analyzer",
+      "claude_skills_campaign_analytics_scripts_attribution_analyzer_compute_summary",
+      "claude_skills_campaign_analytics_scripts_attribution_analyzer_first_touch_attribution",
+      "claude_skills_campaign_analytics_scripts_attribution_analyzer_format_text",
+      "claude_skills_campaign_analytics_scripts_attribution_analyzer_last_touch_attribution",
+      "claude_skills_campaign_analytics_scripts_attribution_analyzer_linear_attribution",
+      "claude_skills_campaign_analytics_scripts_attribution_analyzer_main",
+      "claude_skills_campaign_analytics_scripts_attribution_analyzer_parse_timestamp",
+      "claude_skills_campaign_analytics_scripts_attribution_analyzer_position_based_attribution",
+      "claude_skills_campaign_analytics_scripts_attribution_analyzer_py_any",
+      "claude_skills_campaign_analytics_scripts_attribution_analyzer_rationale_138",
+      "claude_skills_campaign_analytics_scripts_attribution_analyzer_rationale_174",
+      "claude_skills_campaign_analytics_scripts_attribution_analyzer_rationale_190",
+      "claude_skills_campaign_analytics_scripts_attribution_analyzer_rationale_2",
+      "claude_skills_campaign_analytics_scripts_attribution_analyzer_rationale_209",
+      "claude_skills_campaign_analytics_scripts_attribution_analyzer_rationale_278",
+      "claude_skills_campaign_analytics_scripts_attribution_analyzer_rationale_30",
+      "claude_skills_campaign_analytics_scripts_attribution_analyzer_rationale_37",
+      "claude_skills_campaign_analytics_scripts_attribution_analyzer_rationale_47",
+      "claude_skills_campaign_analytics_scripts_attribution_analyzer_rationale_63",
+      "claude_skills_campaign_analytics_scripts_attribution_analyzer_rationale_79",
+      "claude_skills_campaign_analytics_scripts_attribution_analyzer_rationale_96",
+      "claude_skills_campaign_analytics_scripts_attribution_analyzer_run_model",
+      "claude_skills_campaign_analytics_scripts_attribution_analyzer_safe_divide",
+      "claude_skills_campaign_analytics_scripts_attribution_analyzer_time_decay_attribution",
+      "datetime"
+    ],
+    "15": [
+      "launch_rs_design_brand_story_render",
+      "launch_rs_design_brand_story_render_chromium",
+      "launch_rs_design_brand_story_render_dir",
+      "launch_rs_design_brand_story_render_p",
+      "launch_rs_design_brand_story_render_require",
+      "launch_rs_design_insole_hero_render",
+      "launch_rs_design_insole_hero_render_chromium",
+      "launch_rs_design_insole_hero_render_here",
+      "launch_rs_design_insole_hero_render_require",
+      "launch_rs_design_logo_guide_render_assets",
+      "launch_rs_design_logo_guide_render_assets_b",
+      "launch_rs_design_logo_guide_render_assets_chromium",
+      "launch_rs_design_logo_guide_render_assets_dir",
+      "launch_rs_design_logo_guide_render_assets_logo",
+      "launch_rs_design_logo_guide_render_assets_require",
+      "launch_rs_design_logo_guide_render_assets_show",
+      "launch_rs_design_logo_guide_render_assets_tiles",
+      "launch_rs_design_logo_guide_render_assets_tmp",
+      "launch_rs_expert_shoot_prop_render_pdf",
+      "launch_rs_expert_shoot_prop_render_pdf_chromium",
+      "launch_rs_expert_shoot_prop_render_pdf_here",
+      "launch_rs_expert_shoot_prop_render_pdf_p",
+      "launch_rs_expert_shoot_prop_render_pdf_require",
+      "ref_path",
+      "ref_url"
+    ],
+    "16": [
+      "launch_rs_design_film_brand_film_flow_retouch_retouch_outsole",
+      "launch_rs_design_film_brand_film_flow_retouch_retouch_outsole_rationale_1",
+      "launch_rs_design_film_reo_ep01_cutout",
+      "launch_rs_design_film_reo_ep01_cutout_cut",
+      "launch_rs_design_film_reo_ep01_cutout_rationale_1",
+      "launch_rs_design_onepager_cut_insole",
+      "launch_rs_design_onepager_cut_insole_rationale_1",
+      "launch_rs_design_onepager_cut_shoes",
+      "launch_rs_design_onepager_cut_shoes_rationale_1",
+      "launch_rs_design_onepager_cut_shoes_v2",
+      "launch_rs_design_onepager_cut_shoes_v2_rationale_1",
+      "launch_rs_design_onepager_studio",
+      "launch_rs_design_onepager_studio_rationale_1",
+      "launch_rs_design_onepager_studio_tile",
+      "launch_rs_sales_deck_v3_make_cards",
+      "launch_rs_sales_deck_v3_make_cards_card",
+      "launch_rs_sales_deck_v3_make_cards_top",
+      "launch_rs_sales_insole_deck_make_cards",
+      "launch_rs_sales_insole_deck_make_cards_card",
+      "launch_rs_sales_walking_deck_make_cards",
+      "launch_rs_sales_walking_deck_make_cards_card",
+      "pil",
+      "scipy",
+      "scipy_interpolate",
+      "scipy_spatial"
+    ],
+    "17": [
+      "launch_rs_sales_deck_v3_build",
+      "launch_rs_sales_deck_v3_build_ab",
+      "launch_rs_sales_deck_v3_build_bg",
+      "launch_rs_sales_deck_v3_build_btn",
+      "launch_rs_sales_deck_v3_build_bullets",
+      "launch_rs_sales_deck_v3_build_c",
+      "launch_rs_sales_deck_v3_build_ch",
+      "launch_rs_sales_deck_v3_build_ct",
+      "launch_rs_sales_deck_v3_build_eyebrow",
+      "launch_rs_sales_deck_v3_build_foot",
+      "launch_rs_sales_deck_v3_build_logo",
+      "launch_rs_sales_deck_v3_build_moq",
+      "launch_rs_sales_deck_v3_build_nums",
+      "launch_rs_sales_deck_v3_build_p",
+      "launch_rs_sales_deck_v3_build_pill",
+      "launch_rs_sales_deck_v3_build_pptxgen",
+      "launch_rs_sales_deck_v3_build_q4",
+      "launch_rs_sales_deck_v3_build_rfcards",
+      "launch_rs_sales_deck_v3_build_rfmark",
+      "launch_rs_sales_deck_v3_build_rsp",
+      "launch_rs_sales_deck_v3_build_s",
+      "launch_rs_sales_deck_v3_build_t",
+      "launch_rs_sales_deck_v3_build_terms"
+    ],
+    "18": [
+      "launch_rs_design_brochure_build",
+      "launch_rs_design_brochure_build_applytheme",
+      "launch_rs_design_brochure_build_pptxgen",
+      "launch_rs_design_brochure_build_theme",
+      "launch_rs_design_deck_intro_build",
+      "launch_rs_design_deck_intro_build4",
+      "launch_rs_design_deck_intro_build4_applytheme",
+      "launch_rs_design_deck_intro_build4_pptxgen",
+      "launch_rs_design_deck_intro_build4_theme",
+      "launch_rs_design_deck_intro_build_applytheme",
+      "launch_rs_design_deck_intro_build_pptxgen",
+      "launch_rs_design_deck_intro_build_theme",
+      "launch_rs_design_onepager_build",
+      "launch_rs_design_onepager_build_applytheme",
+      "launch_rs_design_onepager_build_b2b",
+      "launch_rs_design_onepager_build_b2b_applytheme",
+      "launch_rs_design_onepager_build_b2b_pptxgen",
+      "launch_rs_design_onepager_build_b2b_theme",
+      "launch_rs_design_onepager_build_pptxgen",
+      "launch_rs_design_onepager_build_theme",
+      "ref",
+      "ref_pptxgenjs"
+    ],
+    "19": [
+      "claude",
+      "claude_agents_content_creator",
+      "claude_agents_daily_assistant",
+      "claude_agents_deploy_reviewer",
+      "claude_agents_harness_designer",
+      "claude_agents_marketing_expert",
+      "claude_agents_researcher",
+      "claude_agents_rs_brand_designer",
+      "claude_agents_rs_compliance",
+      "claude_agents_rs_cs",
+      "claude_agents_rs_finance",
+      "claude_agents_rs_launch_pm",
+      "claude_agents_rs_product",
+      "claude_agents_rs_supply",
+      "claude_agents_sales_ops",
+      "claude_skills_ad_creative_skill",
+      "claude_skills_campaign_analytics_skill",
+      "launch_rs_company_product_master",
+      "sodam_o_brain",
+      "workflows_rs_company_os",
+      "workflows_rs_launch"
+    ],
+    "20": [
+      "launch_rs_design_hangtag_build",
+      "launch_rs_design_hangtag_build_bmap",
+      "launch_rs_design_hangtag_build_bottomoutside",
+      "launch_rs_design_hangtag_build_cover",
+      "launch_rs_design_hangtag_build_css",
+      "launch_rs_design_hangtag_build_dots",
+      "launch_rs_design_hangtag_build_feat",
+      "launch_rs_design_hangtag_build_flappath",
+      "launch_rs_design_hangtag_build_herring",
+      "launch_rs_design_hangtag_build_holes",
+      "launch_rs_design_hangtag_build_ic",
+      "launch_rs_design_hangtag_build_icon",
+      "launch_rs_design_hangtag_build_intro",
+      "launch_rs_design_hangtag_build_logo",
+      "launch_rs_design_hangtag_build_page",
+      "launch_rs_design_hangtag_build_products",
+      "launch_rs_design_hangtag_build_px",
+      "launch_rs_design_hangtag_build_quality",
+      "launch_rs_design_hangtag_build_quote",
+      "launch_rs_design_hangtag_build_story",
+      "launch_rs_design_hangtag_build_zig"
+    ],
+    "21": [
+      "launch_rs_content_sns_day1_build_day1",
+      "launch_rs_content_sns_day1_build_day1_at",
+      "launch_rs_content_sns_day1_build_day1_checks",
+      "launch_rs_content_sns_day1_build_day1_chromium",
+      "launch_rs_content_sns_day1_build_day1_crop",
+      "launch_rs_content_sns_day1_build_day1_cuts",
+      "launch_rs_content_sns_day1_build_day1_head",
+      "launch_rs_content_sns_day1_build_day1_logo",
+      "launch_rs_content_sns_day1_build_day1_pop",
+      "launch_rs_content_sns_day1_build_day1_quotes",
+      "launch_rs_content_sns_day1_build_day1_reelcheck",
+      "launch_rs_content_sns_day1_build_day1_require",
+      "launch_rs_content_sns_day1_build_day1_ringsvg",
+      "launch_rs_content_sns_day1_build_day1_sc",
+      "launch_rs_content_sns_day1_build_day1_sheet",
+      "launch_rs_content_sns_day1_build_day1_shoe",
+      "launch_rs_content_sns_day1_build_day1_slides",
+      "launch_rs_content_sns_day1_build_day1_stillat",
+      "launch_rs_content_sns_day1_build_day1_t",
+      "ref_child_process"
+    ],
+    "22": [
+      "launch_rs_gov_final_eval_2026_11_build",
+      "launch_rs_gov_final_eval_2026_11_build_base",
+      "launch_rs_gov_final_eval_2026_11_build_box",
+      "launch_rs_gov_final_eval_2026_11_build_c",
+      "launch_rs_gov_final_eval_2026_11_build_fs",
+      "launch_rs_gov_final_eval_2026_11_build_h",
+      "launch_rs_gov_final_eval_2026_11_build_img",
+      "launch_rs_gov_final_eval_2026_11_build_kp",
+      "launch_rs_gov_final_eval_2026_11_build_p",
+      "launch_rs_gov_final_eval_2026_11_build_part",
+      "launch_rs_gov_final_eval_2026_11_build_pic",
+      "launch_rs_gov_final_eval_2026_11_build_plan",
+      "launch_rs_gov_final_eval_2026_11_build_pptxgen",
+      "launch_rs_gov_final_eval_2026_11_build_s",
+      "launch_rs_gov_final_eval_2026_11_build_script",
+      "launch_rs_gov_final_eval_2026_11_build_steps",
+      "launch_rs_gov_final_eval_2026_11_build_t",
+      "launch_rs_gov_final_eval_2026_11_build_tbl",
+      "launch_rs_gov_final_eval_2026_11_build_tests"
+    ],
+    "23": [
+      "argparse",
+      "claude_skills_paid_ads_references_platform_setup_checklists",
+      "claude_skills_paid_ads_references_scoring_system",
+      "claude_skills_paid_ads_scripts_ad_health_scorer",
+      "claude_skills_paid_ads_scripts_ad_health_scorer_aggregate_platforms",
+      "claude_skills_paid_ads_scripts_ad_health_scorer_main",
+      "claude_skills_paid_ads_scripts_ad_health_scorer_print_report",
+      "claude_skills_paid_ads_scripts_ad_health_scorer_rationale_2",
+      "claude_skills_paid_ads_scripts_ad_health_scorer_score_platform",
+      "csv",
+      "launch_rs_design_cardnews_build",
+      "launch_rs_design_cardnews_build_page",
+      "launch_rs_design_cardnews_build_rationale_1",
+      "pathlib",
+      "scripts_rs_to_dashboard",
+      "scripts_rs_to_dashboard_main",
+      "scripts_rs_to_dashboard_owner",
+      "scripts_rs_to_dashboard_rationale_2"
+    ],
+    "24": [
+      "launch_rs_sales_deck_v3_build_rs7",
+      "launch_rs_sales_deck_v3_build_rs7_adv",
+      "launch_rs_sales_deck_v3_build_rs7_bg",
+      "launch_rs_sales_deck_v3_build_rs7_btn",
+      "launch_rs_sales_deck_v3_build_rs7_bullets",
+      "launch_rs_sales_deck_v3_build_rs7_c",
+      "launch_rs_sales_deck_v3_build_rs7_eyebrow",
+      "launch_rs_sales_deck_v3_build_rs7_foot",
+      "launch_rs_sales_deck_v3_build_rs7_logo",
+      "launch_rs_sales_deck_v3_build_rs7_moq",
+      "launch_rs_sales_deck_v3_build_rs7_p",
+      "launch_rs_sales_deck_v3_build_rs7_pill",
+      "launch_rs_sales_deck_v3_build_rs7_pptxgen",
+      "launch_rs_sales_deck_v3_build_rs7_q4",
+      "launch_rs_sales_deck_v3_build_rs7_rfmark",
+      "launch_rs_sales_deck_v3_build_rs7_rsp",
+      "launch_rs_sales_deck_v3_build_rs7_t",
+      "launch_rs_sales_deck_v3_build_rs7_terms"
+    ],
+    "25": [
+      "launch_rs_sales_deck_v3_build_rs_brand_en",
+      "launch_rs_sales_deck_v3_build_rs_brand_en_bg",
+      "launch_rs_sales_deck_v3_build_rs_brand_en_btn",
+      "launch_rs_sales_deck_v3_build_rs_brand_en_bullets",
+      "launch_rs_sales_deck_v3_build_rs_brand_en_c",
+      "launch_rs_sales_deck_v3_build_rs_brand_en_cp",
+      "launch_rs_sales_deck_v3_build_rs_brand_en_eyebrow",
+      "launch_rs_sales_deck_v3_build_rs_brand_en_foot",
+      "launch_rs_sales_deck_v3_build_rs_brand_en_logo",
+      "launch_rs_sales_deck_v3_build_rs_brand_en_p",
+      "launch_rs_sales_deck_v3_build_rs_brand_en_pill",
+      "launch_rs_sales_deck_v3_build_rs_brand_en_pptxgen",
+      "launch_rs_sales_deck_v3_build_rs_brand_en_q4",
+      "launch_rs_sales_deck_v3_build_rs_brand_en_rfmark",
+      "launch_rs_sales_deck_v3_build_rs_brand_en_rsp",
+      "launch_rs_sales_deck_v3_build_rs_brand_en_sz",
+      "launch_rs_sales_deck_v3_build_rs_brand_en_t",
+      "launch_rs_sales_deck_v3_build_rs_brand_en_terms"
+    ],
+    "26": [
+      "claude_skills_campaign_analytics_scripts_campaign_roi_calculator",
+      "claude_skills_campaign_analytics_scripts_campaign_roi_calculator_assess_performance",
+      "claude_skills_campaign_analytics_scripts_campaign_roi_calculator_calculate_campaign_metrics",
+      "claude_skills_campaign_analytics_scripts_campaign_roi_calculator_calculate_portfolio_summary",
+      "claude_skills_campaign_analytics_scripts_campaign_roi_calculator_format_text",
+      "claude_skills_campaign_analytics_scripts_campaign_roi_calculator_get_benchmark",
+      "claude_skills_campaign_analytics_scripts_campaign_roi_calculator_main",
+      "claude_skills_campaign_analytics_scripts_campaign_roi_calculator_py_any",
+      "claude_skills_campaign_analytics_scripts_campaign_roi_calculator_rationale_118",
+      "claude_skills_campaign_analytics_scripts_campaign_roi_calculator_rationale_2",
+      "claude_skills_campaign_analytics_scripts_campaign_roi_calculator_rationale_234",
+      "claude_skills_campaign_analytics_scripts_campaign_roi_calculator_rationale_300",
+      "claude_skills_campaign_analytics_scripts_campaign_roi_calculator_rationale_406",
+      "claude_skills_campaign_analytics_scripts_campaign_roi_calculator_rationale_67",
+      "claude_skills_campaign_analytics_scripts_campaign_roi_calculator_rationale_74",
+      "claude_skills_campaign_analytics_scripts_campaign_roi_calculator_rationale_84",
+      "claude_skills_campaign_analytics_scripts_campaign_roi_calculator_safe_divide"
+    ],
+    "27": [
+      "claude_skills_campaign_analytics_scripts_funnel_analyzer",
+      "claude_skills_campaign_analytics_scripts_funnel_analyzer_analyze_funnel",
+      "claude_skills_campaign_analytics_scripts_funnel_analyzer_compare_segments",
+      "claude_skills_campaign_analytics_scripts_funnel_analyzer_format_single_funnel_text",
+      "claude_skills_campaign_analytics_scripts_funnel_analyzer_format_text",
+      "claude_skills_campaign_analytics_scripts_funnel_analyzer_main",
+      "claude_skills_campaign_analytics_scripts_funnel_analyzer_py_any",
+      "claude_skills_campaign_analytics_scripts_funnel_analyzer_rationale_104",
+      "claude_skills_campaign_analytics_scripts_funnel_analyzer_rationale_160",
+      "claude_skills_campaign_analytics_scripts_funnel_analyzer_rationale_191",
+      "claude_skills_campaign_analytics_scripts_funnel_analyzer_rationale_2",
+      "claude_skills_campaign_analytics_scripts_funnel_analyzer_rationale_23",
+      "claude_skills_campaign_analytics_scripts_funnel_analyzer_rationale_243",
+      "claude_skills_campaign_analytics_scripts_funnel_analyzer_rationale_30",
+      "claude_skills_campaign_analytics_scripts_funnel_analyzer_safe_divide",
+      "sys",
+      "typing"
+    ],
+    "28": [
+      "launch_rs_content_sns_day1_caption_caption",
+      "launch_rs_content_sns_day1_reel_quadgrip_insole",
+      "launch_rs_content_sns_day1_reel_reel",
+      "launch_rs_content_sns_day1_reel_rhara_shoe",
+      "launch_rs_design_film_build_insole",
+      "launch_rs_design_film_build_insole_at",
+      "launch_rs_design_film_build_insole_chips",
+      "launch_rs_design_film_build_insole_chromium",
+      "launch_rs_design_film_build_insole_insole",
+      "launch_rs_design_film_build_insole_logo",
+      "launch_rs_design_film_build_insole_require",
+      "launch_rs_design_film_build_insole_sc",
+      "launch_rs_design_film_build_insole_t",
+      "launch_rs_design_film_readme_readme",
+      "launch_rs_design_sns_walking_story_2026_10_31_st1_st1",
+      "launch_rs_design_sns_walking_story_2026_10_31_st1_walking_shoe",
+      "launch_rs_research_customer_questions_youtube_md"
+    ],
+    "29": [
+      "launch_rs_sales_deck_v3_build_rs_brand",
+      "launch_rs_sales_deck_v3_build_rs_brand_bg",
+      "launch_rs_sales_deck_v3_build_rs_brand_btn",
+      "launch_rs_sales_deck_v3_build_rs_brand_bullets",
+      "launch_rs_sales_deck_v3_build_rs_brand_c",
+      "launch_rs_sales_deck_v3_build_rs_brand_eyebrow",
+      "launch_rs_sales_deck_v3_build_rs_brand_foot",
+      "launch_rs_sales_deck_v3_build_rs_brand_logo",
+      "launch_rs_sales_deck_v3_build_rs_brand_p",
+      "launch_rs_sales_deck_v3_build_rs_brand_pill",
+      "launch_rs_sales_deck_v3_build_rs_brand_pptxgen",
+      "launch_rs_sales_deck_v3_build_rs_brand_q4",
+      "launch_rs_sales_deck_v3_build_rs_brand_rfmark",
+      "launch_rs_sales_deck_v3_build_rs_brand_rsp",
+      "launch_rs_sales_deck_v3_build_rs_brand_t",
+      "launch_rs_sales_deck_v3_build_rs_brand_terms",
+      "launch_rs_sales_deck_v3_build_rs_brand_zone"
+    ],
+    "30": [
+      "launch_rs_company_productmaster",
+      "launch_rs_content_storyesilipolyrene",
+      "launch_rs_ipstatus",
+      "marketing_expert",
+      "product_master",
+      "rs_brand_designer",
+      "rs_cs",
+      "rs_finance",
+      "rs_product",
+      "rs_supply",
+      "wiki_marketing_brandchasmrharashoe",
+      "wiki_marketing_socialproofsubstitution",
+      "workflows_marketingprinciples_principles",
+      "workflows_rscardnews_workflow",
+      "workflows_rscompanyos_os",
+      "workflows_snscontent_workflow"
+    ],
+    "31": [
+      "launch_rs_content_detail_walking_intro_deck_build",
+      "launch_rs_content_detail_walking_intro_deck_build_c",
+      "launch_rs_content_detail_walking_intro_deck_build_chip",
+      "launch_rs_content_detail_walking_intro_deck_build_chk",
+      "launch_rs_content_detail_walking_intro_deck_build_dark",
+      "launch_rs_content_detail_walking_intro_deck_build_flow",
+      "launch_rs_content_detail_walking_intro_deck_build_foot",
+      "launch_rs_content_detail_walking_intro_deck_build_label",
+      "launch_rs_content_detail_walking_intro_deck_build_light",
+      "launch_rs_content_detail_walking_intro_deck_build_p",
+      "launch_rs_content_detail_walking_intro_deck_build_pains",
+      "launch_rs_content_detail_walking_intro_deck_build_pptxgen",
+      "launch_rs_content_detail_walking_intro_deck_build_probs",
+      "launch_rs_content_detail_walking_intro_deck_build_rows",
+      "launch_rs_content_detail_walking_intro_deck_build_s",
+      "launch_rs_content_detail_walking_intro_deck_build_t"
+    ],
+    "32": [
+      "launch_rs_expert_build_briefing",
+      "launch_rs_expert_build_briefing_applytheme",
+      "launch_rs_expert_build_briefing_cards",
+      "launch_rs_expert_build_briefing_h",
+      "launch_rs_expert_build_briefing_img",
+      "launch_rs_expert_build_briefing_out",
+      "launch_rs_expert_build_briefing_path",
+      "launch_rs_expert_build_briefing_pptxgen",
+      "launch_rs_expert_build_briefing_pres",
+      "launch_rs_expert_build_briefing_pts",
+      "launch_rs_expert_build_briefing_qs",
+      "launch_rs_expert_build_briefing_r",
+      "launch_rs_expert_build_briefing_s",
+      "launch_rs_expert_build_briefing_slide",
+      "launch_rs_expert_build_briefing_t",
+      "launch_rs_expert_build_briefing_theme"
+    ],
+    "33": [
+      "ai_studio",
+      "content_threads_brand_pack",
+      "gemini_api",
+      "kling",
+      "launch_rs_content_brand_story_v3_storybrand_2026_11_14",
+      "launch_rs_content_detail_walking_faq_2026_11_19",
+      "launch_rs_content_detail_walking_hero_pain_2026_11_19",
+      "launch_rs_content_threads_ep05_ai_spend_limit",
+      "launch_rs_content_video_brand_film_30s_sensory_2026_12_08",
+      "launch_rs_content_video_brand_film_30s_sensory_2026_12_08__ref__company_product_master",
+      "launch_rs_content_wadiz_news_01_kintex_2026_11_17",
+      "rs_compliance_process",
+      "runway",
+      "veo",
+      "wiki_brand_rharashoe_brand_story"
+    ],
+    "34": [
+      "cv2",
+      "launch_rs_company_partnership_build_h",
+      "launch_rs_design_video_hero_reveal_stills_bgc",
+      "launch_rs_design_video_hero_reveal_stills_with_sole",
+      "launch_rs_design_video_hero_walk_video",
+      "launch_rs_design_video_hero_walk_video_load",
+      "launch_rs_design_video_hero_walk_video_place",
+      "launch_rs_design_video_hero_walk_video_shota",
+      "launch_rs_design_video_hero_walk_video_shotb",
+      "launch_rs_design_video_hero_walk_video_shotc",
+      "launch_rs_design_video_hero_walk_video_shotp",
+      "launch_rs_design_video_reveal_ease",
+      "launch_rs_design_video_reveal_text_layer",
+      "launch_rs_design_video_walking_color_recolor",
+      "launch_rs_design_video_walking_color_recolor_make"
+    ],
+    "35": [
+      "launch_rs_design_fair_print_make_lockup",
+      "launch_rs_design_fair_print_make_lockup_rationale_1",
+      "launch_rs_design_fair_print_make_lockup_wordmark",
+      "launch_rs_design_fair_print_preorder_poster_walk_preorder",
+      "launch_rs_design_insole_hero_build",
+      "launch_rs_design_insole_hero_build_rationale_1",
+      "launch_rs_design_insole_hero_recolor",
+      "launch_rs_design_insole_hero_recolor_rationale_1",
+      "launch_rs_design_walking_hero_recolor",
+      "launch_rs_design_walking_hero_recolor_rationale_1",
+      "launch_rs_landing_qr_make_qr",
+      "launch_rs_landing_qr_make_qr_rationale_1",
+      "os",
+      "qrcode",
+      "qrcode_image_svg"
+    ],
+    "36": [
+      "launch_rs_sales_insole_deck_build",
+      "launch_rs_sales_insole_deck_build_bg",
+      "launch_rs_sales_insole_deck_build_box",
+      "launch_rs_sales_insole_deck_build_c",
+      "launch_rs_sales_insole_deck_build_eyebrow",
+      "launch_rs_sales_insole_deck_build_fn",
+      "launch_rs_sales_insole_deck_build_foot",
+      "launch_rs_sales_insole_deck_build_img",
+      "launch_rs_sales_insole_deck_build_p",
+      "launch_rs_sales_insole_deck_build_pill",
+      "launch_rs_sales_insole_deck_build_pptxgen",
+      "launch_rs_sales_insole_deck_build_pr",
+      "launch_rs_sales_insole_deck_build_spec",
+      "launch_rs_sales_insole_deck_build_t",
+      "launch_rs_sales_insole_deck_build_terms"
+    ],
+    "37": [
+      "base64",
+      "basehttprequesthandler",
+      "http_server",
+      "launch_rs_design_ai_gen_gemini_gen",
+      "launch_rs_design_ai_gen_gemini_gen_rationale_1",
+      "mimetypes",
+      "scripts_graphify_gemini_bridge",
+      "scripts_graphify_gemini_bridge_h",
+      "scripts_graphify_gemini_bridge_h_do_post",
+      "scripts_graphify_gemini_bridge_h_log_message",
+      "scripts_graphify_gemini_bridge_rationale_1",
+      "time",
+      "urllib_error",
+      "urllib_request"
+    ],
+    "38": [
+      "claude_skills_page_cro_scripts_conversion_audit",
+      "claude_skills_page_cro_scripts_conversion_audit_audit",
+      "claude_skills_page_cro_scripts_conversion_audit_croparser",
+      "claude_skills_page_cro_scripts_conversion_audit_croparser_handle_data",
+      "claude_skills_page_cro_scripts_conversion_audit_croparser_handle_endtag",
+      "claude_skills_page_cro_scripts_conversion_audit_croparser_handle_starttag",
+      "claude_skills_page_cro_scripts_conversion_audit_croparser_init",
+      "claude_skills_page_cro_scripts_conversion_audit_main",
+      "claude_skills_page_cro_scripts_conversion_audit_rationale_197",
+      "claude_skills_page_cro_scripts_conversion_audit_rationale_2",
+      "claude_skills_page_cro_scripts_conversion_audit_scan_text_signals",
+      "claude_skills_page_cro_scripts_conversion_audit_score_category",
+      "html_parser",
+      "htmlparser"
+    ],
+    "39": [
+      "launch_rs_content_insole_detail_plan_arch_gadeuk_insole",
+      "launch_rs_content_motion_2026_11_insole_4pm_motion_ad",
+      "launch_rs_content_sns_day1_carousel_carousel",
+      "launch_rs_content_threads_ep04_no_effect_words",
+      "launch_rs_content_threads_ep04_no_effect_words_arch_gadeuk_insole",
+      "launch_rs_content_threads_ep04_no_effect_words_arch_support_risk",
+      "launch_rs_content_threads_ep_invite_megashow",
+      "launch_rs_content_threads_ep_invite_megashow_booth_r106",
+      "launch_rs_content_threads_ep_invite_megashow_kintex_megashow",
+      "launch_rs_content_threads_ep_invite_megashow_quadgrip_walking_shoes",
+      "launch_rs_content_threads_ep_invite_megashow_rharashoe_instagram",
+      "launch_rs_content_threads_ep_invite_megashow_wadiz",
+      "launch_rs_content_threads_ep_invite_megashow_woodylike",
+      "launch_rs_design_package_review_20261013_made_for_standing"
+    ],
+    "40": [
+      "claude_skills_launch_strategy_scripts_launch_readiness_scorer",
+      "claude_skills_launch_strategy_scripts_launch_readiness_scorer_action_plan",
+      "claude_skills_launch_strategy_scripts_launch_readiness_scorer_launch_decision",
+      "claude_skills_launch_strategy_scripts_launch_readiness_scorer_main",
+      "claude_skills_launch_strategy_scripts_launch_readiness_scorer_parse_args",
+      "claude_skills_launch_strategy_scripts_launch_readiness_scorer_pretty_print",
+      "claude_skills_launch_strategy_scripts_launch_readiness_scorer_rationale_139",
+      "claude_skills_launch_strategy_scripts_launch_readiness_scorer_rationale_182",
+      "claude_skills_launch_strategy_scripts_launch_readiness_scorer_rationale_2",
+      "claude_skills_launch_strategy_scripts_launch_readiness_scorer_rationale_95",
+      "claude_skills_launch_strategy_scripts_launch_readiness_scorer_score_category",
+      "claude_skills_launch_strategy_scripts_launch_readiness_scorer_score_label",
+      "claude_skills_launch_strategy_scripts_launch_readiness_scorer_score_readiness"
+    ],
+    "41": [
+      "launch_rs_content_detail_walking_plan_md",
+      "launch_rs_design_sticker_doctor_sticker_v3_a_minimal_black",
+      "launch_rs_expert_doctor_agreement_draft_docx",
+      "launch_rs_expert_doctor_briefing_pptx",
+      "launch_rs_expert_doctor_collab_plan_contract",
+      "launch_rs_expert_doctor_collab_plan_lee_moon_hong",
+      "launch_rs_expert_doctor_collab_plan_lee_moon_hong_orthopedics",
+      "launch_rs_expert_doctor_collab_plan_rndmakers",
+      "launch_rs_expert_doctor_meeting_prep_md",
+      "launch_rs_expert_expert_endorsement_md",
+      "launch_rs_expert_quadgrip_placement_evidence_md",
+      "launch_rs_expert_shoot_prop_drawing_outsole_drawing"
+    ],
+    "42": [
+      "launch_rs_content_video_walking_shorts_build",
+      "launch_rs_content_video_walking_shorts_build_base",
+      "launch_rs_content_video_walking_shorts_build_box",
+      "launch_rs_content_video_walking_shorts_build_c",
+      "launch_rs_content_video_walking_shorts_build_cuts",
+      "launch_rs_content_video_walking_shorts_build_ed",
+      "launch_rs_content_video_walking_shorts_build_p",
+      "launch_rs_content_video_walking_shorts_build_per",
+      "launch_rs_content_video_walking_shorts_build_pptxgen",
+      "launch_rs_content_video_walking_shorts_build_rows",
+      "launch_rs_content_video_walking_shorts_build_s",
+      "launch_rs_content_video_walking_shorts_build_title"
+    ],
+    "43": [
+      "launch_rs_design_video_insole_layer_gif",
+      "launch_rs_design_video_insole_layer_gif_bez",
+      "launch_rs_design_video_insole_layer_gif_bg",
+      "launch_rs_design_video_insole_layer_gif_floor_line",
+      "launch_rs_design_video_insole_layer_gif_frame",
+      "launch_rs_design_video_insole_layer_gif_insole_shape",
+      "launch_rs_design_video_insole_layer_gif_insole_top_y",
+      "launch_rs_design_video_insole_layer_gif_label",
+      "launch_rs_design_video_insole_layer_gif_liner",
+      "launch_rs_design_video_insole_layer_gif_rot",
+      "launch_rs_design_video_insole_layer_gif_sc",
+      "launch_rs_design_video_insole_layer_gif_shoe"
+    ],
+    "44": [
+      "launch_rs_design_video_remotion_tsconfig",
+      "launch_rs_design_video_remotion_tsconfig_compileroptions",
+      "launch_rs_design_video_remotion_tsconfig_compileroptions_esmoduleinterop",
+      "launch_rs_design_video_remotion_tsconfig_compileroptions_forceconsistentcasinginfilenames",
+      "launch_rs_design_video_remotion_tsconfig_compileroptions_jsx",
+      "launch_rs_design_video_remotion_tsconfig_compileroptions_lib",
+      "launch_rs_design_video_remotion_tsconfig_compileroptions_module",
+      "launch_rs_design_video_remotion_tsconfig_compileroptions_noemit",
+      "launch_rs_design_video_remotion_tsconfig_compileroptions_skiplibcheck",
+      "launch_rs_design_video_remotion_tsconfig_compileroptions_strict",
+      "launch_rs_design_video_remotion_tsconfig_compileroptions_target",
+      "launch_rs_design_video_remotion_tsconfig_exclude"
+    ],
+    "45": [
+      "launch_rs_sales_build_intro_hmart_en",
+      "launch_rs_sales_build_intro_hmart_en_base",
+      "launch_rs_sales_build_intro_hmart_en_cols",
+      "launch_rs_sales_build_intro_hmart_en_feature",
+      "launch_rs_sales_build_intro_hmart_en_items",
+      "launch_rs_sales_build_intro_hmart_en_moq",
+      "launch_rs_sales_build_intro_hmart_en_note",
+      "launch_rs_sales_build_intro_hmart_en_p",
+      "launch_rs_sales_build_intro_hmart_en_photo",
+      "launch_rs_sales_build_intro_hmart_en_pptxgen",
+      "launch_rs_sales_build_intro_hmart_en_s",
+      "launch_rs_sales_build_intro_hmart_en_specs"
+    ],
+    "46": [
+      "launch_rs_sales_walking_deck_build",
+      "launch_rs_sales_walking_deck_build_bg",
+      "launch_rs_sales_walking_deck_build_box",
+      "launch_rs_sales_walking_deck_build_c",
+      "launch_rs_sales_walking_deck_build_eyebrow",
+      "launch_rs_sales_walking_deck_build_foot",
+      "launch_rs_sales_walking_deck_build_img",
+      "launch_rs_sales_walking_deck_build_p",
+      "launch_rs_sales_walking_deck_build_pill",
+      "launch_rs_sales_walking_deck_build_pptxgen",
+      "launch_rs_sales_walking_deck_build_spec",
+      "launch_rs_sales_walking_deck_build_t"
+    ],
+    "47": [
+      "fair_print_assets_outsole_studio",
+      "fair_print_assets_walking_cut",
+      "launch_rs_content_leadmagnet_checklist_checklist",
+      "launch_rs_content_leadmagnet_render_mjs",
+      "launch_rs_content_motion_2026_11_walking_quadgrip_motion_ad",
+      "launch_rs_design_ai_gen_prompts_walking_daily_flow_nanobanana_en",
+      "launch_rs_design_ai_gen_prompts_walking_poster_model_2026_10_31",
+      "launch_rs_design_sns_walking_story_2026_10_31_st2_waste_tire_rubber",
+      "launch_rs_design_sticker_doctor_sticker_v2_lee_moon_hong",
+      "launch_rs_gov_final_eval_2026_11_tts_tts용_대본_구간별_cxp",
+      "launch_rs_gov_final_eval_2026_11_tts_tts용_대본_구간별_quadgrip_walking_shoes"
+    ],
+    "48": [
+      "launch_rs_design_hangtag_hangtag_walking_rnd_makers",
+      "launch_rs_expert_doctor_collab_plan_rhara_shoe",
+      "launch_rs_gov_final_eval_2026_11_cxp",
+      "launch_rs_gov_final_eval_2026_11_tts_1구간_기업소개_rnd_makers",
+      "launch_rs_gov_final_eval_2026_11_tts_1구간_기업소개_shin_dong_gyu",
+      "launch_rs_gov_final_eval_2026_11_tts_tts용_대본_구간별_korea_institute_of_materials_and_convergence",
+      "launch_rs_gov_final_eval_2026_11_tts_tts용_대본_구간별_rarashu",
+      "launch_rs_gov_final_eval_2026_11_tts_tts용_대본_구간별_wadiz",
+      "launch_rs_gov_final_eval_2026_11_대본_최종평가_7분",
+      "retirelene",
+      "rnd_makers"
+    ],
+    "49": [
+      "fair_print_assets_rs_logo_lime",
+      "launch_rs_design",
+      "launch_rs_design__ref__rharashoe_brand",
+      "launch_rs_design_booth_megashow_booth_iso",
+      "launch_rs_design_brand_outro",
+      "launch_rs_design_print_press_check_checklist",
+      "launch_rs_design_print_press_check_checklist_lime_green",
+      "launch_rs_design_print_press_check_checklist_re_feeel",
+      "launch_rs_sales_megashow_lead_mails_2026_11_19_re_feeel",
+      "launch_rs_sales_megashow_lead_mails_2026_11_19_rndmakers"
+    ],
+    "50": [
+      "launch_rs_content_sns_day1_build_day1_badge",
+      "launch_rs_design_brand_icons_build_icons",
+      "launch_rs_design_brand_icons_build_icons_cell",
+      "launch_rs_design_brand_icons_build_icons_chromium",
+      "launch_rs_design_brand_icons_build_icons_require",
+      "launch_rs_design_brand_icons_icons",
+      "launch_rs_design_brand_icons_icons_badges",
+      "launch_rs_design_brand_icons_icons_badgesvg",
+      "launch_rs_design_brand_icons_icons_glyph",
+      "launch_rs_design_brand_icons_icons_lime"
+    ],
+    "51": [
+      "launch_rs_design_booth_megashow_build_iso",
+      "launch_rs_design_booth_megashow_build_iso_add",
+      "launch_rs_design_booth_megashow_build_iso_box",
+      "launch_rs_design_booth_megashow_build_iso_call",
+      "launch_rs_design_booth_megashow_build_iso_p",
+      "launch_rs_design_booth_megashow_build_iso_plane_x",
+      "launch_rs_design_booth_megashow_build_iso_plane_y",
+      "launch_rs_design_booth_megashow_build_iso_poly",
+      "launch_rs_design_booth_megashow_build_iso_rationale_1",
+      "launch_rs_design_booth_megashow_build_iso_stand"
+    ],
+    "52": [
+      "launch_rs_design_brand_book_build",
+      "launch_rs_design_brand_book_build_chromium",
+      "launch_rs_design_brand_book_build_fs",
+      "launch_rs_design_brand_book_build_html",
+      "launch_rs_design_brand_book_build_img",
+      "launch_rs_design_brand_book_build_posts",
+      "launch_rs_design_brand_book_build_require",
+      "launch_rs_design_brand_book_build_sec",
+      "launch_rs_design_brand_book_build_sw",
+      "launch_rs_design_brand_book_build_two"
+    ],
+    "53": [
+      "launch_rs_design_video_hero_reveal_stills",
+      "launch_rs_design_video_hero_reveal_stills_env",
+      "launch_rs_design_video_hero_reveal_stills_px2w",
+      "launch_rs_design_video_hero_reveal_stills_render",
+      "launch_rs_design_video_hero_reveal_stills_render_scene",
+      "launch_rs_design_video_hero_reveal_stills_rot",
+      "launch_rs_design_video_hero_reveal_stills_sdf_ring",
+      "launch_rs_design_video_hero_reveal_stills_tilt",
+      "launch_rs_design_video_hero_reveal_stills_toimg",
+      "math"
+    ],
+    "54": [
+      "launch_rs_sales_build_intro_hmart",
+      "launch_rs_sales_build_intro_hmart_card",
+      "launch_rs_sales_build_intro_hmart_font",
+      "launch_rs_sales_build_intro_hmart_img",
+      "launch_rs_sales_build_intro_hmart_items",
+      "launch_rs_sales_build_intro_hmart_p",
+      "launch_rs_sales_build_intro_hmart_pptxgen",
+      "launch_rs_sales_build_intro_hmart_s",
+      "launch_rs_sales_build_intro_hmart_slide",
+      "launch_rs_sales_build_intro_hmart_table"
+    ],
+    "55": [
+      "launch_rs_sales_candu_quote_메일초안_캔두코리아_2차회신_2026_11_28_daiso",
+      "launch_rs_sales_candu_quote_메일초안_캔두코리아_2차회신_2026_11_28_don_quijote",
+      "launch_rs_sales_candu_quote_메일초안_캔두코리아_2차회신_2026_11_28_park_deok_su",
+      "launch_rs_sales_megashow_lead_mails_2026_11_19_29commerce",
+      "launch_rs_sales_megashow_lead_mails_2026_11_19_benefia",
+      "launch_rs_sales_megashow_lead_mails_2026_11_19_candu_korea",
+      "launch_rs_sales_megashow_lead_mails_2026_11_19_grand_s_korea",
+      "launch_rs_sales_megashow_lead_mails_2026_11_19_hu_design",
+      "launch_rs_sales_megashow_lead_mails_2026_11_19_on_channel",
+      "launch_rs_sales_megashow_lead_mails_2026_11_19_shin_dong_gyu"
+    ],
+    "56": [
+      "launch_rs_sales_insole_deck_v2_build",
+      "launch_rs_sales_insole_deck_v2_build_c",
+      "launch_rs_sales_insole_deck_v2_build_cover",
+      "launch_rs_sales_insole_deck_v2_build_eb",
+      "launch_rs_sales_insole_deck_v2_build_img",
+      "launch_rs_sales_insole_deck_v2_build_p",
+      "launch_rs_sales_insole_deck_v2_build_page",
+      "launch_rs_sales_insole_deck_v2_build_pptxgen",
+      "launch_rs_sales_insole_deck_v2_build_s",
+      "launch_rs_sales_insole_deck_v2_build_t"
+    ],
+    "57": [
+      "component_lime_pad",
+      "entity_rafa",
+      "launch_rs_content_wadiz_reward_pricing",
+      "launch_rs_content_wadiz_reward_v2_2026_11_07",
+      "launch_rs_content_walking_shoot_gap_2026_10_19",
+      "material_recycled_tire",
+      "product_insole",
+      "product_walking_shoe",
+      "role_ceo"
+    ],
+    "58": [
+      "build_mjs",
+      "e_silipolyrene_material",
+      "launch_rs_content_insole_product_info_notice",
+      "launch_rs_design_hangtag_hangtag_copy",
+      "launch_rs_design_hangtag_hangtag_insole",
+      "launch_rs_design_package_shoe_box_content",
+      "launch_rs_design_sns_mintwhite_2026_11_01_caption",
+      "quad_grip_feature"
+    ],
+    "59": [
+      "launch_rs_design_film_brand_film_flow_build",
+      "launch_rs_design_film_brand_film_flow_build_rationale_1",
+      "launch_rs_design_video_hero_abstract_video",
+      "launch_rs_design_video_hero_abstract_video_back",
+      "launch_rs_design_video_hero_abstract_video_catmull",
+      "launch_rs_design_video_hero_abstract_video_pos",
+      "launch_rs_design_video_hero_abstract_video_weight",
+      "subprocess"
+    ],
+    "60": [
+      "claude_skills_email_sequence_scripts_sequence_analyzer",
+      "claude_skills_email_sequence_scripts_sequence_analyzer_analyze_email",
+      "claude_skills_email_sequence_scripts_sequence_analyzer_analyze_pacing",
+      "claude_skills_email_sequence_scripts_sequence_analyzer_body_length_verdict",
+      "claude_skills_email_sequence_scripts_sequence_analyzer_compute_sequence_score",
+      "claude_skills_email_sequence_scripts_sequence_analyzer_main",
+      "claude_skills_email_sequence_scripts_sequence_analyzer_rationale_2"
+    ],
+    "61": [
+      "claude_skills_fire_your_seo_agency_references_aeo",
+      "claude_skills_fire_your_seo_agency_references_content",
+      "claude_skills_fire_your_seo_agency_references_geo",
+      "claude_skills_fire_your_seo_agency_references_llmo",
+      "claude_skills_fire_your_seo_agency_references_measure",
+      "claude_skills_fire_your_seo_agency_references_neo_naver",
+      "claude_skills_fire_your_seo_agency_references_seo"
+    ],
+    "62": [
+      "claude_skills_paid_ads_scripts_roas_calculator",
+      "claude_skills_paid_ads_scripts_roas_calculator_calculate",
+      "claude_skills_paid_ads_scripts_roas_calculator_main",
+      "claude_skills_paid_ads_scripts_roas_calculator_rationale_2",
+      "claude_skills_paid_ads_scripts_roas_calculator_recommendations",
+      "claude_skills_paid_ads_scripts_roas_calculator_roas_label",
+      "json"
+    ],
+    "63": [
+      "launch_rs_company_partnership_contract_checklist_2026_11_17_keia",
+      "launch_rs_company_partnership_contract_checklist_2026_11_17_rafa",
+      "launch_rs_company_partnership_contract_checklist_2026_11_17_rhara_shoe_corp",
+      "launch_rs_company_partnership_contract_checklist_2026_11_17_rnd_makers",
+      "launch_rs_company_product_master_dr_lee",
+      "launch_rs_company_product_master_walking_shoe",
+      "launch_rs_content_detail_walking_intro_story_2026_11_20_mol"
+    ],
+    "64": [
+      "launch_rs_content_video_insole_ad_board_build",
+      "launch_rs_content_video_insole_ad_board_build_boards",
+      "launch_rs_content_video_insole_ad_board_build_p",
+      "launch_rs_content_video_insole_ad_board_build_pptxgen",
+      "launch_rs_content_video_insole_ad_board_build_rules",
+      "launch_rs_content_video_insole_ad_board_build_s",
+      "launch_rs_content_video_insole_ad_board_build_t"
+    ],
+    "65": [
+      "launch_rs_design_booth_megashow_build_booth",
+      "launch_rs_design_booth_megashow_build_booth_elev_svg",
+      "launch_rs_design_booth_megashow_build_booth_elev_svg_blk",
+      "launch_rs_design_booth_megashow_build_booth_plan_svg",
+      "launch_rs_design_booth_megashow_build_booth_rationale_1",
+      "launch_rs_design_booth_megashow_build_booth_rationale_75",
+      "launch_rs_design_booth_megashow_build_booth_won"
+    ],
+    "66": [
+      "launch_rs_design_video_reveal",
+      "launch_rs_design_video_reveal_cluster_m",
+      "launch_rs_design_video_reveal_m_from_q",
+      "launch_rs_design_video_reveal_pipe",
+      "launch_rs_design_video_reveal_q_from_m",
+      "launch_rs_design_video_reveal_rings_at",
+      "launch_rs_design_video_reveal_slerp"
+    ],
+    "67": [
+      "launch_rs_design_walking_deck_build",
+      "launch_rs_design_walking_deck_build_a",
+      "launch_rs_design_walking_deck_build_applytheme",
+      "launch_rs_design_walking_deck_build_o",
+      "launch_rs_design_walking_deck_build_path",
+      "launch_rs_design_walking_deck_build_pptxgen",
+      "launch_rs_design_walking_deck_build_theme"
+    ],
+    "68": [
+      "launch_rs_gov_final_eval_2026_11_tts_5구간_사업비집행_executed_budget",
+      "launch_rs_gov_final_eval_2026_11_tts_5구간_사업비집행_execution_rate",
+      "launch_rs_gov_final_eval_2026_11_tts_5구간_사업비집행_material_costs",
+      "launch_rs_gov_final_eval_2026_11_tts_5구간_사업비집행_mold_service_costs",
+      "launch_rs_gov_final_eval_2026_11_tts_5구간_사업비집행_prototype_costs",
+      "launch_rs_gov_final_eval_2026_11_tts_5구간_사업비집행_remaining_budget",
+      "launch_rs_gov_final_eval_2026_11_tts_5구간_사업비집행_total_budget"
+    ],
+    "69": [
+      "candokorea",
+      "korail_retail",
+      "launch_rs_fair_prize_daily_caps",
+      "launch_rs_sales_megashow_mail_automation",
+      "megashow",
+      "sdf"
+    ],
+    "70": [
+      "candu_korea_org",
+      "launch_rs_sales_candu_quote_color_color_proposal_1210_html",
+      "launch_rs_sales_candu_quote_메일초안_캔두코리아_3차회신_2026_12_10_mail",
+      "launch_rs_sales_candu_quote_메일초안_캔두코리아_견적서_2026_11_25_mail",
+      "quadgrip_arch_insole_product",
+      "shin_dong_gyu_person"
+    ],
+    "71": [
+      "claude_skills_ad_creative_references_platform_specs_google_ads",
+      "claude_skills_ad_creative_references_platform_specs_linkedin_ads",
+      "claude_skills_ad_creative_references_platform_specs_meta_ads",
+      "claude_skills_ad_creative_references_platform_specs_platform_specs",
+      "claude_skills_ad_creative_references_platform_specs_tiktok_ads",
+      "claude_skills_ad_creative_references_platform_specs_twitter_ads"
+    ],
+    "72": [
+      "claude_skills_uiuxpromax_references_prorules_checklist",
+      "claude_skills_uiuxpromax_references_prorules_rules",
+      "claude_skills_uiuxpromax_references_quickreference_rules",
+      "claude_skills_uiuxpromax_scripts_search_script",
+      "claude_skills_uiuxpromax_skill_uiuxpromax",
+      "claude_skills_uiuxpromax_uireasoning_data"
+    ],
+    "73": [
+      "launch_rs_content_inbound_10",
+      "launch_rs_content_inbound_10__ref__launch_rs_design_hangtag_hangtag_copy",
+      "launch_rs_content_inbound_10__ref__workflows_marketing_principles",
+      "launch_rs_content_sns_funnel_plan",
+      "launch_rs_research",
+      "workflows_sns_content"
+    ],
+    "74": [
+      "launch_rs_content_insta_feed_2026_11_28_caption",
+      "launch_rs_content_story_e_silipolyrene_story",
+      "launch_rs_content_walking_preorder_form_2026_11_07_form",
+      "launch_rs_cs_review_request_by_job_review_system",
+      "rharashoe_arch_insole",
+      "rharashoe_quadgrip_walking_shoe"
+    ],
+    "75": [
+      "launch_rs_design_deck_product_build",
+      "launch_rs_design_deck_product_build_a",
+      "launch_rs_design_deck_product_build_applytheme",
+      "launch_rs_design_deck_product_build_path",
+      "launch_rs_design_deck_product_build_pptxgen",
+      "launch_rs_design_deck_product_build_theme"
+    ],
+    "76": [
+      "launch_rs_design_fair_print_xbanner_event_v5",
+      "launch_rs_design_fair_print_xbanner_event_v5_band",
+      "launch_rs_design_fair_print_xbanner_event_v5_rationale_1",
+      "launch_rs_design_fair_print_xbanner_event_v5_stepcard",
+      "launch_rs_design_fair_print_xbanner_event_v5_tile",
+      "launch_rs_design_fair_print_xbanner_event_v5_wheel"
+    ],
+    "77": [
+      "launch_rs_design_logo_guide_build",
+      "launch_rs_design_logo_guide_build_applytheme",
+      "launch_rs_design_logo_guide_build_ar",
+      "launch_rs_design_logo_guide_build_img",
+      "launch_rs_design_logo_guide_build_pptxgen",
+      "launch_rs_design_logo_guide_build_theme"
+    ],
+    "78": [
+      "launch_rs_gov_final_eval_2026_11_tts_6구간_향후계획_carbon_quantification",
+      "launch_rs_gov_final_eval_2026_11_tts_6구간_향후계획_plan",
+      "launch_rs_gov_final_eval_2026_11_tts_6구간_향후계획_stage_1",
+      "launch_rs_gov_final_eval_2026_11_tts_6구간_향후계획_stage_2",
+      "launch_rs_gov_final_eval_2026_11_tts_6구간_향후계획_stage_3",
+      "launch_rs_gov_final_eval_2026_11_tts_tts용_대본_구간별_retire_ren"
+    ],
+    "79": [
+      "launch_rs_mall_call_brief_massmedia_2026_10_27",
+      "launch_rs_mall_massmedia",
+      "launch_rs_mall_massmedia_request_checklist_2026_11_06",
+      "launch_rs_mall_massmedia_scope_change_request_2026_11_05",
+      "launch_rs_mall_review_massmedia_2026_10_24",
+      "launch_rs_mall_review_massmedia_2026_10_28"
+    ],
+    "80": [
+      "launch_rs_sales_build_company_deck",
+      "launch_rs_sales_build_company_deck_build",
+      "launch_rs_sales_build_company_deck_build_base",
+      "launch_rs_sales_build_company_deck_build_specs",
+      "launch_rs_sales_build_company_deck_pptxgen",
+      "launch_rs_sales_build_company_deck_t"
+    ],
+    "81": [
+      "claude_product_marketing_context_marketing_context",
+      "claude_skills_launch_strategy_references_launch_frameworks_and_checklists_launch_frameworks_and_checklists",
+      "claude_skills_launch_strategy_skill_launch_strategy",
+      "claude_skills_llm_council_skill_llm_council",
+      "claude_skills_paid_ads_skill_paid_ads"
+    ],
+    "82": [
+      "design_brand_book_build_mjs",
+      "landing_img_walking_sole_real_jpg",
+      "launch_rs_content_ad_refs_2026_11_ads",
+      "launch_rs_content_ad_refs_2026_11_ads_w1",
+      "launch_rs_content_insta_grid_reset_readme"
+    ],
+    "83": [
+      "genuine_grip_3400",
+      "launch_rs_content_detail_walking_plan",
+      "research_detail_page_references",
+      "shuniel_sl100",
+      "stico_nec_03"
+    ],
+    "84": [
+      "launch_rs_checklist",
+      "launch_rs_dashboard_sync",
+      "rs_launch_pm",
+      "workflows_rs_launch__ref__launch_rs_log",
+      "workflows_rslaunch_workflow"
+    ],
+    "85": [
+      "launch_rs_design_video_music",
+      "launch_rs_design_video_music_env_adsr",
+      "launch_rs_design_video_music_note",
+      "launch_rs_design_video_music_pad",
+      "wave"
+    ],
+    "86": [
+      "launch_rs_research_kimco",
+      "launch_rs_research_kimco_slip_result_2026_11_10",
+      "launch_rs_research_kimco_test_plan_2026_10_19",
+      "launch_rs_research_nonslip_evidence",
+      "launch_rs_research_quadgrip_ab_test_plan"
+    ],
+    "87": [
+      "claude_skills_landing_page_design_skill_landing_page_design",
+      "claude_skills_marketing_psychology_references_mental_models_catalog_mental_models_catalog",
+      "claude_skills_marketing_psychology_skill_marketing_psychology",
+      "claude_skills_page_cro_skill_page_cro"
+    ],
+    "88": [
+      "claude_skills_use_design_md_references_apply_guide",
+      "claude_skills_use_design_md_references_endpoints",
+      "claude_skills_use_design_md_skill",
+      "getdesign_kr_catalog"
+    ],
+    "89": [
+      "daily_kakao_brief",
+      "google_calendar",
+      "google_sheets_master_dashboard",
+      "workflows_deadlinebackcalc_workflow"
+    ],
+    "90": [
+      "insole_cut_png",
+      "launch_rs_design_fair_print_shot_list_v4_md",
+      "re_feeel_logo",
+      "walking_cut_png"
+    ],
+    "91": [
+      "launch_rs_content_ad_refs_2026_11_ads_i1",
+      "launch_rs_content_insole_pressure_map_after_png",
+      "launch_rs_content_insole_pressure_map_before_png",
+      "launch_rs_content_insole_pressure_map_section"
+    ],
+    "92": [
+      "launch_rs_content_insole_funnel_2026_11_15",
+      "launch_rs_content_insole_landing_before_image_prompt",
+      "launch_rs_content_insole_mz_strategy",
+      "launch_rs_content_insole_mz_strategy_sneaker_tuning_gear"
+    ],
+    "93": [
+      "launch_rs_content_wadiz_insole_story_fix_2026_11_09_leemunhong",
+      "launch_rs_content_wadiz_insole_story_fix_2026_11_09_story",
+      "launch_rs_content_wadiz_insole_story_playbook_2026_11_09__ref__company_product_master",
+      "launch_rs_content_wadiz_insole_story_playbook_2026_11_09_playbook"
+    ],
+    "94": [
+      "launch_rs_design_brand_icons_icon_sheet_arch_contour",
+      "launch_rs_design_brand_icons_icon_sheet_wood_chip_blend",
+      "launch_rs_design_film_insole_film_heel_cup",
+      "launch_rs_design_film_insole_film_html"
+    ],
+    "95": [
+      "launch_rs_design_brand_icons_icon_sheet_one_piece_footbed",
+      "launch_rs_design_brand_icons_icon_sheet_quad_grip",
+      "launch_rs_design_brand_icons_icon_sheet_thick_collar_rim",
+      "launch_rs_design_film_walking_film_index_html"
+    ],
+    "96": [
+      "launch_rs_design_pen_holder_make_dieline",
+      "launch_rs_design_pen_holder_make_dieline_dim",
+      "launch_rs_design_pen_holder_make_dieline_lab",
+      "launch_rs_design_pen_holder_make_dieline_rationale_1"
+    ],
+    "97": [
+      "brand_profile_json",
+      "claude_skills_paid_ads_references_ad_copy_templates",
+      "claude_skills_paid_ads_references_copy_frameworks"
+    ],
+    "98": [
+      "choreograph_skill_md",
+      "claude_skills_review_animations_skill",
+      "claude_skills_review_animations_standards"
+    ],
+    "99": [
+      "claude_skills_adcreative_references_creativeframeworks_pas",
+      "claude_skills_campaignanalytics_assets_channelcomparisontemplate_funnel_analyzer",
+      "claude_skills_campaignanalytics_references_funneloptimizationframework_awareness"
+    ],
+    "100": [
+      "claude_skills_campaign_analytics_assets_ab_test_template_ab_test_template",
+      "claude_skills_campaign_analytics_assets_campaign_report_template_campaign_report_template",
+      "claude_skills_campaign_analytics_references_campaign_metrics_benchmarks_campaign_metrics_benchmarks"
+    ],
+    "101": [
+      "claude_skills_socialcontent_references_posttemplates_templates",
+      "claude_skills_socialcontent_references_reverseengineering_framework",
+      "claude_skills_socialcontent_references_reverseengineering_steps"
+    ],
+    "102": [
+      "launch_rs_content_instagram_2month_plan_plan",
+      "launch_rs_content_instagram_two_accounts_2026_11_18_strategy",
+      "leo_sajang"
+    ],
+    "103": [
+      "launch_rs_content_landing_insole_revamp_by_ads_2026_11_20_revamp",
+      "launch_rs_content_naver_cafe_wadiz_2026_12_post",
+      "wadiz_platform"
+    ],
+    "104": [
+      "launch_rs_design_film_reo_ep01_build",
+      "launch_rs_design_film_reo_ep01_build_playwright_chrome",
+      "launch_rs_design_film_reo_ep01_build_sh__entry"
+    ],
+    "105": [
+      "launch_rs_design_film_walking_film_build",
+      "launch_rs_design_film_walking_film_build_playwright_chrome",
+      "launch_rs_design_film_walking_film_build_sh__entry"
+    ],
+    "106": [
+      "launch_rs_expert_shoot_prop_build_drawing",
+      "launch_rs_expert_shoot_prop_build_drawing_octa",
+      "launch_rs_expert_shoot_prop_build_drawing_rationale_1"
+    ],
+    "107": [
+      "launch_rs_gov_finaleval202611_tts_4구간_매출고용변화_employment",
+      "launch_rs_gov_finaleval202611_tts_4구간_매출고용변화_hiring_plan",
+      "launch_rs_gov_finaleval202611_tts_4구간_매출고용변화_sales"
+    ],
+    "108": [
+      "launch_rs_landing_index",
+      "launch_rs_landing_meta_landing_debate_2026_11_06",
+      "launch_rs_landing_privacy"
+    ],
+    "109": [
+      "launch_rs_mall_concept_2026_11_racos_js_main",
+      "launch_rs_mall_concept_2026_11_racos_js_main_co",
+      "launch_rs_mall_concept_2026_11_racos_js_main_ro"
+    ],
+    "110": [
+      "scripts_setup_lemo_opuscar",
+      "scripts_setup_lemo_opuscar_playwright_chrome",
+      "scripts_setup_lemo_opuscar_sh__entry"
+    ],
+    "111": [
+      "wiki_marketing_brand_chasm_rharashoe_strategy",
+      "wiki_marketing_from_big_to_small_rharashoe_strategy",
+      "wiki_marketing_social_proof_substitution_strategy"
+    ],
+    "112": [
+      "claude_skills_adcreative_references_creativeframeworks_bab",
+      "claude_skills_campaignanalytics_references_funneloptimizationframework_consideration"
+    ],
+    "113": [
+      "claude_skills_adcreative_references_creativeframeworks_fab",
+      "claude_skills_campaignanalytics_references_funneloptimizationframework_decision"
+    ],
+    "114": [
+      "claude_skills_campaignanalytics_assets_channelcomparisontemplate_attribution_analyzer",
+      "claude_skills_campaignanalytics_references_attributionmodelsguide_firsttouch"
+    ],
+    "115": [
+      "claude_skills_learn_taste_skill_learn_taste",
+      "design_md_design_standards"
+    ],
+    "116": [
+      "elevenlabs",
+      "launch_rs_gov_final_eval_2026_11_tts_내목소리_연구_2026_11_24"
+    ],
+    "117": [
+      "kimco",
+      "launch_rs_gov_eco_label_el313_review_2026_10_28"
+    ],
+    "118": [
+      "landing_setup_file",
+      "launch_rs_content_instagram_profile_setup_setup"
+    ],
+    "119": [
+      "launch_rs_company_product_master_insole",
+      "launch_rs_company_product_master_kim_jun_hyeok"
+    ],
+    "120": [
+      "launch_rs_content_fair_events",
+      "launch_rs_content_fair_events__ref__workflows_marketing_principles"
+    ],
+    "121": [
+      "launch_rs_content_insole_detail_advisory_block_2026_11_09",
+      "launch_rs_content_insole_detail_advisory_block_2026_11_09__ref__expert_doctor_collab_plan"
+    ],
+    "122": [
+      "launch_rs_content_insole_detail_plan",
+      "wadiz_reward_pricing"
+    ],
+    "123": [
+      "launch_rs_content_instagram_refresh_brief_brief",
+      "rs_compliance_entity"
+    ],
+    "124": [
+      "launch_rs_content_one_page_marketing_plan_plan",
+      "launch_rs_content_sns_funnel_plan_plan"
+    ],
+    "125": [
+      "launch_rs_design_cardnews_captions_md",
+      "launch_rs_design_film_reo_ep01_index_html"
+    ],
+    "126": [
+      "launch_rs_design_hangtag_hangtag_walking_wood_chips",
+      "launch_rs_design_insole_hero_rs_insole_hero_quad_grip_arch_insole"
+    ],
+    "127": [
+      "launch_rs_mall_concept_2026_11_racos_index",
+      "launch_rs_mall_concept_2026_11_racos_readme_매스미디어_작업요청서"
+    ],
+    "128": [
+      "launch_rs_research_quadgrip_placement_evidence",
+      "launch_rs_research_quadgrip_placement_recheck_2026_10_14"
+    ],
+    "129": [
+      "scripts_setup_fire_seo",
+      "scripts_setup_fire_seo_sh__entry"
+    ],
+    "130": [
+      "wiki_marketing_detail_page_9_sections_doc",
+      "workflows_content_creation_workflow"
+    ],
+    "131": [
+      "claude__ref__launch_rs_log"
+    ],
+    "132": [
+      "claude_skills_adcreative_references_creativeframeworks_aida"
+    ],
+    "133": [
+      "claude_skills_break_ui_skill"
+    ],
+    "134": [
+      "claude_skills_breakui_catalog_unbreakable_strings"
+    ],
+    "135": [
+      "claude_skills_campaignanalytics_references_attributionmodelsguide_lasttouch"
+    ],
+    "136": [
+      "claude_skills_email_sequence_references_email_sequence_playbook_email_sequence_playbook"
+    ],
+    "137": [
+      "claude_skills_email_sequence_skill"
+    ],
+    "138": [
+      "claude_skills_find_skills_skill"
+    ],
+    "139": [
+      "claude_skills_fire_your_seo_agency_skill"
+    ],
+    "140": [
+      "claude_skills_fireyourseoagency_references_aeo_bing"
+    ],
+    "141": [
+      "claude_skills_fix_layout_shift_catalog"
+    ],
+    "142": [
+      "claude_skills_fix_layout_shift_skill"
+    ],
+    "143": [
+      "claude_skills_fix_layout_shift_skill_fix_layout_shift"
+    ],
+    "144": [
+      "claude_skills_korean_writing_rules_skill_korean_writing_rules"
+    ],
+    "145": [
+      "claude_skills_paid_ads_references_audience_targeting"
+    ],
+    "146": [
+      "content_creator"
+    ],
+    "147": [
+      "daily_assistant"
+    ],
+    "148": [
+      "design_brand_copy_system"
+    ],
+    "149": [
+      "landing_img_rs_logo_forest_png"
+    ],
+    "150": [
+      "launch_rs_content_ad_refs_2026_11_ads_i2"
+    ],
+    "151": [
+      "launch_rs_content_ad_refs_2026_11_ads_i3"
+    ],
+    "152": [
+      "launch_rs_content_ad_refs_2026_11_ads_i4"
+    ],
+    "153": [
+      "launch_rs_content_ad_refs_2026_11_ads_i5"
+    ],
+    "154": [
+      "launch_rs_content_ad_refs_2026_11_ads_w2"
+    ],
+    "155": [
+      "launch_rs_content_ad_refs_2026_11_ads_w3"
+    ],
+    "156": [
+      "launch_rs_content_ad_refs_2026_11_ads_w4"
+    ],
+    "157": [
+      "launch_rs_content_ad_refs_2026_11_ads_w5"
+    ],
+    "158": [
+      "launch_rs_content_fair_event_v2"
+    ],
+    "159": [
+      "launch_rs_content_inbound_10_shorts_series"
+    ],
+    "160": [
+      "launch_rs_content_insole_product_info_notice_file"
+    ],
+    "161": [
+      "launch_rs_content_reviewer_brief_insole_2026_10_30_brief"
+    ],
+    "162": [
+      "launch_rs_content_reviewer_brief_walking_2026_10_30_brief"
+    ],
+    "163": [
+      "launch_rs_content_reviewer_photo_guide_insole_2026_11_05_guide"
+    ],
+    "164": [
+      "launch_rs_content_shoot_day_checklist_2026_10_22_checklist"
+    ],
+    "165": [
+      "launch_rs_content_studio_shotlist_crosscheck_2026_10_20_crosscheck"
+    ],
+    "166": [
+      "launch_rs_content_threads_brand_pack_insole"
+    ],
+    "167": [
+      "launch_rs_content_threads_brand_pack_leo"
+    ],
+    "168": [
+      "launch_rs_content_threads_brand_pack_sdf"
+    ],
+    "169": [
+      "launch_rs_content_wadiz_insole_story_playbook_2026_11_09__ref__content_insole_mz_strategy"
+    ],
+    "170": [
+      "launch_rs_content_wadiz_reward_draft_2026_11_07"
+    ],
+    "171": [
+      "launch_rs_design_booth_booth_spec_spec"
+    ],
+    "172": [
+      "launch_rs_design_booth_signs_foamex_signs"
+    ],
+    "173": [
+      "launch_rs_design_brand_icons_icon_sheet_e_silipolyrene"
+    ],
+    "174": [
+      "launch_rs_design_brand_icons_icon_sheet_herringbone_tread"
+    ],
+    "175": [
+      "launch_rs_design_brand_icons_icon_sheet_recovered_wallpaper_pvc"
+    ],
+    "176": [
+      "launch_rs_design_brand_icons_icon_sheet_upcycled_tire_rubber"
+    ],
+    "177": [
+      "launch_rs_design_brand_icons_readme_tech_badges"
+    ],
+    "178": [
+      "launch_rs_design_brochure_reviewfairbrochure20261024_brochure_review"
+    ],
+    "179": [
+      "launch_rs_design_fairprint_readme_fair_print_data"
+    ],
+    "180": [
+      "launch_rs_design_film_brandfilmflow_prompts_brand_film_prompts"
+    ],
+    "181": [
+      "launch_rs_design_film_reoep01_readme_reo_ep01"
+    ],
+    "182": [
+      "launch_rs_design_hangtag_hangtag_copy_file"
+    ],
+    "183": [
+      "launch_rs_design_hangtag_readme_hangtag_data"
+    ],
+    "184": [
+      "launch_rs_design_package_shoe_box_content_file"
+    ],
+    "185": [
+      "launch_rs_design_package_slogan_file"
+    ],
+    "186": [
+      "launch_rs_design_sns_walking_allday_2026_10_31_ad"
+    ],
+    "187": [
+      "launch_rs_design_sticker_doctor_sticker_v3_b_white_medical"
+    ],
+    "188": [
+      "launch_rs_design_sticker_doctor_sticker_v3_c_full_photo"
+    ],
+    "189": [
+      "launch_rs_design_sticker_doctor_sticker_v3_d_lime_point"
+    ],
+    "190": [
+      "launch_rs_gov_final_eval_2026_11_tts_2구간_기존사업추진계획_cxp"
+    ],
+    "191": [
+      "launch_rs_gov_test_plan_kimco_2026_10_28_note"
+    ],
+    "192": [
+      "launch_rs_landing_robots"
+    ],
+    "193": [
+      "launch_rs_landing_setup"
+    ],
+    "194": [
+      "launch_rs_log_kimc"
+    ],
+    "195": [
+      "launch_rs_log_megashow_2026"
+    ],
+    "196": [
+      "launch_rs_log_re_feeel"
+    ],
+    "197": [
+      "launch_rs_mall_hero_banner_2026_11_index"
+    ],
+    "198": [
+      "launch_rs_obsidian_rs_세션요약_2026_11_01"
+    ],
+    "199": [
+      "launch_rs_ops_handoff_2026_12_02"
+    ],
+    "200": [
+      "launch_rs_ops_handoff_2026_12_03"
+    ],
+    "201": [
+      "launch_rs_qc_2026_09_24_시사출_품평"
+    ],
+    "202": [
+      "launch_rs_research_competitor_shuniel_sl100"
+    ],
+    "203": [
+      "launch_rs_research_customer_questions_top20"
+    ],
+    "204": [
+      "launch_rs_research_customer_questions_youtube"
+    ],
+    "205": [
+      "launch_rs_research_detail_page_references"
+    ],
+    "206": [
+      "launch_rs_research_legacy_import_2026_10_04"
+    ],
+    "207": [
+      "launch_rs_research_quadgrip_design_evidence"
+    ],
+    "208": [
+      "launch_rs_research_quotes_stunning_fair_design_2026_10_01"
+    ],
+    "209": [
+      "launch_rs_research_seo_rndmakers_plan"
+    ],
+    "210": [
+      "launch_rs_research_standshoes_benchmark"
+    ],
+    "211": [
+      "launch_rs_research_voc_field"
+    ],
+    "212": [
+      "launch_rs_sales_candu_japan_reply_2026_11_23_bathroom_slippers"
+    ],
+    "213": [
+      "launch_rs_sales_candu_japan_reply_2026_11_23_cxp_cup"
+    ],
+    "214": [
+      "launch_rs_sales_candu_quote_color_color_proposal_html"
+    ],
+    "215": [
+      "launch_rs_sales_candu_quote_메일초안_캔두코리아_2차회신_2026_11_28_color_proposal_img"
+    ],
+    "216": [
+      "launch_rs_sales_megashow_followup_mails_2026_11_23_29commerce"
+    ],
+    "217": [
+      "launch_rs_sales_megashow_followup_mails_2026_11_23_onchannel"
+    ],
+    "218": [
+      "launch_rs_sales_megashow_lead_mails_2026_11_19_intro_pptx"
+    ],
+    "219": [
+      "launch_rs_sales_sdf_2026_mail_automation_coupang"
+    ],
+    "220": [
+      "launch_rs_sales_sdf_2026_mail_automation_levergrow"
+    ],
+    "221": [
+      "re_feeel"
+    ],
+    "222": [
+      "researcher"
+    ],
+    "223": [
+      "sales_ops"
+    ],
+    "224": [
+      "scripts_graphify_readme_doc"
+    ],
+    "225": [
+      "workflows_daily_assistant_workflow"
+    ],
+    "226": [
+      "workflows_researchautomation_workflow"
+    ],
+    "227": [
+      "workflows_salesops_workflow"
+    ]
+  },
+  "cohesion": {
+    "0": 0.07502131287297528,
+    "1": 0.07039187227866474,
+    "2": 0.08163265306122448,
+    "3": 0.08362369337979095,
+    "4": 0.05226480836236934,
+    "5": 0.09878048780487805,
+    "6": 0.06538461538461539,
+    "7": 0.05398110661268556,
+    "8": 0.1350806451612903,
+    "9": 0.10483870967741936,
+    "10": 0.08602150537634409,
+    "11": 0.07816091954022988,
+    "12": 0.11724137931034483,
+    "13": 0.14532019704433496,
+    "14": 0.13538461538461538,
+    "15": 0.08666666666666667,
+    "16": 0.09666666666666666,
+    "17": 0.13043478260869565,
+    "18": 0.10822510822510822,
+    "19": 0.1380952380952381,
+    "20": 0.18571428571428572,
+    "21": 0.11578947368421053,
+    "22": 0.1111111111111111,
+    "23": 0.16339869281045752,
+    "24": 0.1503267973856209,
+    "25": 0.1503267973856209,
+    "26": 0.18382352941176472,
+    "27": 0.19117647058823528,
+    "28": 0.125,
+    "29": 0.16176470588235295,
+    "30": 0.14166666666666666,
+    "31": 0.15,
+    "32": 0.15,
+    "33": 0.13333333333333333,
+    "34": 0.2857142857142857,
+    "35": 0.13333333333333333,
+    "36": 0.1619047619047619,
+    "37": 0.14285714285714285,
+    "38": 0.18681318681318682,
+    "39": 0.14285714285714285,
+    "40": 0.2564102564102564,
+    "41": 0.16666666666666666,
+    "42": 0.16666666666666666,
+    "43": 0.3787878787878788,
+    "44": 0.16666666666666666,
+    "45": 0.16666666666666666,
+    "46": 0.21212121212121213,
+    "47": 0.18181818181818182,
+    "48": 0.18181818181818182,
+    "49": 0.2,
+    "50": 0.26666666666666666,
+    "51": 0.3333333333333333,
+    "52": 0.2222222222222222,
+    "53": 0.3111111111111111,
+    "54": 0.2,
+    "55": 0.2,
+    "56": 0.26666666666666666,
+    "57": 0.2777777777777778,
+    "58": 0.25,
+    "59": 0.25,
+    "60": 0.47619047619047616,
+    "61": 0.3333333333333333,
+    "62": 0.47619047619047616,
+    "63": 0.2857142857142857,
+    "64": 0.2857142857142857,
+    "65": 0.2857142857142857,
+    "66": 0.47619047619047616,
+    "67": 0.2857142857142857,
+    "68": 0.2857142857142857,
+    "69": 0.3333333333333333,
+    "70": 0.3333333333333333,
+    "71": 0.3333333333333333,
+    "72": 0.4,
+    "73": 0.3333333333333333,
+    "74": 0.3333333333333333,
+    "75": 0.3333333333333333,
+    "76": 0.4,
+    "77": 0.3333333333333333,
+    "78": 0.3333333333333333,
+    "79": 0.3333333333333333,
+    "80": 0.4,
+    "81": 0.4,
+    "82": 0.4,
+    "83": 0.4,
+    "84": 0.4,
+    "85": 0.6,
+    "86": 0.4,
+    "87": 0.5,
+    "88": 0.5,
+    "89": 0.6666666666666666,
+    "90": 0.5,
+    "91": 0.5,
+    "92": 0.5,
+    "93": 0.5,
+    "94": 0.5,
+    "95": 0.5,
+    "96": 0.5,
+    "97": 0.6666666666666666,
+    "98": 1.0,
+    "99": 0.6666666666666666,
+    "100": 0.6666666666666666,
+    "101": 0.6666666666666666,
+    "102": 0.6666666666666666,
+    "103": 0.6666666666666666,
+    "104": 0.6666666666666666,
+    "105": 0.6666666666666666,
+    "106": 0.6666666666666666,
+    "107": 0.6666666666666666,
+    "108": 0.6666666666666666,
+    "109": 0.6666666666666666,
+    "110": 0.6666666666666666,
+    "111": 0.6666666666666666,
+    "112": 1.0,
+    "113": 1.0,
+    "114": 1.0,
+    "115": 1.0,
+    "116": 1.0,
+    "117": 1.0,
+    "118": 1.0,
+    "119": 1.0,
+    "120": 1.0,
+    "121": 1.0,
+    "122": 1.0,
+    "123": 1.0,
+    "124": 1.0,
+    "125": 1.0,
+    "126": 1.0,
+    "127": 1.0,
+    "128": 1.0,
+    "129": 1.0,
+    "130": 1.0,
+    "131": 1.0,
+    "132": 1.0,
+    "133": 1.0,
+    "134": 1.0,
+    "135": 1.0,
+    "136": 1.0,
+    "137": 1.0,
+    "138": 1.0,
+    "139": 1.0,
+    "140": 1.0,
+    "141": 1.0,
+    "142": 1.0,
+    "143": 1.0,
+    "144": 1.0,
+    "145": 1.0,
+    "146": 1.0,
+    "147": 1.0,
+    "148": 1.0,
+    "149": 1.0,
+    "150": 1.0,
+    "151": 1.0,
+    "152": 1.0,
+    "153": 1.0,
+    "154": 1.0,
+    "155": 1.0,
+    "156": 1.0,
+    "157": 1.0,
+    "158": 1.0,
+    "159": 1.0,
+    "160": 1.0,
+    "161": 1.0,
+    "162": 1.0,
+    "163": 1.0,
+    "164": 1.0,
+    "165": 1.0,
+    "166": 1.0,
+    "167": 1.0,
+    "168": 1.0,
+    "169": 1.0,
+    "170": 1.0,
+    "171": 1.0,
+    "172": 1.0,
+    "173": 1.0,
+    "174": 1.0,
+    "175": 1.0,
+    "176": 1.0,
+    "177": 1.0,
+    "178": 1.0,
+    "179": 1.0,
+    "180": 1.0,
+    "181": 1.0,
+    "182": 1.0,
+    "183": 1.0,
+    "184": 1.0,
+    "185": 1.0,
+    "186": 1.0,
+    "187": 1.0,
+    "188": 1.0,
+    "189": 1.0,
+    "190": 1.0,
+    "191": 1.0,
+    "192": 1.0,
+    "193": 1.0,
+    "194": 1.0,
+    "195": 1.0,
+    "196": 1.0,
+    "197": 1.0,
+    "198": 1.0,
+    "199": 1.0,
+    "200": 1.0,
+    "201": 1.0,
+    "202": 1.0,
+    "203": 1.0,
+    "204": 1.0,
+    "205": 1.0,
+    "206": 1.0,
+    "207": 1.0,
+    "208": 1.0,
+    "209": 1.0,
+    "210": 1.0,
+    "211": 1.0,
+    "212": 1.0,
+    "213": 1.0,
+    "214": 1.0,
+    "215": 1.0,
+    "216": 1.0,
+    "217": 1.0,
+    "218": 1.0,
+    "219": 1.0,
+    "220": 1.0,
+    "221": 1.0,
+    "222": 1.0,
+    "223": 1.0,
+    "224": 1.0,
+    "225": 1.0,
+    "226": 1.0,
+    "227": 1.0
+  },
+  "gods": [
+    {
+      "id": "launch_rs_design_fair_print_build_write",
+      "label": "write()",
+      "degree": 27
+    },
+    {
+      "id": "launch_rs_design_detail_handoff_build_t",
+      "label": "T()",
+      "degree": 20
+    },
+    {
+      "id": "launch_rs_design_fair_print_build_trim_rect",
+      "label": "trim_rect()",
+      "degree": 19
+    },
+    {
+      "id": "rharashoe_brand",
+      "label": "라라슈 (RhaRa Shoe)",
+      "degree": 16
+    },
+    {
+      "id": "launch_rs_design_fair_print_build_logo",
+      "label": "logo()",
+      "degree": 15
+    },
+    {
+      "id": "launch_rs_design_detail_handoff_build_r",
+      "label": "R()",
+      "degree": 15
+    },
+    {
+      "id": "claude",
+      "label": "Harness Engineering Project Guidelines",
+      "degree": 15
+    },
+    {
+      "id": "launch_rs_design_detail_walking_build_t",
+      "label": "T()",
+      "degree": 13
+    },
+    {
+      "id": "launch_rs_company_partnership_build_h",
+      "label": "H()",
+      "degree": 13
+    },
+    {
+      "id": "launch_rs_design_booth_megashow_render_booth_photo_p",
+      "label": "P()",
+      "degree": 13
+    }
+  ],
+  "surprises": [
+    {
+      "source": "Harness Engineering Project Guidelines",
+      "target": "Daily Assistant Agent",
+      "source_files": [
+        "CLAUDE.md",
+        ".claude/agents/daily-assistant.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "references",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; peripheral node `Daily Assistant Agent` unexpectedly reaches hub `Harness Engineering Project Guidelines`"
+    },
+    {
+      "source": "Deploy Reviewer Agent",
+      "target": "RS Launch Log",
+      "source_files": [
+        ".claude/agents/deploy-reviewer.md",
+        "launch/rs/log.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "references",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "Harness Engineering Project Guidelines",
+      "target": "Harness Designer Agent",
+      "source_files": [
+        "CLAUDE.md",
+        ".claude/agents/harness-designer.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "references",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; peripheral node `Harness Designer Agent` unexpectedly reaches hub `Harness Engineering Project Guidelines`"
+    },
+    {
+      "source": "Harness Engineering Project Guidelines",
+      "target": "Marketing Expert Agent",
+      "source_files": [
+        "CLAUDE.md",
+        ".claude/agents/marketing-expert.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "references",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; peripheral node `Marketing Expert Agent` unexpectedly reaches hub `Harness Engineering Project Guidelines`"
+    },
+    {
+      "source": "Harness Engineering Project Guidelines",
+      "target": "Researcher Agent",
+      "source_files": [
+        "CLAUDE.md",
+        ".claude/agents/researcher.md"
+      ],
+      "confidence": "INFERRED",
+      "relation": "references",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; peripheral node `Researcher Agent` unexpectedly reaches hub `Harness Engineering Project Guidelines`"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `아치가득 인솔` connect `Launch Readiness Assessment` to `Brand Book Builder`, `Conversion Funnel Analysis`?",
+      "why": "High betweenness centrality (0.091) - this node is a cross-community bridge."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `PLAYWRIGHT_CHROME`, `PLAYWRIGHT_CHROME`, `PLAYWRIGHT_CHROME` to the rest of the system?",
+      "why": "373 weakly-connected nodes found - possible documentation gaps or missing edges."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Graphic Design Assets` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.07502131287297528 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `SNS 1일차 유입용 캡션` connect `Conversion Funnel Analysis` to `Marketing Document Automation`, `Launch Readiness Assessment`?",
+      "why": "High betweenness centrality (0.089) - this node is a cross-community bridge."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Frontend Project Configuration` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.07039187227866474 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `RS Compliance` connect `3D Video Rendering` to `Brand Messaging System`, `Font and Lockup Tools`, `PDF Asset Rendering`, `Launch Readiness Assessment`?",
+      "why": "High betweenness centrality (0.058) - this node is a cross-community bridge."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Document Generation Scripts` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.08163265306122448 - nodes in this community are weakly interconnected."
+    }
+  ]
+}
