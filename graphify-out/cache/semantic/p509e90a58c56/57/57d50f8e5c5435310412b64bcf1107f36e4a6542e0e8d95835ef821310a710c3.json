@@ -1,0 +1,1 @@
+{"nodes": [{"id": "claude_skills_email_sequence_skill", "label": "Email Sequence Skill", "file_type": "code", "source_file": ".claude/skills/email-sequence/SKILL.md", "source_location": null, "source_url": null, "captured_at": null, "author": null, "contributor": null, "rationale": null, "_origin": "semantic"}], "edges": [], "hyperedges": []}
