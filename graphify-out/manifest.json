@@ -1844,5 +1844,593 @@
     "seen": 1797295952.9876957,
     "ast_hash": "0f60499847d670792a458dada173d4f9",
     "semantic_hash": "0f60499847d670792a458dada173d4f9"
+  },
+  ".claude/skills/ad-creative/references/creative-frameworks.md": {
+    "mtime": 1796655795.3827858,
+    "seen": 1797297193.0462205,
+    "ast_hash": "9d63b45ab128bfa41de9bf1ec74964d7",
+    "semantic_hash": "9d63b45ab128bfa41de9bf1ec74964d7"
+  },
+  ".claude/skills/ad-creative/references/platform-specs.md": {
+    "mtime": 1796655795.3828747,
+    "seen": 1797297193.046224,
+    "ast_hash": "8adb57412b4269ccd0f4f2f4a5e248af",
+    "semantic_hash": "8adb57412b4269ccd0f4f2f4a5e248af"
+  },
+  ".claude/skills/break-ui/CATALOG.md": {
+    "mtime": 1797097559.2679615,
+    "seen": 1797297193.0462267,
+    "ast_hash": "c561b67a784c6f0694c1415860b11cfe",
+    "semantic_hash": "c561b67a784c6f0694c1415860b11cfe"
+  },
+  ".claude/skills/campaign-analytics/assets/ab_test_template.md": {
+    "mtime": 1796655795.383172,
+    "seen": 1797297193.0462282,
+    "ast_hash": "58233cd10bf95167c34057ea706c4bdc",
+    "semantic_hash": "58233cd10bf95167c34057ea706c4bdc"
+  },
+  ".claude/skills/campaign-analytics/assets/campaign_report_template.md": {
+    "mtime": 1796655795.3832147,
+    "seen": 1797297193.04623,
+    "ast_hash": "5c0105b9b5305e512872cb2727c33980",
+    "semantic_hash": "5c0105b9b5305e512872cb2727c33980"
+  },
+  ".claude/skills/campaign-analytics/assets/channel_comparison_template.md": {
+    "mtime": 1796655795.3832147,
+    "seen": 1797297193.0462315,
+    "ast_hash": "d1b8257780383bc7215cf98885040538",
+    "semantic_hash": "d1b8257780383bc7215cf98885040538"
+  },
+  ".claude/skills/campaign-analytics/references/attribution-models-guide.md": {
+    "mtime": 1796655795.3832147,
+    "seen": 1797297193.046233,
+    "ast_hash": "f267a15208251141cc0855f8b96b025f",
+    "semantic_hash": "f267a15208251141cc0855f8b96b025f"
+  },
+  ".claude/skills/campaign-analytics/references/campaign-metrics-benchmarks.md": {
+    "mtime": 1796655795.383437,
+    "seen": 1797297193.0462346,
+    "ast_hash": "dbe1f7c376ba4fc9ecf7341d9b491fc7",
+    "semantic_hash": "dbe1f7c376ba4fc9ecf7341d9b491fc7"
+  },
+  ".claude/skills/campaign-analytics/references/funnel-optimization-framework.md": {
+    "mtime": 1796655795.383437,
+    "seen": 1797297193.0462358,
+    "ast_hash": "18cc54b4530832e48eed29f604a25e5c",
+    "semantic_hash": "18cc54b4530832e48eed29f604a25e5c"
+  },
+  ".claude/skills/email-sequence/references/email-sequence-playbook.md": {
+    "mtime": 1796655795.3839672,
+    "seen": 1797297193.0462377,
+    "ast_hash": "ac8bf91e4eda21a2300daca26ca8e5b1",
+    "semantic_hash": "ac8bf91e4eda21a2300daca26ca8e5b1"
+  },
+  ".claude/skills/fire-your-seo-agency/references/aeo.md": {
+    "mtime": 1796655795.3843522,
+    "seen": 1797297193.0462394,
+    "ast_hash": "4494a7c7f57cf46fb573c8b215c2798d",
+    "semantic_hash": "4494a7c7f57cf46fb573c8b215c2798d"
+  },
+  ".claude/skills/fire-your-seo-agency/references/content.md": {
+    "mtime": 1796655795.3844461,
+    "seen": 1797297193.0462408,
+    "ast_hash": "ee142760428414c202c19d2e0d20d964",
+    "semantic_hash": "ee142760428414c202c19d2e0d20d964"
+  },
+  ".claude/skills/fire-your-seo-agency/references/geo.md": {
+    "mtime": 1796655795.3844461,
+    "seen": 1797297193.0462425,
+    "ast_hash": "750f9094f9e8c9a5d4283cfd3ade8aeb",
+    "semantic_hash": "750f9094f9e8c9a5d4283cfd3ade8aeb"
+  },
+  ".claude/skills/fire-your-seo-agency/references/llmo.md": {
+    "mtime": 1796655795.3844461,
+    "seen": 1797297193.046244,
+    "ast_hash": "5f1d27c98989cf5e3a2c7895f635e696",
+    "semantic_hash": "5f1d27c98989cf5e3a2c7895f635e696"
+  },
+  ".claude/skills/fire-your-seo-agency/references/measure.md": {
+    "mtime": 1796655795.3844461,
+    "seen": 1797297193.0462453,
+    "ast_hash": "ee469340f5b2b5618fef96e15d83adf8",
+    "semantic_hash": "ee469340f5b2b5618fef96e15d83adf8"
+  },
+  ".claude/skills/fire-your-seo-agency/references/neo-naver.md": {
+    "mtime": 1796655795.3844461,
+    "seen": 1797297193.0462468,
+    "ast_hash": "66c37e7f60744b70067d12bf4fbbbc9e",
+    "semantic_hash": "66c37e7f60744b70067d12bf4fbbbc9e"
+  },
+  ".claude/skills/fire-your-seo-agency/references/seo.md": {
+    "mtime": 1796655795.3844461,
+    "seen": 1797297193.0462482,
+    "ast_hash": "faf84ce46693003339bfd08a523dc395",
+    "semantic_hash": "faf84ce46693003339bfd08a523dc395"
+  },
+  ".claude/skills/fix-layout-shift/CATALOG.md": {
+    "mtime": 1797097559.2696896,
+    "seen": 1797297193.0462494,
+    "ast_hash": "12cef9bfbce319cdb1619d9e69bc99ec",
+    "semantic_hash": "12cef9bfbce319cdb1619d9e69bc99ec"
+  },
+  "launch/rs/content/ad-refs-2026-11/ads.html": {
+    "mtime": 1796655795.4113803,
+    "seen": 1797297193.0462508,
+    "ast_hash": "0e02fc58dd6cffbe1c593042af2a58a9",
+    "semantic_hash": "0e02fc58dd6cffbe1c593042af2a58a9"
+  },
+  "launch/rs/content/brand-story-v3-storybrand-2026-11-14.md": {
+    "mtime": 1796655795.4113803,
+    "seen": 1797297193.0462525,
+    "ast_hash": "940a090765146b0dbf3721d701f80c22",
+    "semantic_hash": "940a090765146b0dbf3721d701f80c22"
+  },
+  "launch/rs/content/detail-walking-faq-2026-11-19.md": {
+    "mtime": 1796655795.4113803,
+    "seen": 1797297193.0462544,
+    "ast_hash": "370f4328d2807fb8452b99fcf08296ea",
+    "semantic_hash": "370f4328d2807fb8452b99fcf08296ea"
+  },
+  "launch/rs/content/detail-walking-hero-pain-2026-11-19.md": {
+    "mtime": 1796655795.4113803,
+    "seen": 1797297193.046256,
+    "ast_hash": "f6418301f7ad8593deacc8a5454735ac",
+    "semantic_hash": "f6418301f7ad8593deacc8a5454735ac"
+  },
+  "launch/rs/content/fair-events.md": {
+    "mtime": 1796655795.4153833,
+    "seen": 1797297193.0462575,
+    "ast_hash": "81a077f207a1e27466f701d860fdb6b4",
+    "semantic_hash": "81a077f207a1e27466f701d860fdb6b4"
+  },
+  "launch/rs/content/insole-pressure-map/section.html": {
+    "mtime": 1796655795.418965,
+    "seen": 1797297193.0462596,
+    "ast_hash": "47caad46bd002025d3100cfb8645a009",
+    "semantic_hash": "47caad46bd002025d3100cfb8645a009"
+  },
+  "launch/rs/content/insta-grid-reset/README.md": {
+    "mtime": 1796655795.4193804,
+    "seen": 1797297193.0462613,
+    "ast_hash": "0a35a0418bae8edc8b1efe5cbe2217e9",
+    "semantic_hash": "0a35a0418bae8edc8b1efe5cbe2217e9"
+  },
+  "launch/rs/content/instagram/post-2026-11-05-restaurant-empathy.md": {
+    "mtime": 1796655795.4353805,
+    "seen": 1797297193.046263,
+    "ast_hash": "b017f887c009997ef56470712b6bd0c2",
+    "semantic_hash": "b017f887c009997ef56470712b6bd0c2"
+  },
+  "launch/rs/content/leadmagnet/checklist.html": {
+    "mtime": 1796655795.4396942,
+    "seen": 1797297193.0462646,
+    "ast_hash": "e70f17093667fd2e7cc8fd10d9eee91d",
+    "semantic_hash": "e70f17093667fd2e7cc8fd10d9eee91d"
+  },
+  "launch/rs/content/motion-2026-11/insole-4pm.html": {
+    "mtime": 1796655795.4396942,
+    "seen": 1797297193.046266,
+    "ast_hash": "37285d91404049937181de402a2479cb",
+    "semantic_hash": "37285d91404049937181de402a2479cb"
+  },
+  "launch/rs/content/motion-2026-11/walking-quadgrip.html": {
+    "mtime": 1796655795.4405038,
+    "seen": 1797297193.0462677,
+    "ast_hash": "57db5fe9e7db6b9f4bd162f0fcd04424",
+    "semantic_hash": "57db5fe9e7db6b9f4bd162f0fcd04424"
+  },
+  "launch/rs/content/sns-day1/caption.md": {
+    "mtime": 1796655758.9748647,
+    "seen": 1797297193.0462697,
+    "ast_hash": "18bda4ac507e436e698beba7e60e63fc",
+    "semantic_hash": "18bda4ac507e436e698beba7e60e63fc"
+  },
+  "launch/rs/content/sns-day1/carousel.html": {
+    "mtime": 1796655758.975379,
+    "seen": 1797297193.0462713,
+    "ast_hash": "c24e13f9938d13af150cef80b31643f8",
+    "semantic_hash": "c24e13f9938d13af150cef80b31643f8"
+  },
+  "launch/rs/content/sns-day1/reel.html": {
+    "mtime": 1796655758.9833791,
+    "seen": 1797297193.0462725,
+    "ast_hash": "f568e221de7df70db4424fa134b1ab9f",
+    "semantic_hash": "f568e221de7df70db4424fa134b1ab9f"
+  },
+  "launch/rs/content/threads/ep-invite-megashow.md": {
+    "mtime": 1796655795.4516737,
+    "seen": 1797297193.046274,
+    "ast_hash": "29c59d42973809deb475ae6098341b75",
+    "semantic_hash": "29c59d42973809deb475ae6098341b75"
+  },
+  "launch/rs/content/threads/ep04-no-effect-words.md": {
+    "mtime": 1796655795.454358,
+    "seen": 1797297193.0462759,
+    "ast_hash": "7f062bb8a291d4ca4caba93204bd9d3b",
+    "semantic_hash": "7f062bb8a291d4ca4caba93204bd9d3b"
+  },
+  "launch/rs/content/threads/ep05-ai-spend-limit.md": {
+    "mtime": 1796655795.454358,
+    "seen": 1797297193.0462773,
+    "ast_hash": "74024de6768c08eef764d32bc926bb89",
+    "semantic_hash": "74024de6768c08eef764d32bc926bb89"
+  },
+  "launch/rs/content/video/brand-film-30s-sensory-2026-12-08.md": {
+    "mtime": 1796711328.3954797,
+    "seen": 1797297193.0462787,
+    "ast_hash": "923c1cdb0844ec3af0590479d309535a",
+    "semantic_hash": "923c1cdb0844ec3af0590479d309535a"
+  },
+  "launch/rs/content/video/insole-cmsong-review-2026-11-08.md": {
+    "mtime": 1796655795.4633803,
+    "seen": 1797297193.0462976,
+    "ast_hash": "24f349eec1aedc9c9f226d28b9c85276",
+    "semantic_hash": "24f349eec1aedc9c9f226d28b9c85276"
+  },
+  "launch/rs/content/video/insole-shorts-storyboard-2026-11-09.md": {
+    "mtime": 1796655795.4633803,
+    "seen": 1797297193.0462992,
+    "ast_hash": "b2b93998bf2deff24266e3eaf44b6965",
+    "semantic_hash": "b2b93998bf2deff24266e3eaf44b6965"
+  },
+  "launch/rs/content/wadiz-news-01-kintex-2026-11-17.md": {
+    "mtime": 1796655795.4674065,
+    "seen": 1797297193.0463004,
+    "ast_hash": "faec54eb15e04adfc1b64722015af195",
+    "semantic_hash": "faec54eb15e04adfc1b64722015af195"
+  },
+  "launch/rs/content/wadiz-reward-draft-2026-11-07.md": {
+    "mtime": 1796655795.4674065,
+    "seen": 1797297193.0463018,
+    "ast_hash": "e989aedd413db19dbf360f9a8d64ff2d",
+    "semantic_hash": "e989aedd413db19dbf360f9a8d64ff2d"
+  },
+  "launch/rs/content/wadiz-reward-pricing.md": {
+    "mtime": 1796655759.007379,
+    "seen": 1797297193.0463037,
+    "ast_hash": "d2887bd8ac7b7e2f40a9b46a8661d4b9",
+    "semantic_hash": "d2887bd8ac7b7e2f40a9b46a8661d4b9"
+  },
+  "launch/rs/content/wadiz-reward-v2-2026-11-07.md": {
+    "mtime": 1796655795.4674065,
+    "seen": 1797297193.0463052,
+    "ast_hash": "3fcac0a9aa912ef56d098c7b77060080",
+    "semantic_hash": "3fcac0a9aa912ef56d098c7b77060080"
+  },
+  "launch/rs/content/walking-shoot-gap-2026-10-19.md": {
+    "mtime": 1796655795.4674065,
+    "seen": 1797297193.0463068,
+    "ast_hash": "0e22739b834141599fd02b3f6d1b6687",
+    "semantic_hash": "0e22739b834141599fd02b3f6d1b6687"
+  },
+  "launch/rs/design/ai-gen/prompts/walking-daily-flow-nanobanana-EN.md": {
+    "mtime": 1796655795.4943912,
+    "seen": 1797297193.0463083,
+    "ast_hash": "7c5b099821390ac7dea4b93a488047a7",
+    "semantic_hash": "7c5b099821390ac7dea4b93a488047a7"
+  },
+  "launch/rs/design/ai-gen/prompts/walking-poster-model-2026-10-31.md": {
+    "mtime": 1796655795.4943912,
+    "seen": 1797297193.0463104,
+    "ast_hash": "90ab1a3c0877ded235672c72027d9e0d",
+    "semantic_hash": "90ab1a3c0877ded235672c72027d9e0d"
+  },
+  "launch/rs/design/booth/megashow/booth-iso.html": {
+    "mtime": 1796655795.500665,
+    "seen": 1797297193.0463116,
+    "ast_hash": "ca1a835f57d55c9fd369cf35473b03a6",
+    "semantic_hash": "ca1a835f57d55c9fd369cf35473b03a6"
+  },
+  "launch/rs/design/brand/icons/icon-sheet.html": {
+    "mtime": 1796655759.009161,
+    "seen": 1797297193.0463135,
+    "ast_hash": "eb8c14a932a73ebc121c8b703c155629",
+    "semantic_hash": "eb8c14a932a73ebc121c8b703c155629"
+  },
+  "launch/rs/design/brand/outro.html": {
+    "mtime": 1796655759.011379,
+    "seen": 1797297193.0463147,
+    "ast_hash": "4d71043525e97208f08719db71a48e08",
+    "semantic_hash": "4d71043525e97208f08719db71a48e08"
+  },
+  "launch/rs/design/cardnews/captions.md": {
+    "mtime": 1796655795.536353,
+    "seen": 1797297193.0463169,
+    "ast_hash": "c277854fe68e4be741c89210d40a8042",
+    "semantic_hash": "c277854fe68e4be741c89210d40a8042"
+  },
+  "launch/rs/design/fair-print/shot-list-v4.md": {
+    "mtime": 1796655796.1931176,
+    "seen": 1797297193.0463188,
+    "ast_hash": "6c208500394130923381860644822df7",
+    "semantic_hash": "6c208500394130923381860644822df7"
+  },
+  "launch/rs/design/film/README.md": {
+    "mtime": 1796655759.1313791,
+    "seen": 1797297193.0463202,
+    "ast_hash": "8ab58ff27b273af2cd3ff8df66f91b22",
+    "semantic_hash": "8ab58ff27b273af2cd3ff8df66f91b22"
+  },
+  "launch/rs/design/film/insole-film.html": {
+    "mtime": 1796655759.347379,
+    "seen": 1797297193.0463216,
+    "ast_hash": "5498ee904eeb3fbcf2258f649701fd28",
+    "semantic_hash": "5498ee904eeb3fbcf2258f649701fd28"
+  },
+  "launch/rs/design/film/reo-ep01/index.html": {
+    "mtime": 1796655759.3873792,
+    "seen": 1797297193.0463238,
+    "ast_hash": "4ed0ad0bcefa6f1fdfaa6e63653c754f",
+    "semantic_hash": "4ed0ad0bcefa6f1fdfaa6e63653c754f"
+  },
+  "launch/rs/design/film/walking-film/index.html": {
+    "mtime": 1796655759.416804,
+    "seen": 1797297193.0463252,
+    "ast_hash": "98a56d2541009db9be41168629e20bd3",
+    "semantic_hash": "98a56d2541009db9be41168629e20bd3"
+  },
+  "launch/rs/design/hangtag/hangtag-copy.md": {
+    "mtime": 1796655759.439379,
+    "seen": 1797297193.0463269,
+    "ast_hash": "ed80fb3b0ad2854b05c59959ea1a987f",
+    "semantic_hash": "ed80fb3b0ad2854b05c59959ea1a987f"
+  },
+  "launch/rs/design/hangtag/hangtag-insole.html": {
+    "mtime": 1796655759.459379,
+    "seen": 1797297193.0463283,
+    "ast_hash": "cef6c44bcf438b79003c78e8d7623d43",
+    "semantic_hash": "cef6c44bcf438b79003c78e8d7623d43"
+  },
+  "launch/rs/design/package/shoe-box-content.md": {
+    "mtime": 1796655796.2193804,
+    "seen": 1797297193.0464106,
+    "ast_hash": "0694c6ca8d2725a45655094907ae06b3",
+    "semantic_hash": "0694c6ca8d2725a45655094907ae06b3"
+  },
+  "launch/rs/design/print-press-check-checklist.md": {
+    "mtime": 1796655796.2211359,
+    "seen": 1797297193.0464125,
+    "ast_hash": "a79199a6277065b1598b1ebeb0df9260",
+    "semantic_hash": "a79199a6277065b1598b1ebeb0df9260"
+  },
+  "launch/rs/design/sns/mintwhite-2026-11-01/caption.md": {
+    "mtime": 1796655796.2553804,
+    "seen": 1797297193.0464141,
+    "ast_hash": "f35a6ef9c097b5ffba777f86113fc34d",
+    "semantic_hash": "f35a6ef9c097b5ffba777f86113fc34d"
+  },
+  "launch/rs/design/sns/walking-allday-2026-10-31/ad.html": {
+    "mtime": 1796655796.2593803,
+    "seen": 1797297193.046416,
+    "ast_hash": "479921b014f20a8f45d30e4c13497140",
+    "semantic_hash": "479921b014f20a8f45d30e4c13497140"
+  },
+  "launch/rs/design/sns/walking-story-2026-10-31/st1.html": {
+    "mtime": 1796655796.3393805,
+    "seen": 1797297193.0464175,
+    "ast_hash": "c787f7d2b727669a49f6475b468ff9fa",
+    "semantic_hash": "c787f7d2b727669a49f6475b468ff9fa"
+  },
+  "launch/rs/design/sns/walking-story-2026-10-31/st2.html": {
+    "mtime": 1796655796.3393805,
+    "seen": 1797297193.046419,
+    "ast_hash": "af191b52c146debf4cf4d4012fd69917",
+    "semantic_hash": "af191b52c146debf4cf4d4012fd69917"
+  },
+  "launch/rs/design/sticker-doctor/sticker-v2.html": {
+    "mtime": 1796655796.3414505,
+    "seen": 1797297193.0464208,
+    "ast_hash": "4061dcb746167a4fc1f2ff63142b210d",
+    "semantic_hash": "4061dcb746167a4fc1f2ff63142b210d"
+  },
+  "launch/rs/design/sticker-doctor/sticker.html": {
+    "mtime": 1796655796.3414505,
+    "seen": 1797297193.0464227,
+    "ast_hash": "47407824d5ad8bf3ef944403c041d653",
+    "semantic_hash": "47407824d5ad8bf3ef944403c041d653"
+  },
+  "launch/rs/expert/doctor-consent-sms-2026-10-16.md": {
+    "mtime": 1796655796.4153805,
+    "seen": 1797297193.0464249,
+    "ast_hash": "c450561c90046a568bbfb5734a30265c",
+    "semantic_hash": "c450561c90046a568bbfb5734a30265c"
+  },
+  "launch/rs/expert/doctor-talk-script.md": {
+    "mtime": 1796655796.4193804,
+    "seen": 1797297193.0464263,
+    "ast_hash": "bf1cbefff73e9e883b8ca1c69720d928",
+    "semantic_hash": "bf1cbefff73e9e883b8ca1c69720d928"
+  },
+  "launch/rs/fair/prize-daily-caps.md": {
+    "mtime": 1796655796.43075,
+    "seen": 1797297193.0464284,
+    "ast_hash": "1d2e205c16f46ce2a4176495a43e21f0",
+    "semantic_hash": "1d2e205c16f46ce2a4176495a43e21f0"
+  },
+  "launch/rs/gov/eco-label-EL313-review-2026-10-28.md": {
+    "mtime": 1796655796.4313803,
+    "seen": 1797297193.0464296,
+    "ast_hash": "c180a57457de933541a31691fe95000e",
+    "semantic_hash": "c180a57457de933541a31691fe95000e"
+  },
+  "launch/rs/gov/final-eval-2026-11/TTS_\ub0b4\ubaa9\uc18c\ub9ac_\uc5f0\uad6c_2026-11-24.md": {
+    "mtime": 1796655796.4313803,
+    "seen": 1797297193.0464327,
+    "ast_hash": "fce2bdcef2eab34505c58a5c42241c6b",
+    "semantic_hash": "fce2bdcef2eab34505c58a5c42241c6b"
+  },
+  "launch/rs/gov/final-eval-2026-11/tts/1\uad6c\uac04_\uae30\uc5c5\uc18c\uac1c.txt": {
+    "mtime": 1796655796.4323328,
+    "seen": 1797297193.0464344,
+    "ast_hash": "deb53d043e8939e0e84e3dbc471e9280",
+    "semantic_hash": "deb53d043e8939e0e84e3dbc471e9280"
+  },
+  "launch/rs/gov/final-eval-2026-11/tts/2\uad6c\uac04_\uae30\uc874\uc0ac\uc5c5\ucd94\uc9c4\uacc4\ud68d.txt": {
+    "mtime": 1796655796.432493,
+    "seen": 1797297193.046436,
+    "ast_hash": "c6ee7df571ea48c5804773e1a0565269",
+    "semantic_hash": "c6ee7df571ea48c5804773e1a0565269"
+  },
+  "launch/rs/gov/final-eval-2026-11/tts/3\uad6c\uac04_\ubaa9\ud45c\ub300\ube44\ub2ec\uc131\ud604\ud669.txt": {
+    "mtime": 1796655796.432493,
+    "seen": 1797297193.046438,
+    "ast_hash": "29719cd209bdc3233a9bd8e201c1e666",
+    "semantic_hash": "29719cd209bdc3233a9bd8e201c1e666"
+  },
+  "launch/rs/gov/final-eval-2026-11/tts/4\uad6c\uac04_\ub9e4\ucd9c\uace0\uc6a9\ubcc0\ud654.txt": {
+    "mtime": 1796655796.432493,
+    "seen": 1797297193.0464396,
+    "ast_hash": "74de206b4f35d9ca5731b328e6433083",
+    "semantic_hash": "74de206b4f35d9ca5731b328e6433083"
+  },
+  "launch/rs/gov/final-eval-2026-11/tts/5\uad6c\uac04_\uc0ac\uc5c5\ube44\uc9d1\ud589.txt": {
+    "mtime": 1796655796.432493,
+    "seen": 1797297193.0464418,
+    "ast_hash": "66ddb1bf522aca61c95d628dc0ec2668",
+    "semantic_hash": "66ddb1bf522aca61c95d628dc0ec2668"
+  },
+  "launch/rs/gov/final-eval-2026-11/tts/6\uad6c\uac04_\ud5a5\ud6c4\uacc4\ud68d.txt": {
+    "mtime": 1796655796.432493,
+    "seen": 1797297193.0464435,
+    "ast_hash": "270c1f0d4fd4fb1a3376c5bf3074fdf6",
+    "semantic_hash": "270c1f0d4fd4fb1a3376c5bf3074fdf6"
+  },
+  "launch/rs/gov/final-eval-2026-11/tts/TTS\uc6a9_\ub300\ubcf8_\uad6c\uac04\ubcc4.txt": {
+    "mtime": 1796655796.432493,
+    "seen": 1797297193.0464451,
+    "ast_hash": "d157b1c56d3958b2ef78646a62f684b6",
+    "semantic_hash": "d157b1c56d3958b2ef78646a62f684b6"
+  },
+  "launch/rs/gov/final-eval-2026-11/\ub300\ubcf8_\ucd5c\uc885\ud3c9\uac00_7\ubd84.md": {
+    "mtime": 1796655796.432493,
+    "seen": 1797297193.0464466,
+    "ast_hash": "aa18ec323b7da4111a8fdc8c6c57511f",
+    "semantic_hash": "aa18ec323b7da4111a8fdc8c6c57511f"
+  },
+  "launch/rs/gov/test-plan-kimco-2026-10-28-note.md": {
+    "mtime": 1796655796.4393804,
+    "seen": 1797297193.0464475,
+    "ast_hash": "8f670a1c5cb539c88ebe4dd68b6bd85c",
+    "semantic_hash": "8f670a1c5cb539c88ebe4dd68b6bd85c"
+  },
+  "launch/rs/landing/SETUP.md": {
+    "mtime": 1796655796.4433804,
+    "seen": 1797297193.0464494,
+    "ast_hash": "06595badcfedf3611f28c87e5a3a1fb5",
+    "semantic_hash": "06595badcfedf3611f28c87e5a3a1fb5"
+  },
+  "launch/rs/sales/candu-quote/color/color-proposal-1210.html": {
+    "mtime": 1796907280.0442872,
+    "seen": 1797297193.0464506,
+    "ast_hash": "61eff05e45db88a48943d766b9a02dce",
+    "semantic_hash": "61eff05e45db88a48943d766b9a02dce"
+  },
+  "launch/rs/sales/candu-quote/color/color-proposal.html": {
+    "mtime": 1796655796.5642624,
+    "seen": 1797297193.046452,
+    "ast_hash": "ed561fffe251e9a23aa1986651e5a3e0",
+    "semantic_hash": "ed561fffe251e9a23aa1986651e5a3e0"
+  },
+  "launch/rs/sales/candu-quote/\uba54\uc77c\ucd08\uc548_\uce94\ub450\ucf54\ub9ac\uc544_2\ucc28\ud68c\uc2e0_2026-11-28.md": {
+    "mtime": 1796655796.5674434,
+    "seen": 1797297193.0464537,
+    "ast_hash": "e31a3a3ed39c164c49668d37676b2554",
+    "semantic_hash": "e31a3a3ed39c164c49668d37676b2554"
+  },
+  "launch/rs/sales/candu-quote/\uba54\uc77c\ucd08\uc548_\uce94\ub450\ucf54\ub9ac\uc544_3\ucc28\ud68c\uc2e0_2026-12-10.md": {
+    "mtime": 1796907298.4844122,
+    "seen": 1797297193.0464556,
+    "ast_hash": "45739113170e59c47594b13a8a0829ce",
+    "semantic_hash": "45739113170e59c47594b13a8a0829ce"
+  },
+  "launch/rs/sales/candu-quote/\uba54\uc77c\ucd08\uc548_\uce94\ub450\ucf54\ub9ac\uc544_\uacac\uc801\uc11c_2026-11-25.md": {
+    "mtime": 1796655796.5674434,
+    "seen": 1797297193.046457,
+    "ast_hash": "13352fe630c5e58fb0c2c223e1241c38",
+    "semantic_hash": "13352fe630c5e58fb0c2c223e1241c38"
+  },
+  "launch/rs/sales/megashow-lead-mails-2026-11-19.md": {
+    "mtime": 1796655796.6833804,
+    "seen": 1797297193.0464585,
+    "ast_hash": "c02db59cde3445bb905162b2becc4d80",
+    "semantic_hash": "c02db59cde3445bb905162b2becc4d80"
+  },
+  "launch/rs/sales/megashow-mail-automation.md": {
+    "mtime": 1796655796.6833804,
+    "seen": 1797297193.0464597,
+    "ast_hash": "fca8c4fa14c0c035e4c879b7ad967cf7",
+    "semantic_hash": "fca8c4fa14c0c035e4c879b7ad967cf7"
+  },
+  "scripts/graphify/README.md": {
+    "mtime": 1797295596.6586766,
+    "seen": 1797297193.0464609,
+    "ast_hash": "db997993a02cdca19e640cdd1bfb0262",
+    "semantic_hash": "db997993a02cdca19e640cdd1bfb0262"
+  },
+  "wiki/marketing/detail-page-9-sections.md": {
+    "mtime": 1796655796.7033803,
+    "seen": 1797297193.0464923,
+    "ast_hash": "49f77732c4aa8fbf3b35a4ceeefda51a",
+    "semantic_hash": "49f77732c4aa8fbf3b35a4ceeefda51a"
+  },
+  "workflows/content-creation.md": {
+    "mtime": 1796655759.6806166,
+    "seen": 1797297193.046494,
+    "ast_hash": "c73a9d42f6b4674fd5314abbcedc885d",
+    "semantic_hash": "c73a9d42f6b4674fd5314abbcedc885d"
+  },
+  "workflows/daily-assistant.md": {
+    "mtime": 1796655759.6807582,
+    "seen": 1797297193.0464952,
+    "ast_hash": "65b1801028e9def8b216eaa11aaa0e95",
+    "semantic_hash": "65b1801028e9def8b216eaa11aaa0e95"
+  },
+  "workflows/deadline-backcalc.md": {
+    "mtime": 1796655796.7033803,
+    "seen": 1797297193.0464966,
+    "ast_hash": "16df03eaa2eb2249713cf1bd524e4b25",
+    "semantic_hash": "16df03eaa2eb2249713cf1bd524e4b25"
+  },
+  "workflows/marketing-principles.md": {
+    "mtime": 1796655759.6807582,
+    "seen": 1797297193.0464983,
+    "ast_hash": "aceee2bb565c843cd4eefa693ad9cc6c",
+    "semantic_hash": "aceee2bb565c843cd4eefa693ad9cc6c"
+  },
+  "workflows/research-automation.md": {
+    "mtime": 1796655759.6807582,
+    "seen": 1797297193.0464997,
+    "ast_hash": "2592c17a54b16854d3a7161c438c48f6",
+    "semantic_hash": "2592c17a54b16854d3a7161c438c48f6"
+  },
+  "workflows/rs-cardnews.md": {
+    "mtime": 1796655796.7033803,
+    "seen": 1797297193.0465016,
+    "ast_hash": "d66d6e2765ac5cd9656f2d929c1929c3",
+    "semantic_hash": "d66d6e2765ac5cd9656f2d929c1929c3"
+  },
+  "workflows/rs-company-os.md": {
+    "mtime": 1796655796.7033803,
+    "seen": 1797297193.046503,
+    "ast_hash": "7b47a34347b13a734edac9e9bc6ca8f0",
+    "semantic_hash": "7b47a34347b13a734edac9e9bc6ca8f0"
+  },
+  "workflows/rs-launch.md": {
+    "mtime": 1796655796.7033803,
+    "seen": 1797297193.0465047,
+    "ast_hash": "d436b5fbfe389e180100b24f45999437",
+    "semantic_hash": "d436b5fbfe389e180100b24f45999437"
+  },
+  "workflows/sales-ops.md": {
+    "mtime": 1796655759.6807582,
+    "seen": 1797297193.0465062,
+    "ast_hash": "dda49bd7e177c0b6d6fa073c53199148",
+    "semantic_hash": "dda49bd7e177c0b6d6fa073c53199148"
+  },
+  "workflows/sns-content.md": {
+    "mtime": 1796655796.7033803,
+    "seen": 1797297193.0465086,
+    "ast_hash": "d4a958af92528091c47112073dc5b721",
+    "semantic_hash": "d4a958af92528091c47112073dc5b721"
   }
 }

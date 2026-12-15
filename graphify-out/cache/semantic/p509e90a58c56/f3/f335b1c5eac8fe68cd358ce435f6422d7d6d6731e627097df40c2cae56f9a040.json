@@ -1,0 +1,1 @@
+{"nodes": [{"id": "claude_skills_breakui_catalog_unbreakable_strings", "label": "Unbreakable Strings", "file_type": "concept", "source_file": ".claude/skills/break-ui/CATALOG.md", "rationale": "Data values like long emails or URLs that lack spaces and break UI layouts.", "_origin": "semantic"}], "edges": [], "hyperedges": []}
